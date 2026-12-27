@@ -1,5 +1,6 @@
 // People, animals and vehicles. Each kind is one merged shape, drawn many times,
 // with walking, wheels and gestures done on the graphics card.
+import { crate, deeper, steer } from './space.js';
 import { pickLevel } from './quality.js';
 import * as THREE from 'three';
 import { flesh, tube, blade, strand, PELT } from './flesh.js';
@@ -341,10 +342,14 @@ export class Actors {
     }
     this.update(0, { x: 1e6, z: 1e6 });
   }
+  // the ground an animal or a cart covers
+  box(a) { const S = this.kinds.get(a.kind).sets?.find((q) => q.list.includes(a)); if (!S) return null; if (!a.shape) { const g = S.lod.find(Boolean).geometry; g.boundingBox || g.computeBoundingBox(); const { min, max } = g.boundingBox, k = a.scale; a.shape = [min.x * k, max.x * k, min.z * k, max.z * k]; } return crate(a.x, a.z, a.ry, a.shape, a.path ? a.v : 0, a); }
+  // nobody is ridden over: it stops, and waits until they have moved
+  held(a, x, z) { const F = this.folk; if (!F) return false; const b = this.box(a), was = b && { ...b, x, z }; return !!b && F.some((p) => p.x != null && !p.on && !p.lay && !p.off && !(p.y > .5) && deeper(b, was, p.x, p.z, .15)); }
   place(a) {
     const P = a.path.pts, L = a.len; let i = 1; while (i < L.length - 1 && L[i] < a.s) i++;
-    const t = clamp((a.s - L[i - 1]) / (L[i] - L[i - 1] || 1), 0, 1), dx = P[i][0] - P[i - 1][0], dz = P[i][1] - P[i - 1][1], q = Math.hypot(dx, dz) || 1, o = (a.path.off || 0) * a.dir;
-    a.x = P[i - 1][0] + dx * t - (dz / q) * o; a.z = P[i - 1][1] + dz * t + (dx / q) * o; a.want = Math.atan2(dx * a.dir, dz * a.dir);
+    const t = clamp((a.s - L[i - 1]) / (L[i] - L[i - 1] || 1), 0, 1), dx = P[i][0] - P[i - 1][0], dz = P[i][1] - P[i - 1][1], q = Math.hypot(dx, dz) || 1, o = (a.path.off || 0) * a.dir, w = a.dodge || 0; (a.way ||= [0, 0, 0, 0])[2] = dx / q; a.way[3] = dz / q;
+    a.way[0] = P[i - 1][0] + dx * t - (dz / q) * o; a.way[1] = P[i - 1][1] + dz * t + (dx / q) * o; a.x = a.way[0] - (dz / q) * w; a.z = a.way[1] + (dx / q) * w; a.want = Math.atan2(dx * a.dir, dz * a.dir);
   }
   // what an animal does when it stands: lowers its head to eat, looks up, looks round
   live(a, S, dt, me) { const M = S.meta; a.bob = (a.bob ?? Math.random() * 5) - dt; if (a.bob < 0) { a.bob = 2 + Math.random() * 7; const r = Math.random(), g = M.graze || 0; a.down = a.v > .15 && a.path ? (Math.random() < .3 ? g * .35 : 0) : r < .5 ? g * (.88 + Math.random() * .12) : r < .62 ? g * .4 : -(M.look || 0) * Math.random(); a.turn = (Math.random() - .5) * (r < .5 ? .5 : 1.5) * (M.kind === 'bird' ? 1.4 : M.kind === 'ridden' ? .25 : 1); if (M.kind === 'bird' && r < .55) a.bob = .35 + Math.random() * .5; } if (a.v > .7) a.down = Math.min(a.down || 0, .1); if (S.still) a.down = 0; const k = 1 - Math.exp(-dt * (M.kind === 'bird' ? 14 : 2.6)); a.pitch = (a.pitch || 0) + ((a.down || 0) - (a.pitch || 0)) * k; a.yaw = (a.yaw || 0) + (clamp(a.turn || 0, -.8, .8) - (a.yaw || 0)) * k * .7; }
@@ -356,9 +361,9 @@ export class Actors {
         if (a.path) {
           const ahead = near < (a.vehicle ? 7 : 1.7) && Math.sin(a.ry) * (me.x - a.x) + Math.cos(a.ry) * (me.z - a.z) > 0;
           const stop = ahead || a === talk; a.v += ((stop ? 0 : a.speed) - a.v) * Math.min(1, dt * 4);
-          a.s += a.v * dt * a.dir;
+          if (this.folk && a.way && this.pass && dt) { const b = this.box(a); if (b) { a.now = Math.max(a.v, 1.2); steer(a, this.folk.filter((p) => p.x != null && !p.on && !p.lay && !p.off && !(p.y > .5) && Math.abs(p.x - a.x) < 16 && Math.abs(p.z - a.z) < 16), null, null, dt, 7, () => true, this.pass, [(b.x1 - b.x0) / 2, Math.max(-b.z0, b.z1)]); } } const w0 = a.dodge && a.dodge - (a.drift || 0), s0 = a.s, d0 = a.dir, x0 = a.x, z0 = a.z; a.s += a.v * dt * a.dir;
           if (a.s > a.len.at(-1)) { if (a.loop) a.s = 0; else { a.s = a.len.at(-1); a.dir = -1; } } if (a.s < 0) { if (a.loop) a.s = a.len.at(-1); else { a.s = 0; a.dir = 1; } }
-          this.place(a);
+          this.place(a); if (dt && this.folk && a.dir === d0 && Math.abs(a.x - x0) + Math.abs(a.z - z0) < 2 && this.held(a, x0, z0)) { a.s = s0; a.x = x0; a.z = z0; a.v = 0; a.dodge = w0; a.kept = (a.kept || 0) + dt; } else a.kept = Math.max(0, (a.kept || 0) - dt * .5);
         }
         // longer strides at a trot and a gallop; each pace has its own order of footfalls
         const v = a.path ? a.v : 0, leg = S.meta?.leg || 1, fr = v / Math.sqrt(leg), pace = !S.alive ? clamp(v / (a.vehicle ? 1.2 : .9), 0, 1.25) : fr < .5 ? Math.min(1, fr / .32) : fr < 2.2 ? 1 + clamp((fr - 1.5) / .5, 0, 1) : fr < 4.4 || S.wheels ? 2 : 2 + clamp((fr - 4.4) / 1.2, 0, 1); a.pace = (a.pace ?? pace) + (pace - (a.pace ?? pace)) * Math.min(1, dt * 2.5); a.d += v * dt / (S.alive && !S.wheels ? 1 + .45 * clamp(a.pace - 1, 0, 1) + .7 * clamp(a.pace - 2, 0, 1) : 1) / (S.alive ? a.scale : 1);

@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { Kit, M, shared, detail, kitMaterial } from './kit.js';
 import { pack } from './lighten.js';
 import { crate, bloom, sold, VEG as SOLD } from './produce.js';
+import { crate as ground } from './space.js';
 import { rng, hash } from './geo.js';
 import { Signs } from './signs.js';
 import { pot } from './houses.js';
@@ -39,6 +40,8 @@ export const PROPS = {
   milestone(k) { k.box(0, -.2, 0, .32, .75, .14, '#d5d0bf', M.limewash); k.add('cyl', 0, .55, 0, .16, .14, .16, '#d5d0bf', M.limewash, 1.5708); },
   fire(k) { for (let i = 0; i < 9; i++) { const a = i * .7; k.ball(Math.cos(a) * .42, .08, Math.sin(a) * .42, .13, ST, M.stone, .8); } for (let i = 0; i < 6; i++) k.rod([Math.cos(i * 1.05) * .3, .04, Math.sin(i * 1.05) * .3], [0, .3, 0], .035, '#231a14', M.wood); k.add('cone', 0, .3, 0, .13, .42, .13, '#ff9a3c', M.lamp); k.ball(0, .14, 0, .16, '#ff6a1c', M.lamp, .5); },
 };
+// the ground each of these takes up, in metres from its middle: left, right, back, front
+const GROUND = { cart: [-.9, .9, -1.35, 3.25], stall: [-1.15, 1.15, -.72, .72], greens: [-.95, .95, -.62, .62], flowers: [-.65, .65, -.4, .4], chaha: [-.8, .8, -.4, .4], vadapav: [-.86, .86, -.5, .5], sacks: [-.5, 1.15, -.3, .9], cycles: [-.35, 2, -.95, .95], bikes: [-.45, 2.75, -1, 1], chairs: [-.3, 1.8, -.3, .6], baaj: [-.88, .88, -.43, .43], wood: [-.65, .75, -.1, .75], tulsi: [-.45, .45, -.45, .45], pots: [-.55, .75, -.2, .7], bin: [-.55, .55, -.25, .35], fire: [-.5, .5, -.5, .5], grindstone: [-.3, .3, -.3, .3], lampPost: [-.15, .15, -.15, .15], postbox: [-.27, .27, -.27, .27], milestone: [-.17, .17, -.1, .1], well: [-1.1, 1.75, -1.1, 1.1] };
 export const SETS = {
   village: ['pots', 'pots', 'wood', 'grindstone', 'sacks', 'cart', 'fire'], punaka: ['pots', 'wood', 'grindstone', 'cart', 'greens', 'sacks', 'fire', 'pots'], jijabai: ['pots', 'baaj', 'wood', 'grindstone', 'greens', 'cart', 'sacks', 'tulsi', 'stall'],
   peshwa: ['stall', 'greens', 'greens', 'flowers', 'pots', 'baaj', 'sacks', 'cart', 'tulsi', 'stall', 'wood'], poona: ['stall', 'greens', 'flowers', 'sacks', 'cart', 'pots', 'lampPost', 'lampPost', 'postbox', 'baaj', 'milestone'],
@@ -58,7 +61,7 @@ const POSTERS = { corporation: [B('नाटक', ['आज रात्री �
 const LOT = 15; // metres. Small lots, so that only the stalls right beside you are drawn whole
 export class Street {
   constructor(geo, city, era, q) {
-    this.group = new THREE.Group(); const y = era.year, R = rng(1234), set = SETS[era.id], cells = new Map(), at = (x, z) => { const c = Math.floor(x / 90) + ',' + Math.floor(z / 90); return cells.get(c) || cells.set(c, new Kit()).get(c); }, lots = new Map(), set1 = (n, x, h, z, ry) => { const c = [Math.floor(x / LOT), Math.floor(z / LOT)], key = c.join(); (lots.get(key) || lots.set(key, { x: (c[0] + .5) * LOT, z: (c[1] + .5) * LOT, jobs: [], size: null }).get(key)).jobs.push([n, x, h, z, ry, 1 + Math.floor(R() * 1e6)]); }; this.spots = []; this.keep = [];
+    this.group = new THREE.Group(); const y = era.year, R = rng(1234), set = SETS[era.id], cells = new Map(), at = (x, z) => { const c = Math.floor(x / 90) + ',' + Math.floor(z / 90); return cells.get(c) || cells.set(c, new Kit()).get(c); }, lots = new Map(), set1 = (n, x, h, z, ry) => { if (GROUND[n]) (city.things ||= []).push(ground(x, z, ry, GROUND[n])); const c = [Math.floor(x / LOT), Math.floor(z / LOT)], key = c.join(); (lots.get(key) || lots.set(key, { x: (c[0] + .5) * LOT, z: (c[1] + .5) * LOT, jobs: [], size: null }).get(key)).jobs.push([n, x, h, z, ry, 1 + Math.floor(R() * 1e6)]); }; this.spots = []; this.keep = [];
     if (set) for (const a of city.front) { if (R() > .62 * Math.min(1, q.people + .3)) continue; const n = pick(R, set), side = R() < .5 ? -1 : 1, lx = side * (city.S.w * .28 + R() * .6), lz = 2.15 + R() * .35, c = Math.cos(a.ry), s = Math.sin(a.ry), x = a.x + lx * c + lz * s, z = a.z - lx * s + lz * c; if (city.lanes.some((l) => false) || city.blocks.some((b) => Math.abs(b.x - x) < b.w / 2 + 1 && Math.abs(b.z - z) < b.d / 2 + 1)) continue; set1(n, x, geo.height(x, z) + city.lift - .02, z, a.ry + (n === 'cart' ? Math.PI / 2 : /bikes|cycles/.test(n) ? .1 : (R() - .5) * .3)); this.spots.push({ x, z, n }); this.#mind(n, x, z, a.ry, R); }
     if (y >= 1732) this.#fair(geo, city, era, q, R, set1);
     if (set && y < 1950) for (const [x, z] of [[96, 24], [218, 96], [-104, 60]]) { if (city.blocked(x, z)) continue; set1('well', x, geo.height(x, z), z, 0); city.solids.push({ x, z, w: 2.4, d: 2.4 }); this.spots.push({ x, z, n: 'well' }); }
