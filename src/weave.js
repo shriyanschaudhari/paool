@@ -1,0 +1,31 @@
+// Woven and stuffed things: floor cloths, mattresses. And the irons on a prisoner's feet.
+import * as THREE from 'three';
+import { M } from './kit.js';
+import { rng } from './geo.js';
+const v = new THREE.Vector3(), N = new THREE.Matrix3();
+// a flat patch lying face up: points in order round its edge
+const flat = (k, pts, y, c) => { const o = k.p.length / 3; N.getNormalMatrix(k.X); for (const [x, z] of pts) { v.set(x, y, z).applyMatrix4(k.X); k.p.push(v.x, v.y, v.z); v.set(0, 1, 0).applyMatrix3(N).normalize(); k.n.push(v.x, v.y, v.z); k.c.push(c.r, c.g, c.b); k.m.push(M.cloth); } for (let i = 1; i < pts.length - 1; i++) { const [a, b, d] = [pts[0], pts[i], pts[i + 1]], up = (b[1] - a[1]) * (d[0] - a[0]) - (b[0] - a[0]) * (d[1] - a[1]) > 0; k.i.push(o, up ? o + i : o + i + 1, up ? o + i + 1 : o + i); } };
+// A cotton floor cloth (satranji or jajam) in vegetable dyes. The ground is the colour asked for; round it run a guard stripe, a band of
+// diamonds and a second stripe; across the field go small four-petalled buds in staggered rows; loose warp ends hang at the two short sides.
+export const rug = (k, x, z, w, d, c, y = 0) => k.at(x, y, z, 0, () => {
+  const R = rng(Math.round(w * 131 + d * 17 + 7)), g = new THREE.Color(c).multiplyScalar(.62), hsl = g.getHSL({}), red = hsl.h < .09 || hsl.h > .9, col = (h, s = 1) => new THREE.Color(h).multiplyScalar(s), cream = col('#b9a684', .8), dark = g.clone().multiplyScalar(.42), band = red ? col('#26384a', .75) : col('#6b2a22', .75), och = col('#a3742c', .8), soft = g.clone().lerp(cream, .5), long = d >= w, W = w / 2, D = d / 2, T = .022;
+  k.box(0, 0, 0, w, T - .002, d, dark, M.cloth); const ring = (a, b, h, q) => { for (const [x0, x1, z0, z1] of [[-W + a, W - a, -D + a, -D + b], [-W + a, W - a, D - b, D - a], [-W + a, -W + b, -D + b, D - b], [W - b, W - a, -D + b, D - b]]) flat(k, [[x0, z0], [x1, z0], [x1, z1], [x0, z1]], h, q); };
+  const s = Math.min(1, Math.min(w, d) / 4), A = .05 * s, B0 = .09 * s, B1 = .37 * s, C0 = .41 * s, F = .47 * s; ring(0, A, T, g); ring(A, B0, T, cream); ring(B0, B1, T, band); ring(B1, C0, T, cream); ring(C0, F, T, och);
+  // the field, woven in cross bands whose dye never took quite evenly
+  { const n = Math.max(4, Math.round((long ? d : w) / .34)), L = (long ? D : W) - F, M2 = (long ? W : D) - F; for (let i = 0; i < n; i++) { const a = -L + i * 2 * L / n, b = a + 2 * L / n, q = g.clone().multiplyScalar(.9 + R() * .2); flat(k, long ? [[-M2, a], [M2, a], [M2, b], [-M2, b]] : [[a, -M2], [b, -M2], [b, M2], [a, M2]], T, q); } }
+  const dia = (X, Z, r, h, q) => flat(k, [[X - r, Z], [X, Z - r], [X + r, Z], [X, Z + r]], h, q), mid = (B0 + B1) / 2, r = (B1 - B0) * .4;
+  for (const [len, at] of [[w, (t, e) => [t, e * (D - mid)]], [d, (t, e) => [e * (W - mid), t]]]) { const n = Math.round((len - 2 * mid) / (r * 2.5)), st = (len - 2 * mid) / n; for (const e of [-1, 1]) for (let i = 0; i <= n; i++) { const [X, Z] = at(-len / 2 + mid + i * st, e); dia(X, Z, r, T + .003, i % 2 ? cream : och); dia(X, Z, r * .5, T + .006, i % 2 ? g : band); } }
+  const st = .62 * s, nx = Math.floor((w - 2 * F) / st), nz = Math.floor((d - 2 * F) / (st * .75)); for (let j = 0; j < nz; j++) for (let i = 0; i < nx - (j % 2); i++) { const X = (i - (nx - 1 - (j % 2)) / 2) * st, Z = (j - (nz - 1) / 2) * st * .75, p = .05 * s; for (const [a, b] of [[p, 0], [-p, 0], [0, p], [0, -p]]) dia(X + a, Z + b, p * .78, T + .003, soft); dia(X, Z, p * .5, T + .006, och); }
+  for (const e of [-1, 1]) for (let i = 0, n = Math.round((long ? w : d) / .035); i < n; i++) { const t = -(long ? W : D) + (i + .5) * (long ? w : d) / n, l = .05 + R() * .05, q = (R() - .5) * .03, a = e * (long ? D : W), P = (u, o) => (long ? [u, o] : [o, u]); flat(k, [P(t - .006, a), P(t + .006, a), P(t + q, a + e * l)], .006, cream); }
+});
+// a cotton-stuffed mattress (gadi): rounded edges, a slight sag, tufts where the needle went through
+export const gadi = (k, x, y, z, ry, w, d, h, c = '#ddd3bd', o = {}) => k.at(x, y, z, ry, () => {
+  const col = new THREE.Color(c), n = 26, m = Math.max(12, Math.round(n * d / w)), base = k.p.length / 3, S = (t) => { const u = t * 2 - 1; return Math.sign(u) * (1 - (1 - Math.abs(u)) ** 1.7); }, tx = Math.max(2, Math.round(w / .42)), tz = Math.max(2, Math.round(d / .42)), H = (u, t) => { const e = (1 - Math.abs(u) ** 9) ** .4 * (1 - Math.abs(t) ** 9) ** .4, q = Math.abs(Math.sin((u * .5 + .5) * tx * Math.PI)) * Math.abs(Math.sin((t * .5 + .5) * tz * Math.PI)); return h * e * (.8 + .2 * q ** .45) + (o.wave || 0) * Math.sin(u * 7 + t * 4) * e; };
+  N.getNormalMatrix(k.X); for (let j = 0; j <= m; j++) for (let i = 0; i <= n; i++) { const u = S(i / n), t = S(j / m), e = .015, y0 = H(u, t); v.set(u * w / 2, y0, t * d / 2).applyMatrix4(k.X); k.p.push(v.x, v.y, v.z); v.set(-(H(Math.min(1, u + e), t) - H(Math.max(-1, u - e), t)) / (e * w), 1, -(H(u, Math.min(1, t + e)) - H(u, Math.max(-1, t - e))) / (e * d)); if (Math.abs(u) === 1) v.set(u, .2, 0); if (Math.abs(t) === 1) v.set(0, .2, t); v.applyMatrix3(N).normalize(); k.n.push(v.x, v.y, v.z); const b = .72 + .28 * Math.min(1, y0 / h * 1.25); k.c.push(col.r * b, col.g * b, col.b * b); k.m.push(M.cloth); if (i && j) { const a = base + j * (n + 1) + i; k.i.push(a - n - 2, a - 1, a, a - n - 2, a, a - n - 1); } }
+});
+// leg irons: a cuff on each ankle, and the chain between them dragging on the ground in front
+export const irons = (k, x, z, ry, y = 0, c = '#4a4642') => k.at(x, y, z, ry, () => {
+  for (const s of [-1, 1]) { k.add('thick', s * .115, .1, .005, .056, .062, .045, c, M.metal, Math.PI / 2); k.add('ring', s * .115, .085, .068, .018, .018, .08, c, M.metal); }
+  const n = 26, P = (t) => { const a = Math.PI * t; return [-Math.cos(a) * (.115 + .07 * Math.sin(a)), Math.max(.012, .08 - .24 * Math.sin(a)), .08 + .17 * Math.sin(a) + .02 * Math.sin(t * 19)]; };
+  for (let i = 0; i < n; i++) { const a = P(i / n), b = P((i + 1) / n), dx = b[0] - a[0], dy = b[1] - a[1], dz = b[2] - a[2], l = Math.hypot(dx, dy, dz); k.at((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2, Math.atan2(-dz, dx), () => k.add('ring', 0, 0, 0, l * .72, .0125, .075, c, M.metal, i % 2 ? Math.PI / 2 : 0, 0, Math.atan2(dy, Math.hypot(dx, dz)))); }
+});

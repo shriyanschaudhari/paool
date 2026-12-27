@@ -1,0 +1,1118 @@
+# Made by talk_list.py from packs/pune/talk.json. One line to record per row: id|voice|language|spoken words|who is speaking|how to say it
+# voices: m man, f woman, o old man, g old woman, b boy, c girl. language: mr Marathi, en English, pr Maharashtri Prakrit, none a wordless sound.
+
+@t0.hunter
+t0.hunter.0|m|none|हं? ... हं.|The one with the spear|wary, then curious; short breathy sounds, no words
+t0.hunter.4|m|none|हंऽऽ.|The one with the spear|wary, then curious; short breathy sounds, no words; warmly
+t0.hunter.1|m|none|हे! ... हाऽ! हा हा.|The one with the spear|wary, then curious; short breathy sounds, no words; amused, close to laughing
+t0.hunter.2|m|none|हं-हं... मूऽऽ.|The one with the spear|wary, then curious; short breathy sounds, no words
+t0.hunter.3|m|none|श्श्श्... हूऽऽ.|The one with the spear|wary, then curious; short breathy sounds, no words
+t0.hunter.g|m|none|हाऽऽ. ... हं-हं!|The one with the spear|wary, then curious; short breathy sounds, no words; warmly
+t0.hunter.x|m|none|हाऽ! ... ह्रर्र.|The one with the spear|wary, then curious; short breathy sounds, no words; afraid, low
+t0.hunter.y|m|none|आऽऽऽ-हा!|The one with the spear|wary, then curious; short breathy sounds, no words; curt, offended
+t0.hunter.5|m|none|हं.|The one with the spear|wary, then curious; short breathy sounds, no words
+t0.hunter.z|m|none|हे! ... हं.|The one with the spear|wary, then curious; short breathy sounds, no words; warmly
+
+@t0.maker
+t0.maker.0|m|none|आं. ... आं.|The one who shapes stone|absorbed, patient, pleased when noticed; clicks and grunts
+t0.maker.b|m|none|हं. ... आं?|The one who shapes stone|absorbed, patient, pleased when noticed; clicks and grunts; warmly
+t0.maker.1|m|none|टक्! ... टक्! हाऽ.|The one who shapes stone|absorbed, patient, pleased when noticed; clicks and grunts
+t0.maker.d|m|none|हा हा हा! ... टक्. आं?|The one who shapes stone|absorbed, patient, pleased when noticed; clicks and grunts; amused, close to laughing
+t0.maker.2|m|none|आ-आ-आ! ... स्स्स्.|The one who shapes stone|absorbed, patient, pleased when noticed; clicks and grunts; afraid, low
+t0.maker.4|m|none|हं... हं... हं.|The one who shapes stone|absorbed, patient, pleased when noticed; clicks and grunts
+t0.maker.h|m|none|हाऽऽ! ... म्म्म्.|The one who shapes stone|absorbed, patient, pleased when noticed; clicks and grunts; warmly
+t0.maker.3|m|none|टिक्... अंहं. ... हं!|The one who shapes stone|absorbed, patient, pleased when noticed; clicks and grunts; amused, close to laughing
+t0.maker.x|m|none|आ! आ! ... स्स्.|The one who shapes stone|absorbed, patient, pleased when noticed; clicks and grunts; curt, offended
+t0.maker.5|m|none|टक्... टक्.|The one who shapes stone|absorbed, patient, pleased when noticed; clicks and grunts
+
+@t0.gatherer
+t0.gatherer.0|f|none|हे हे. ... हंऽ?|The one who digs roots|brisk, amused, warm; soft hums
+t0.gatherer.1|f|none|हं! ... म्म्म्.|The one who digs roots|brisk, amused, warm; soft hums; warmly
+t0.gatherer.2|f|none|आं-आं! ... ऊऽऽ.|The one who digs roots|brisk, amused, warm; soft hums; amused, close to laughing
+t0.gatherer.d|f|none|ही ही ही! ... म्म्म्!|The one who digs roots|brisk, amused, warm; soft hums; amused, close to laughing
+t0.gatherer.4|f|none|हूऽऽ... ओऽ?|The one who digs roots|brisk, amused, warm; soft hums
+t0.gatherer.g|f|none|आ-आ-आ! ... हं?|The one who digs roots|brisk, amused, warm; soft hums; afraid, low
+t0.gatherer.3|f|none|हंऽ... हे-हेऽ!|The one who digs roots|brisk, amused, warm; soft hums; warmly
+t0.gatherer.i|f|none|कूऽ! ... ही ही.|The one who digs roots|brisk, amused, warm; soft hums; warmly
+t0.gatherer.j|f|none|हं. ... म्म्म्.|The one who digs roots|brisk, amused, warm; soft hums; warmly
+t0.gatherer.x|f|none|हूं!|The one who digs roots|brisk, amused, warm; soft hums; curt, offended
+t0.gatherer.5|f|none|हंऽ.|The one who digs roots|brisk, amused, warm; soft hums
+
+@t0.mother
+t0.mother.0|f|none|हं! ... हं.|The mother|low, protective, tired, slowly softening; a hummed lullaby; afraid, low
+t0.mother.b|f|none|... हं.|The mother|low, protective, tired, slowly softening; a hummed lullaby
+t0.mother.1|f|none|हूं... हूं... हूंऽऽ.|The mother|low, protective, tired, slowly softening; a hummed lullaby; warmly
+t0.mother.3|f|none|स्ल्प्... आऽऽ.|The mother|low, protective, tired, slowly softening; a hummed lullaby
+t0.mother.4|f|none|हं... हं... हं. ... आं.|The mother|low, protective, tired, slowly softening; a hummed lullaby; warmly
+t0.mother.g|f|none|म्म्म्... हं हं हं.|The mother|low, protective, tired, slowly softening; a hummed lullaby; warmly
+t0.mother.2|f|none|हुं! ... श्श्श्.|The mother|low, protective, tired, slowly softening; a hummed lullaby; afraid, low
+t0.mother.i|f|none|... हंऽऽ.|The mother|low, protective, tired, slowly softening; a hummed lullaby; sad, slower
+t0.mother.x|f|none|आऽऽऽ!|The mother|low, protective, tired, slowly softening; a hummed lullaby; afraid, low
+t0.mother.5|f|none|हूंऽ.|The mother|low, protective, tired, slowly softening; a hummed lullaby
+
+@t0.elder
+t0.elder.a|m|none|आऽऽ... हं.|The eldest of them|cracked low voice, calm, slow breath; warmly
+t0.elder.b|m|none|हं... हं... आं.|The eldest of them|cracked low voice, calm, slow breath
+t0.elder.c|m|none|घ्रंऽ! ... हे हे हे.|The eldest of them|cracked low voice, calm, slow breath; amused, close to laughing
+t0.elder.d|m|none|हे हे... हं. हं.|The eldest of them|cracked low voice, calm, slow breath; warmly
+t0.elder.f|m|none|हंऽऽ... ... हं.|The eldest of them|cracked low voice, calm, slow breath; sad, slower
+t0.elder.g|m|none|आऽऽ! ... म्म्म्.|The eldest of them|cracked low voice, calm, slow breath; warmly
+t0.elder.e|m|none|म्म्म्.|The eldest of them|cracked low voice, calm, slow breath
+
+@t1.farmer
+t1.farmer.0|m|pr|कत्तो आअओ सि?|A ploughman|plain, unhurried, weathered
+t1.farmer.b|m|pr|अतिही रित्तो ण जाइ. भुत्तं तुमए?|A ploughman|plain, unhurried, weathered; warmly
+t1.farmer.1|m|pr|हलिओ म्हि. खेत्ते कम्मं करेमि.|A ploughman|plain, unhurried, weathered
+t1.farmer.d|m|pr|एहि. जवस्स भत्तं अत्थि. थोवं चेअ.|A ploughman|plain, unhurried, weathered; warmly
+t1.farmer.2|m|pr|जवा होंति, तिला अ.|A ploughman|plain, unhurried, weathered
+t1.farmer.3|m|pr|राआ दूरे वसइ. अम्हे तं ण पेच्छामो.|A ploughman|plain, unhurried, weathered
+t1.farmer.j|m|pr|पुरिसा आगच्छंति. धण्णं णेंति. णामं ण पुच्छंति.|A ploughman|plain, unhurried, weathered; curt, offended
+t1.farmer.k|m|pr|मह णामं हालो. ... पढमं केण वि पुच्छिअं.|A ploughman|plain, unhurried, weathered; warmly
+t1.farmer.4|m|pr|मेहो ण आअओ. वासं विणा खेत्तं सुक्खइ.|A ploughman|plain, unhurried, weathered; sad, slower
+t1.farmer.i|m|pr|एसा भूमी मह पिउणो. ण तं मुंचामि.|A ploughman|plain, unhurried, weathered; curt, offended
+t1.farmer.l|m|pr|वासे आगए पुणो एहि. तआ बहुअं दाहामि.|A ploughman|plain, unhurried, weathered; warmly
+t1.farmer.x|m|pr|मग्गो तहिं अत्थि.|A ploughman|plain, unhurried, weathered; curt, offended
+t1.farmer.5|m|pr|सिवं ते होउ.|A ploughman|plain, unhurried, weathered
+t1.farmer.z|m|pr|पुणो आगओ सि! मेहो कहिं पि दिट्ठो?|A ploughman|plain, unhurried, weathered; warmly
+
+@t1.herder
+t1.herder.0|m|pr|सणिअं! गावीओ भाअंति.|A cowherd|young, half-watching the cattle, breaks off
+t1.herder.b|m|pr|अण्णो तुह सद्दो. तुह गामे गावीओ अत्थि?|A cowherd|young, half-watching the cattle, breaks off; warmly
+t1.herder.1|m|pr|गामस्स गावीओ. अहं रक्खामि.|A cowherd|young, half-watching the cattle, breaks off
+t1.herder.d|m|pr|दरिद्दो गामो! ता बाला किं पिअंति?|A cowherd|young, half-watching the cattle, breaks off; amused, close to laughing
+t1.herder.2|m|pr|रण्णे वग्घो अत्थि. रत्तिं सो आअच्छइ.|A cowherd|young, half-watching the cattle, breaks off; afraid, low
+t1.herder.3|m|pr|दुद्धं पिआमि, भत्तं खामि.|A cowherd|young, half-watching the cattle, breaks off
+t1.herder.h|m|pr|अग्गी अत्थि. वेणू अत्थि. वग्घो वेणुं ण इच्छइ.|A cowherd|young, half-watching the cattle, breaks off
+t1.herder.4|m|pr|एसा अम्ह णई. एत्थ गावीओ जलं पिअंति.|A cowherd|young, half-watching the cattle, breaks off
+t1.herder.j|m|pr|एहि. एसा काला गावी संता. अंजलिं करेहि.|A cowherd|young, half-watching the cattle, breaks off; warmly
+t1.herder.k|m|pr|भद्दो तुमं. रत्तीए एत्थ चिट्ठ. दोण्हं भअं थोवं.|A cowherd|young, half-watching the cattle, breaks off; warmly
+t1.herder.x|m|pr|सिंगे लग्गे जाणिहिसि.|A cowherd|young, half-watching the cattle, breaks off; curt, offended
+t1.herder.5|m|pr|जामि. गावीओ गआओ!|A cowherd|young, half-watching the cattle, breaks off
+
+@t1.water
+t1.water.0|f|pr|किं पेच्छसि?|A woman with a water pot|lively, a little teasing; then wistful about her husband
+t1.water.1|f|pr|घडो भारिओ. तह वि णिच्चं णेमि.|A woman with a water pot|lively, a little teasing; then wistful about her husband
+t1.water.c|f|pr|मह पाआणं उल्लाइं पआइं पेच्छ. ताइं अणुगच्छ.|A woman with a water pot|lively, a little teasing; then wistful about her husband
+t1.water.d|f|pr|तुमं? जलं पाडिहिसि. सासू मं भणिहिइ!|A woman with a water pot|lively, a little teasing; then wistful about her husband; amused, close to laughing
+t1.water.3|f|pr|घरे सासू बालओ अ.|A woman with a water pot|lively, a little teasing; then wistful about her husband
+t1.water.2|f|pr|पई पवासं गओ. पंथं पेच्छामि.|A woman with a water pot|lively, a little teasing; then wistful about her husband; sad, slower
+t1.water.4|f|pr|अम्हे गाहाओ गाआमो. गामे सव्वे गाअंति.|A woman with a water pot|lively, a little teasing; then wistful about her husband
+t1.water.i|f|pr|पढमे वासे गओ. भित्तीए दिअहे गणेमि. भित्ती पुण्णा.|A woman with a water pot|lively, a little teasing; then wistful about her husband; sad, slower
+t1.water.j|f|pr|तुह मुहे महुं! मग्गे दिट्ठो जइ, भण... जलं अज्ज वि महुरं.|A woman with a water pot|lively, a little teasing; then wistful about her husband; warmly
+t1.water.k|f|pr|‘मेह, सणिअं गज्ज. एआइणी अहं.’ ... एत्तिअं जाणामि.|A woman with a water pot|lively, a little teasing; then wistful about her husband
+t1.water.l|f|pr|जो सव्वाणं अहिअं हसइ, सो.|A woman with a water pot|lively, a little teasing; then wistful about her husband; amused, close to laughing
+t1.water.x|f|pr|सीसे घडो अत्थि. तुह उवरि पडिहिइ.|A woman with a water pot|lively, a little teasing; then wistful about her husband; curt, offended
+t1.water.5|f|pr|घरं जामि.|A woman with a water pot|lively, a little teasing; then wistful about her husband
+
+@t1.spinner
+t1.spinner.0|f|pr|आअच्छ, उवविस.|A woman who spins|motherly, easy, hospitable; warmly
+t1.spinner.b|f|pr|जलं पिअ. पढमं जलं, तओ वअणं. तुह माआ अत्थि?|A woman who spins|motherly, easy, hospitable; warmly
+t1.spinner.1|f|pr|सुत्तं कत्तेमि. वत्थं होहिइ.|A woman who spins|motherly, easy, hospitable
+t1.spinner.2|f|pr|दो पुत्ता, एक्का धूआ.|A woman who spins|motherly, easy, hospitable; warmly
+t1.spinner.f|f|pr|कालो णत्थि? सुत्तं पेच्छ. कड्ढिअं तुट्टइ.|A woman who spins|motherly, easy, hospitable; amused, close to laughing
+t1.spinner.g|f|pr|ता अज्ज मं माअं भण. भुंजिअ गच्छ.|A woman who spins|motherly, easy, hospitable; sad, slower
+t1.spinner.h|f|pr|अम्मो! एवं सण्हं सुत्तं? केण कत्तिअं एअं?|A woman who spins|motherly, easy, hospitable
+t1.spinner.3|f|pr|वसंते ऊसवो होइ. तरुणा णच्चंति.|A woman who spins|motherly, easy, hospitable
+t1.spinner.4|f|pr|लोणं देहि. लोणं दूराओ आअच्छइ.|A woman who spins|motherly, easy, hospitable
+t1.spinner.k|f|pr|णच्चिअं मए. तआ केसा काला. एण्हिं तक्कू णच्चइ.|A woman who spins|motherly, easy, hospitable; warmly
+t1.spinner.l|f|pr|जो परिहइ सो ण जाणइ केण कत्तिअं. दुक्खं एअं.|A woman who spins|motherly, easy, hospitable; sad, slower
+t1.spinner.5|f|pr|पुणो आअच्छ.|A woman who spins|motherly, easy, hospitable
+t1.spinner.z|f|pr|एहि. लोणं आणिअं तुमए?|A woman who spins|motherly, easy, hospitable
+t1.spinner.m|f|pr|मह पुत्ता वि एवं भणंति. तह वि उवविस.|A woman who spins|motherly, easy, hospitable; amused, close to laughing
+
+@t1.elder
+t1.elder.0|o|pr|पुत्त, चिरं जीअ.|An old man of the village|very old, kind, slow, small pauses; warmly
+t1.elder.b|o|pr|अहं? जीविअं मए. एण्हिं तुह वारो. कहिं गच्छसि?|An old man of the village|very old, kind, slow, small pauses; amused, close to laughing
+t1.elder.1|o|pr|मह पिआ वि एत्थ आसि. पुराणो एसो गामो.|An old man of the village|very old, kind, slow, small pauses
+t1.elder.3|o|pr|पव्वए भिक्खुणो वसंति. अम्हे ताणं अण्णं देमो.|An old man of the village|very old, kind, slow, small pauses
+t1.elder.2|o|pr|पंथे वणिआ आअच्छंति. सअडेहिं वत्थाइं णेंति.|An old man of the village|very old, kind, slow, small pauses
+t1.elder.4|o|pr|देवं णमामो. रुक्खं पि णमामो.|An old man of the village|very old, kind, slow, small pauses
+t1.elder.h|o|pr|ते ण मग्गंति. जो ण मग्गइ तस्स पढमं देज्जा.|An old man of the village|very old, kind, slow, small pauses
+t1.elder.i|o|pr|मह भज्जा आसि. तीए एसो रुक्खो रोविओ. सा गआ. रुक्खो चिट्ठइ.|An old man of the village|very old, kind, slow, small pauses; sad, slower
+t1.elder.j|o|pr|तुह पआइं एत्थ चिट्ठंतु. सेसं वाऊ णेइ.|An old man of the village|very old, kind, slow, small pauses; warmly
+t1.elder.5|o|pr|गच्छ, पुत्त.|An old man of the village|very old, kind, slow, small pauses
+
+@t2.farmer
+t2.farmer.0|m|pr|एत्थ किं मग्गसि?|A farmer|dry, practical, counting the harvest in his head
+t2.farmer.b|m|pr|पेच्छ. राइणो पुरिसो ण सि?|A farmer|dry, practical, counting the harvest in his head
+t2.farmer.c|m|pr|कूवो तहिं अत्थि. रज्जुं रक्ख. मह खेत्तं दिट्ठं?|A farmer|dry, practical, counting the harvest in his head; warmly
+t2.farmer.1|m|pr|कण्हस्स रण्णो.|A farmer|dry, practical, counting the harvest in his head
+t2.farmer.3|m|pr|खेत्ते तिला मुग्गा अ.|A farmer|dry, practical, counting the harvest in his head
+t2.farmer.4|m|pr|णई समीवे वहइ. गिम्हे तणुई होइ.|A farmer|dry, practical, counting the harvest in his head
+t2.farmer.h|m|pr|ण जाणामि. तस्स माणगस्स दंडो दीहो.|A farmer|dry, practical, counting the harvest in his head; amused, close to laughing
+t2.farmer.2|m|pr|धण्णस्स भाओ रण्णो होइ. सेसं अम्हाणं.|A farmer|dry, practical, counting the harvest in his head
+t2.farmer.j|m|pr|णईए खड्डं खणामि. जलं सणिअं आगच्छइ. अम्हे वि चिट्ठामो.|A farmer|dry, practical, counting the harvest in his head; sad, slower
+t2.farmer.k|m|pr|तंबपट्टे लिहंति. वाइउं ण जाणामि. खेत्तं तं चेअ, सामी णवो.|A farmer|dry, practical, counting the harvest in his head
+t2.farmer.x|m|pr|पढमं एक्को आगओ. तओ बीओ. एण्हिं तुमं. गच्छ एत्तो.|A farmer|dry, practical, counting the harvest in his head; curt, offended
+t2.farmer.5|m|pr|सिवं ते होउ.|A farmer|dry, practical, counting the harvest in his head
+
+@t2.herder
+t2.herder.0|m|pr|अरे, को तुमं?|A cowherd|quick, suspicious at first, then proud of his night watch
+t2.herder.b|m|pr|ण भाआमि. ... चोरो वि एवं भणइ.|A cowherd|quick, suspicious at first, then proud of his night watch; warmly
+t2.herder.c|m|pr|मह दंडो अत्थि. तुह णत्थि.|A cowherd|quick, suspicious at first, then proud of his night watch; curt, offended
+t2.herder.1|m|pr|गावीओ णईं णेमि.|A cowherd|quick, suspicious at first, then proud of his night watch
+t2.herder.2|m|pr|रत्तिं चोरा आअच्छंति. अहं जग्गामि.|A cowherd|quick, suspicious at first, then proud of his night watch
+t2.herder.3|m|pr|राअपुरिसा आअआ. भूमिं मिणंति.|A cowherd|quick, suspicious at first, then proud of his night watch
+t2.herder.4|m|pr|गीअं सुणसि? दूरे को वि गाअइ.|A cowherd|quick, suspicious at first, then proud of his night watch; warmly
+t2.herder.i|m|pr|एक्का गआ. रत्ता आसि. तीए वच्छो अज्ज वि सद्दावेइ.|A cowherd|quick, suspicious at first, then proud of his night watch; sad, slower
+t2.herder.j|m|pr|गाआमि. माणुसाणं पुरओ ण. रत्तीए, गावीणं पासे.|A cowherd|quick, suspicious at first, then proud of his night watch
+t2.herder.k|m|pr|माऊए गीअं. सा पीसंती गाअइ.|A cowherd|quick, suspicious at first, then proud of his night watch; warmly
+t2.herder.5|m|pr|अहं जामि.|A cowherd|quick, suspicious at first, then proud of his night watch
+
+@t2.water
+t2.water.0|f|pr|मग्गं देहि. घडो भरिओ.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child
+t2.water.b|f|pr|भद्दो सि. कुओ आगओ? पाएसु पंको.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child; warmly
+t2.water.c|f|pr|हत्थे पसारेहि. उवरि देमि.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child
+t2.water.1|f|pr|सेलम्मि देवउलं खणंति.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child
+t2.water.3|f|pr|बालओ जरिओ. वेज्जो दूरे.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child; sad, slower
+t2.water.g|f|pr|अण्णाओ सि. गामस्स रीई. मए ण कआ.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child
+t2.water.h|f|pr|मह देअरो वि गच्छइ. पहाए काला केसा, संझाए धवला. सिलाए रओ.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child
+t2.water.2|f|pr|एअं मह घरं. भित्ती मट्टिआए.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child
+t2.water.j|f|pr|तिण्णि रत्तीओ. णिडाले उल्लं वत्थं देमि. ... चिट्ठामि जइ, रोइस्सं. गच्छामि.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child; sad, slower
+t2.water.k|f|pr|गआ अहं. सीअलं आसि. मए भणिए सिला वि भणइ.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child; warmly
+t2.water.4|f|pr|सो खेत्ते. संझाए आअच्छइ.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child
+t2.water.m|f|pr|बालस्स णामं. दुवे वारे सुअं.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child; warmly
+t2.water.x|f|pr|मग्गो सव्वाणं, घडो मह. लग्गे उल्लो होहिसि.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child; curt, offended
+t2.water.5|f|pr|घरं जामि.|A woman with a water pot|out of breath, brisk; worry shows when she speaks of the child
+
+@t2.potter
+t2.potter.0|f|pr|घडं किणसि?|The potter’s wife|a seller’s cheerful voice; softer about her daughter
+t2.potter.1|f|pr|धण्णं देहि, घडं गेण्ह.|The potter’s wife|a seller’s cheerful voice; softer about her daughter
+t2.potter.c|f|pr|पेच्छणे धण्णं ण लग्गइ. एक्कवारं ताडेहि.|The potter’s wife|a seller’s cheerful voice; softer about her daughter; amused, close to laughing
+t2.potter.d|f|pr|ता किं तुह? वत्ता? गीअं?|The potter’s wife|a seller’s cheerful voice; softer about her daughter
+t2.potter.2|f|pr|मह पई चक्कं भमाडेइ.|The potter’s wife|a seller’s cheerful voice; softer about her daughter
+t2.potter.g|f|pr|सच्चं भणिअं. अण्णो ण भणिहिइ. एअं गेण्ह, भद्दं.|The potter’s wife|a seller’s cheerful voice; softer about her daughter
+t2.potter.3|f|pr|धूआ परिणीआ. सा परगामे.|The potter’s wife|a seller’s cheerful voice; softer about her daughter; warmly
+t2.potter.i|f|pr|एसा रेहा मह. सव्वेसु घडेसु एक्का. दूरे गामे दिट्ठा जइ, सो मह घडो.|The potter’s wife|a seller’s cheerful voice; softer about her daughter
+t2.potter.j|f|pr|तीए घरे मह घडो अत्थि. जलं भरंती तं छिवइ.|The potter’s wife|a seller’s cheerful voice; softer about her daughter; sad, slower
+t2.potter.4|f|pr|ऊसवे दीवा जलंति.|The potter’s wife|a seller’s cheerful voice; softer about her daughter; warmly
+t2.potter.x|f|pr|तुमं वि मट्टिआ. भग्गे ण वज्जिहिसि.|The potter’s wife|a seller’s cheerful voice; softer about her daughter; curt, offended
+t2.potter.5|f|pr|पुणो आअच्छ.|The potter’s wife|a seller’s cheerful voice; softer about her daughter
+
+@t2.elder
+t2.elder.0|o|pr|उवविस. तुमं परिस्संतो.|An old man of the village|slow, wry, has outlived kings; grief under the last answer
+t2.elder.b|o|pr|अहं वि. मह समो पुराणो. को तुह मग्गं पेच्छइ?|An old man of the village|slow, wry, has outlived kings; grief under the last answer; warmly
+t2.elder.1|o|pr|एसो पुणअविसओ. मह गामो एत्थ.|An old man of the village|slow, wry, has outlived kings; grief under the last answer
+t2.elder.d|o|pr|ता चिरं मा चिट्ठ. मह पुत्तो वि ‘एमि’ भणिअं.|An old man of the village|slow, wry, has outlived kings; grief under the last answer
+t2.elder.f|o|pr|ता अम्हे दोण्णि. उवविस. दोण्हं एक्का छाआ.|An old man of the village|slow, wry, has outlived kings; grief under the last answer; warmly
+t2.elder.2|o|pr|पुव्वं अण्णो राआ आसि. अम्हे ते च्चिअ.|An old man of the village|slow, wry, has outlived kings; grief under the last answer; amused, close to laughing
+t2.elder.3|o|pr|बम्हणो सक्कअं भणइ. अम्हे पाइअं भणामो.|An old man of the village|slow, wry, has outlived kings; grief under the last answer
+t2.elder.4|o|pr|जुज्झं दूरे. तह वि पुत्तो गओ.|An old man of the village|slow, wry, has outlived kings; grief under the last answer; sad, slower
+t2.elder.j|o|pr|रुण्णं सव्वासु भासासु समं. करो वि.|An old man of the village|slow, wry, has outlived kings; grief under the last answer; amused, close to laughing
+t2.elder.k|o|pr|तआ अंबस्स पल्लवा आसि. एण्हिं फलाइं देइ.|An old man of the village|slow, wry, has outlived kings; grief under the last answer; sad, slower
+t2.elder.l|o|pr|पहिआणं. को वि तं पेच्छिहिइ.|An old man of the village|slow, wry, has outlived kings; grief under the last answer; warmly
+t2.elder.w|o|pr|ण. एअस्स रुक्खस्स छाआ चेअ मह. उवविस.|An old man of the village|slow, wry, has outlived kings; grief under the last answer; warmly
+t2.elder.5|o|pr|गच्छ, पुत्त.|An old man of the village|slow, wry, has outlived kings; grief under the last answer
+
+@t3.farmer
+t3.farmer.0|m|mr|रामराम पावणं! कंच्या गावचं म्हणायचं? आन् ही कापडं कसली वो?|A farmer|broad Mavali speech, sturdy, relieved, laughs easily
+t3.farmer.b|m|mr|जागा? आवो, जागाच जागा हाय, मान्सं न्हाईत! हातात काम हाय का काही? नांगुर येतो?|A farmer|broad Mavali speech, sturdy, relieved, laughs easily; warmly
+t3.farmer.1|m|mr|दुष्काळात पार घाटाखाली गेल्तो. पंतांनी सांगावा धाडला, या म्हणून. आलो बघा, दोन बैलं घिऊन.|A farmer|broad Mavali speech, sturdy, relieved, laughs easily
+t3.farmer.2|m|mr|पयल्या सालाला अगदी थोडका. दरसाल जरा जरा वाढवत्यात. एकदम मान मुरगाळत न्हाईत, येवढं बरं.|A farmer|broad Mavali speech, sturdy, relieved, laughs easily
+t3.farmer.f|m|mr|आरं वा! हात दावा... हे काय! लोण्याचं हायत व्हय! दोन दिसात फोड येतील, चार दिसात भाकर गोड लागंल.|A farmer|broad Mavali speech, sturdy, relieved, laughs easily; amused, close to laughing
+t3.farmer.3|m|mr|लांडग्यांची! माणसं गेली आन् लांडगी आली. एक मारून दावला की पंत इनाम देत्यात.|A farmer|broad Mavali speech, sturdy, relieved, laughs easily; amused, close to laughing
+t3.farmer.h|m|mr|दुष्काळात धाकटा गेला माझा. बैल इकला, मग भांडी... पोरगं इकायची बी मान्सं हुती. आम्ही न्हाई इकलं. गेला, पन आमचाच ऱ्हायला.|A farmer|broad Mavali speech, sturdy, relieved, laughs easily; sad, slower
+t3.farmer.4|m|mr|शिवबा? बघितलाय की! आमच्या पोरांत मिसळतंय. दहा वर्साचं हाय, पन डोळं बघा त्याचं.|A farmer|broad Mavali speech, sturdy, relieved, laughs easily; warmly
+t3.farmer.j|m|mr|म्या एकट्यानं न्हाई. चौघं जण इळं आन् काठ्या घिऊन गेलो. यक गावला, बाकीचं पळालं.|A farmer|broad Mavali speech, sturdy, relieved, laughs easily; warmly
+t3.farmer.k|m|mr|आवो, सांजच्याला या. बायकोला सांगतो, एक भाकर ज्यास्ती टाक. दुष्काळानंतर हेच शिकलोय: पावण्याला आधी.|A farmer|broad Mavali speech, sturdy, relieved, laughs easily; warmly
+t3.farmer.x|m|mr|बरं! लांडग्यांनी बी इचारत न्हाई आम्ही, सरळ काठी घालतो. तुम्हाला इचारलं, चूक झाली.|A farmer|broad Mavali speech, sturdy, relieved, laughs easily; curt, offended
+t3.farmer.5|m|mr|बरं, येतो. बैलं ताटकळल्यात.|A farmer|broad Mavali speech, sturdy, relieved, laughs easily
+t3.farmer.z|m|mr|आलात व्हय! आन् तेच कापडं! बरं, आज नांगुर धरणार का निस्तं बघणार?|A farmer|broad Mavali speech, sturdy, relieved, laughs easily; warmly
+
+@t3.soldier
+t3.soldier.0|m|mr|थांबा. कुठलं तुम्ही? दस्तक हाय का बरोबर?|A soldier of the guard|bluff, official at first, then homesick; curt, offended
+t3.soldier.b|m|mr|चुकला? या वाटंला कुनी चुकत न्हाई, समदे मुद्दामच येत्यात. खरं सांगा: निजामशाहीचं का मोगलाचं?|A soldier of the guard|bluff, official at first, then homesick
+t3.soldier.1|m|mr|शहाजीराजांचा. राजं आदिलशाहीत, तिकडं कर्नाटकात. आम्ही हितं त्यांची जहागीर राखतो.|A soldier of the guard|bluff, official at first, then homesick
+t3.soldier.d|m|mr|कुनाचाच न्हाई! आरं, मग तर मला हेवा वाटतुया तुमचा.|A soldier of the guard|bluff, official at first, then homesick; amused, close to laughing
+t3.soldier.3|m|mr|आधी निजामशाही. ती बुडाली. मग मोगल, मग आदिलशाही. पोटासाठी तलवार, मालक बदलत ऱ्हातो.|A soldier of the guard|bluff, official at first, then homesick
+t3.soldier.2|m|mr|मिळतो... कधी वेळंवर, कधी सहा महिन्यानं. होनाचं तोंड बघाय मिळत न्हाई, रुपयं आन् रुकंच.|A soldier of the guard|bluff, official at first, then homesick
+t3.soldier.h|m|mr|घर भोरच्या खाली. पोरगी झाली तवा म्या विजापुराकडं हुतो. आता चार वर्साची हाय, मला ‘पावणं’ म्हनती.|A soldier of the guard|bluff, official at first, then homesick; sad, slower
+t3.soldier.4|m|mr|हळू बोला की!... वाटतं. पन असलं काही बोलायचं नसतं. उगा जीभ जायची.|A soldier of the guard|bluff, official at first, then homesick; afraid, low
+t3.soldier.j|m|mr|काचंच्या बांगड्या घेतल्यात जुन्नरच्या बाजारातनं. भाल्याला बांधून ठिवल्यात, फुटू नये म्हून.|A soldier of the guard|bluff, official at first, then homesick; warmly
+t3.soldier.k|m|mr|... पोरं खेळत्यात बघा तितं, मावळातली. त्यांच्यात एक म्होरक्या हाय. बास, येवढंच बोललो. जावा आता.|A soldier of the guard|bluff, official at first, then homesick; afraid, low
+t3.soldier.x|m|mr|जीभ लांब हाय. वेशीभायेर रात काढली, की कमी हुती. लांडगी लई शिकवत्यात.|A soldier of the guard|bluff, official at first, then homesick; curt, offended
+t3.soldier.y|m|mr|हूं. जा मग. सकाळी दिसलात, तर बोलू.|A soldier of the guard|bluff, official at first, then homesick; curt, offended
+t3.soldier.5|m|mr|जावा. अंधार पडायच्या आत वेशीत या.|A soldier of the guard|bluff, official at first, then homesick
+
+@t3.water
+t3.water.0|f|mr|अगंबाई! कोण वो तुम्ही? वाटंत असं उभं ऱ्हाऊ नगा, धक्का लागंल.|A woman off for water|young wife, quick, playful; lowers her voice about her mother-in-law
+t3.water.b|f|mr|अगंबाई! बाप्याच्या डोक्यावर घागर बघितली तर गाव गोळा हुईल! तुमच्या गावात बाप्ये पाणी भरत्यात व्हय?|A woman off for water|young wife, quick, playful; lowers her voice about her mother-in-law; amused, close to laughing
+t3.water.1|f|mr|मुठेवरनं. सकाळी चार खेपा, सांजच्याला दोन. मान मोडती, पन तिथंच तर बोलाया मिळतं!|A woman off for water|young wife, quick, playful; lowers her voice about her mother-in-law
+t3.water.d|f|mr|समदं? दळण बी? ... आवो, तुमच्या गावात एखादी जागा हाय का सुनंला?|A woman off for water|young wife, quick, playful; lowers her voice about her mother-in-law; amused, close to laughing
+t3.water.f|f|mr|कुनाची म्हस व्याली, कुनाची सून पळाली. आन् आता यकच: जिजाबाई. देवळात येत्यात, आन् आमच्यासारखीच्या शेजारी बसत्यात.|A woman off for water|young wife, quick, playful; lowers her voice about her mother-in-law
+t3.water.2|f|mr|सासू, दीर, जाऊ, आन् माझी दोन. सासूला सांगू नगा हं, म्यां इथं बोलत बसले ते!|A woman off for water|young wife, quick, playful; lowers her voice about her mother-in-law; amused, close to laughing
+t3.water.4|f|mr|हो तर! देवळात येत्यात. पालखी बाजूला ठिऊन बायांशी बोलत्यात. ‘पोटाला मिळतं का’ म्हनून इचारलं मला.|A woman off for water|young wife, quick, playful; lowers her voice about her mother-in-law; warmly
+t3.water.3|f|mr|जोंधळ्याची भाकर आन् अंबाडीची भाजी. कालवणात मीठ जपूनच. मीठ म्हाग झालंय.|A woman off for water|young wife, quick, playful; lowers her voice about her mother-in-law
+t3.water.j|f|mr|व्हय. मागल्या टायमाला दोन दिस बोलली न्हाई ती.|A woman off for water|young wife, quick, playful; lowers her voice about her mother-in-law; afraid, low
+t3.water.k|f|mr|म्या म्हनलं, आईसाब, मिळतं, पन पयलं धाकट्याला वाढते. त्यांनी माझा हात धरला. हा. अजून धुवावासा वाटत न्हाई.|A woman off for water|young wife, quick, playful; lowers her voice about her mother-in-law; warmly
+t3.water.x|f|mr|सासऱ्याची न्हाई, माझी! दिसातनं सहा डाव येते म्या हितनं. तुम्ही कितीदा आलात?|A woman off for water|young wife, quick, playful; lowers her voice about her mother-in-law; curt, offended
+t3.water.5|f|mr|येते बाई. घागर रिकामीच हाय अजून!|A woman off for water|young wife, quick, playful; lowers her voice about her mother-in-law
+
+@t3.warkari
+t3.warkari.0|o|mr|रामकृष्णहरी. माउली, दमलासा जणू. टेका जरा.|An old Warkari|gentle, sing-song, soft chuckle; drops into reverence; warmly
+t3.warkari.b|o|mr|कुठं निघालासा, माउली? पंढरीला न्हाई म्हना. तिकडं जाणाऱ्याचं पाय असं थकत न्हाईत.|An old Warkari|gentle, sing-song, soft chuckle; drops into reverence; warmly
+t3.warkari.1|o|mr|देहूसनं. तिथं तुकोबा म्हनून एक वाणी हाय. कीर्तनाला उभा राहिला, की मान्सं घर इसरत्यात.|An old Warkari|gentle, sing-song, soft chuckle; drops into reverence
+t3.warkari.d|o|mr|बरं झालं! त्याला बी कुठं म्हायती हाय तुमी मानत न्हाई म्हून? त्यो इचारत न्हाई. पानी घ्या.|An old Warkari|gentle, sing-song, soft chuckle; drops into reverence; amused, close to laughing
+t3.warkari.f|o|mr|मग माझ्यासारखंच. दुष्काळात घर गेलं, तवा म्या बी असाच वाटंला लागलो. वाट म्हनली, चल.|An old Warkari|gentle, sing-song, soft chuckle; drops into reverence; warmly
+t3.warkari.3|o|mr|दर आषाढीला. दुष्काळात बी गेल्तो. वाटंवर मेलेली मान्सं पडल्याली... पाय उचलत नव्हतं, पन गेलो.|An old Warkari|gentle, sing-song, soft chuckle; drops into reverence
+t3.warkari.2|o|mr|‘जो गांजलेला, त्याला आपला म्हण. त्योच साधू.’ येवढंच. यात संस्कृत काय आलं? मला अडाण्याला बी कळतं.|An old Warkari|gentle, sing-song, soft chuckle; drops into reverence; warmly
+t3.warkari.i|o|mr|येतो की. शूद्रानं वेद सांगायचा न्हाई म्हनत्यात. तुकोबा हसतो. म्हनतो, म्या वेद कुठं सांगतो, म्या निस्ता रडतो विठ्ठलापुढं.|An old Warkari|gentle, sing-song, soft chuckle; drops into reverence
+t3.warkari.j|o|mr|बायको, दोन लेकी. ... पुरलं न्हाई, येवढा जीव नव्हता हातात. इठ्ठलाला म्हनलं, तूच बघ. म्हून दरसाल जातो, इचारायला... बघतोस ना त्यांच्याकडं?|An old Warkari|gentle, sing-song, soft chuckle; drops into reverence; sad, slower
+t3.warkari.4|o|mr|वाटंवर न्हाई. तिथं समदे एकमेकांच्या पाया पडत्यात. पन देवळाचं दार आलं, की पुन्हा त्येच... चोखोबापास्नं चालत आलंय.|An old Warkari|gentle, sing-song, soft chuckle; drops into reverence
+t3.warkari.l|o|mr|चार पावलं संगं चाललो, की मान्सं आपली हुत्यात. तुमचं बी चार पावलं झाली बघा माझ्याबरोबर.|An old Warkari|gentle, sing-song, soft chuckle; drops into reverence; warmly
+t3.warkari.5|o|mr|रामकृष्णहरी. सावकाश जा.|An old Warkari|gentle, sing-song, soft chuckle; drops into reverence
+
+@t3.grandmother
+t3.grandmother.0|g|mr|काय रं बाळा, कुणाचं तू? ये, सावलीला ये.|An old woman|cracked old voice, scolding tenderness, sudden silences; warmly
+t3.grandmother.b|g|mr|जेवलास का? ... खोटं नगं बोलू, पोट दिसतं मला. ही घे, ताकातली भाकर.|An old woman|cracked old voice, scolding tenderness, sudden silences; warmly
+t3.grandmother.c|g|mr|माझ्यापरीस समदेच बाळं! म्या अहमदनगरची चांदबिबी बघितल्याली हाय. तू काय बघितलंस?|An old woman|cracked old voice, scolding tenderness, sudden silences; amused, close to laughing
+t3.grandmother.1|g|mr|हितंच... पदरात नात हुती. त्या मुरारपंतानं गाढवांचा नांगर फिरवला बघ. म्या तोंड फिरवलं न्हाई, समदं बघितलं.|An old woman|cracked old voice, scolding tenderness, sudden silences; sad, slower
+t3.grandmother.f|g|mr|मला? म्या खाल्लंय सकाळी. खा रं तू. आन् सांग, तुझी माय कुटं हाय?|An old woman|cracked old voice, scolding tenderness, sudden silences; warmly
+t3.grandmother.g|g|mr|बरं, नगं. दुष्काळात कुनी ‘पोट भरलंय’ म्हनत नव्हतं. येवढंच बरं वाटलं ऐकून.|An old woman|cracked old voice, scolding tenderness, sudden silences; curt, offended
+t3.grandmother.h|g|mr|पळाले. पन नातीचं बोट सुटलं गर्दीत. ... तीन दिसांनी सापडली, जळक्या वाड्यात, मांजरीसंगं बसल्याली. तवापास्नं ती आगीजवळ जात न्हाई.|An old woman|cracked old voice, scolding tenderness, sudden silences; sad, slower
+t3.grandmother.2|g|mr|आता सकाळी कोंबडा आरवतो. त्या वर्सी कोंबडा बी नव्हता रं. मान्सापेक्षा त्याचाच आवाज गोड वाटतो.|An old woman|cracked old voice, scolding tenderness, sudden silences; warmly
+t3.grandmother.4|g|mr|मुलगी काय शिकनार? दळण, कांडण, शेण. माझी नात मात्र गोष्टी लई सांगती. तिला लिवाया आलं असतं तर... जाऊ दे.|An old woman|cracked old voice, scolding tenderness, sudden silences
+t3.grandmother.k|g|mr|म्या मेल्यावर बी कुनी म्हनंल, आजी असं सांगायची. बास. त्येच लिवणं आमचं. ... ये परत. भाकर ठिवते.|An old woman|cracked old voice, scolding tenderness, sudden silences; warmly
+t3.grandmother.5|g|mr|जा बाबा. उपाशी ऱ्हाऊ नगंस कुठं.|An old woman|cracked old voice, scolding tenderness, sudden silences
+
+@t3.boy
+t3.boy.0|b|mr|तुम्ही कोण? तुमच्याकडं घोडा हाय का?|A boy|bursting with energy, boasting, breathless
+t3.boy.b|b|mr|म्या व्हय! ही काठी हाय ना, हिचं नाव वारा. बसा मागं. ... हळू! लाथ मारती अनोळख्याला.|A boy|bursting with energy, boasting, breathless; amused, close to laughing
+t3.boy.1|b|mr|लढाई! म्या मावळा, आन् गण्या मोगल. गण्या रोज रडतो, कारण रोज त्यालाच मोगल करतो आम्ही.|A boy|bursting with energy, boasting, breathless
+t3.boy.d|b|mr|बरं... बघू. तुम्ही कोण होनार? मावळा का मोगल?|A boy|bursting with energy, boasting, breathless; warmly
+t3.boy.2|b|mr|गड चढणार! आजोबा म्हनत्यात शेत बघ. शेत काय, बसल्या जागी असतं. गड बोलावतो बघा!|A boy|bursting with energy, boasting, breathless
+t3.boy.g|b|mr|भारी! तुम्ही म्होटे हायसा, तुमचा गड म्होटा. आजपास्नं तुम्ही आमचे सरनोबत. खोटं न्हाई, आईची आन!|A boy|bursting with energy, boasting, breathless; warmly
+t3.boy.4|b|mr|गूळ! आन् भुईतनं काढलेलं हिरवं कांदं. आय म्हनती तोंडाला वास येतो. येऊ दे की!|A boy|bursting with energy, boasting, breathless; amused, close to laughing
+t3.boy.3|b|mr|पंतोजी वट्यावर बसून पोरांना धुळाक्षरं शिकवत्यात. बामनाच्या पोरांना. आम्ही लांबनं बघतो.|A boy|bursting with energy, boasting, breathless
+t3.boy.x|b|mr|तुम्हाला दिसत न्हाई, म्हून काय झालं! म्होट्यांना काहीच दिसत न्हाई.|A boy|bursting with energy, boasting, breathless; curt, offended
+t3.boy.5|b|mr|ए गण्या! थांब, मी आलो!|A boy|bursting with energy, boasting, breathless
+
+@t4.soldier
+t4.soldier.0|m|mr|थांब! ... अरे, घाबरलात काय? सवय झालीय. वर्षभर दुसरं काही बोललोच नाही.|A soldier back from the north|hoarse, swaggering, then suddenly quiet; amused, close to laughing
+t4.soldier.1|m|mr|यमुना बघितली. गहू बघितला, नजर जाईल तिथपर्यंत. आणि थंडी... हाडात शिरते हो. आपल्या माणसाला नाही सोसत.|A soldier back from the north|hoarse, swaggering, then suddenly quiet
+t4.soldier.c|m|mr|घ्या, घेतला. ... तुम्ही लष्करात नाही, हे चालण्यावरूनच दिसतं. काय करता मग पोटाला?|A soldier back from the north|hoarse, swaggering, then suddenly quiet
+t4.soldier.d|m|mr|शांतता! बोलायला बरी आहे. दिल्लीच्या वाटेवर म्हणून बघा. ... पण खरं सांगू? झोपेत मीही तेच मागतो.|A soldier back from the north|hoarse, swaggering, then suddenly quiet; curt, offended
+t4.soldier.f|m|mr|एका रात्री पाणी घोड्याच्या मिशीवर गोठलं. गोविंदा म्हणाला, घोडा म्हातारा झाला रे! ... गोविंदा राहिला तिकडेच.|A soldier back from the north|hoarse, swaggering, then suddenly quiet; amused, close to laughing
+t4.soldier.2|m|mr|थोरला भाऊ. आई अजून ताट वाढते त्याचं, संक्रांतीला. कुणी मेला म्हणून सांगितलं नाही ना... म्हणून.|A soldier back from the north|hoarse, swaggering, then suddenly quiet; sad, slower
+t4.soldier.3|m|mr|दहा महिन्यांचं थकलंय. सावकाराकडे घोडं गहाण. लढाई सोपी हो, घरी परत येणं महाग पडतं.|A soldier back from the north|hoarse, swaggering, then suddenly quiet
+t4.soldier.i|m|mr|पेठेच्या तोंडाशी उभा आहे सकाळपासून. आत जात नाही. आई आधी माझ्या मागं बघेल... तो आलाय का म्हणून.|A soldier back from the north|hoarse, swaggering, then suddenly quiet
+t4.soldier.4|m|mr|हैदरावर म्हणतात. कर्नाटकात. बायको म्हणते, आता शेत बघा. शेतात कुणी नगारा वाजवत नाही ना!|A soldier back from the north|hoarse, swaggering, then suddenly quiet
+t4.soldier.k|m|mr|... नको. जातो मी. तुम्ही बोललात, बरं झालं. दोन पावलं हलकी वाटतायत.|A soldier back from the north|hoarse, swaggering, then suddenly quiet; warmly
+t4.soldier.x|m|mr|तोंड सांभाळून! तुमच्या पेठेत दिवे लागतात ना रात्री? ते आम्ही तिकडे थंडीत मरतो म्हणून.|A soldier back from the north|hoarse, swaggering, then suddenly quiet; curt, offended
+t4.soldier.5|m|mr|जा, सावकाश. आणि रात्री फिरू नका, गस्त असते.|A soldier back from the north|hoarse, swaggering, then suddenly quiet
+
+@t4.gardener
+t4.gardener.0|m|mr|थांबा जरा, धनी. पाटी ठिवली तितं... पाठ मोडली माझी! बोला, काय पायजे?|A gardener bringing in vegetables|out of breath from the load, cheerful, rural
+t4.gardener.b|m|mr|आरं देवा! हळू... हां. किरपा झाली. पुण्यातला मानूस न्हाई तुम्ही.|A gardener bringing in vegetables|out of breath from the load, cheerful, rural; warmly
+t4.gardener.1|m|mr|घेवडा, कारली, आन् खाली थोडी भेंडी. पहाटं हडपसरनं निघालो. वाड्यासमोर पयली जागा धरायची तर येवढं करावंच लागतं.|A gardener bringing in vegetables|out of breath from the load, cheerful, rural
+t4.gardener.d|m|mr|मग एक काम करा की. हा कागद वाचून दावा. कारकुनानं दिलाय, आन् म्हनला, सोमवारी ये. लिवलंय काय, त्ये सांगितलंच न्हाई.|A gardener bringing in vegetables|out of breath from the load, cheerful, rural
+t4.gardener.2|m|mr|सा-सात आणे, लई झालं तर. त्यातनं जागेचं पट्टी, आन् कोतवालाच्या शिपायाला फुकट दोन कारली!|A gardener bringing in vegetables|out of breath from the load, cheerful, rural; curt, offended
+t4.gardener.g|m|mr|घ्या. आन् भाव इचारला न्हाई! आधी भाव इचारावा मानसानं.|A gardener bringing in vegetables|out of breath from the load, cheerful, rural; warmly
+t4.gardener.h|m|mr|तुम्हाला बी न्हाई? मग कुणाकडं तरी जावंच लागंल.|A gardener bringing in vegetables|out of breath from the load, cheerful, rural; warmly
+t4.gardener.i|m|mr|भाडं वाढवलं आसंल, जागेचं. मागल्याच म्हैन्यात वाढवलंय. आन् पोरीचं लगीन हाय.|A gardener bringing in vegetables|out of breath from the load, cheerful, rural; afraid, low
+t4.gardener.j|m|mr|न्हाई दिलं, तर पाटी उलटी करतो. यकदा सांगितलं म्या वाड्यावर. त्यांनी शिपायाला बोलावलं... त्योच शिपाई आला!|A gardener bringing in vegetables|out of breath from the load, cheerful, rural
+t4.gardener.3|m|mr|वरुणराजाची किरपा. विहिरीला पाणी हाय. सारा भरून पोटापुरतं ऱ्हातं, मग कुनाला नावं ठेवायची?|A gardener bringing in vegetables|out of breath from the load, cheerful, rural; warmly
+t4.gardener.4|m|mr|बघाया बरं. ऱ्हायाला नगं. हितं शेजारी कोण ते शेजाऱ्याला ठावं नसतं!|A gardener bringing in vegetables|out of breath from the load, cheerful, rural
+t4.gardener.x|m|mr|वाट? पहाटं दोन कोस डोक्यावर घिऊन आलोय, तवा तुमच्या ताटात भाजी पडती. तुम्हीच सरका.|A gardener bringing in vegetables|out of breath from the load, cheerful, rural; curt, offended
+t4.gardener.y|m|mr|आवो, गरिबाच्या काळजाशी खेळू नगा. कारल्यापरीस कडू बोललात.|A gardener bringing in vegetables|out of breath from the load, cheerful, rural; curt, offended
+t4.gardener.5|m|mr|निघतो. ऊन चढलं की भाजी माना टाकती.|A gardener bringing in vegetables|out of breath from the load, cheerful, rural
+
+@t4.water
+t4.water.0|f|mr|अगंबाई, बघता काय? हात लावा की जरा, घागर उतरवते. ... नको, राहू द्या. सांडायची!|A woman from the water tank|quick, gossiping, laughing; then practical; amused, close to laughing
+t4.water.b|f|mr|वा! सांडली नाही की! आमच्या ह्यांना दाखवायला हवं. कुठल्या वाड्यात उतरलात? एकटेच का?|A woman from the water tank|quick, gossiping, laughing; then practical; warmly
+t4.water.2|f|mr|गोखल्यांची सून माहेरी गेली, ती आलीच नाही. सासू म्हणते आजारी आहे. आजारी कसली! मीही गेले असते.|A woman from the water tank|quick, gossiping, laughing; then practical; amused, close to laughing
+t4.water.d|f|mr|मग आमच्या ओसरीवर जेवा आज. बायका आत, तुम्ही बाहेर, पण आमटी एकच! नाव काय सांगू सासूबाईंना?|A woman from the water tank|quick, gossiping, laughing; then practical; warmly
+t4.water.f|f|mr|वाड्यावरचे? अगंबाई... मग मी गोखल्यांचं काही बोललेच नाही हं! पाणी छान आहे कात्रजचं, पेशव्यांची कृपा.|A woman from the water tank|quick, gossiping, laughing; then practical; afraid, low
+t4.water.3|f|mr|आठव्या वर्षी. आठवतं ते एवढंच, की झोप येत होती आणि बाशिंग टोचत होतं.|A woman from the water tank|quick, gossiping, laughing; then practical; sad, slower
+t4.water.h|f|mr|आजारी! अहो, तिला मूल नाही सहा वर्षं. तेवढंच आजारपण. दुसरी करायची म्हणतायत. कुणी त्याला आजारी म्हणत नाही, बघा.|A woman from the water tank|quick, gossiping, laughing; then practical
+t4.water.i|f|mr|बघा हं, चव घ्याल तर इथेच राहाल. येताना एक करा: सासूबाईंना म्हणा, आमटी तुमच्या हातची वाटते!|A woman from the water tank|quick, gossiping, laughing; then practical; amused, close to laughing
+t4.water.j|f|mr|माहेर म्हणजे विहिरीतलं चांदणं. दिसतं, हाताला लागत नाही. ... जाऊ दे. घागर भरू या, नाहीतर रडू येईल.|A woman from the water tank|quick, gossiping, laughing; then practical; sad, slower
+t4.water.4|f|mr|शिकवून कुठे नेऊ? अक्षर आलं की बाई विधवा होते म्हणतात. खोटं असेल हो... पण हिंमत कोण करणार?|A woman from the water tank|quick, gossiping, laughing; then practical
+t4.water.5|f|mr|येते हं. घागर भरली, की गप्पा जड होतात.|A woman from the water tank|quick, gossiping, laughing; then practical
+
+@t4.wife
+t4.wife.0|f|mr|कोण पाहिजे आपल्याला? घरात पुरुषमाणूस नाही आत्ता.|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question; curt, offended
+t4.wife.b|f|mr|मग तिथूनच बोला, उंबऱ्याबाहेर. कुठे जायचंय आपल्याला? आणि हा पोशाख... आपण नाटकमंडळीतले तर नाही?|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question; warmly
+t4.wife.c|f|mr|माझ्याशी? ... (मागे बघते) शेजारणीला ऐकू जाईल असं बोला. म्हणजे ती उगाच काही जोडणार नाही.|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question
+t4.wife.d|f|mr|हूं! हे ह्यांच्यासमोर बोला एकदा. ... पण खरं सांगू? ते घरात असले, की स्वयंपाकघरच बाहेर पडल्यासारखं वाटतं.|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question; amused, close to laughing
+t4.wife.1|f|mr|वरणभात, आळूची भाजी, आणि पानात लिंबू. सणाला पुरणपोळी. पाहुणे आले, की दहा-दहा पानं असतात.|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question
+t4.wife.3|f|mr|हळदीकुंकवाला! पेशव्यांची बायको, पण चेहरा काळजीत. त्यांच्या तब्येतीसाठी किती उपास करतात म्हणून सांगू!|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question
+t4.wife.2|f|mr|सोवळ्यात स्वयंपाक, मग दळण, मग पोथी ऐकायला देवळात. तेवढाच काय तो पाय मोकळा होतो.|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question
+t4.wife.4|f|mr|असं कुणी विचारतं का हो?... मला एकदा काशी बघायचीय. कुणाच्या मागून नाही. माझी मी.|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question; sad, slower
+t4.wife.j|f|mr|सगळ्यांचं झालं की. ह्यांच्याच पानात. ... कंटाळा येत नाही का? येतो. पण कुणी विचारलं, की ‘नाही’ म्हणायचं असतं.|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question
+t4.wife.k|f|mr|सीता वनात जाते, तो भाग आला की मला रडू येतं. कथा माहीत असते, तरी.|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question; warmly
+t4.wife.l|f|mr|... एवढं कुणाशी बोलले नव्हते मी. थांबा. हा लाडू घ्या. वरून टाकते हातात, हं. रीत आहे.|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question; warmly
+t4.wife.x|f|mr|बस्स. जिभेला सोवळं नाही आपल्या. दार लावते मी.|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question; curt, offended
+t4.wife.5|f|mr|या आता. शेजारणी बघतायत.|A clerk’s wife|proper brahmin housewife, crisp, curious, fond of the forbidden question
+
+@t4.grandmother
+t4.grandmother.0|g|mr|कोण रे? ... नाही, नाही. लांबून मला वाटलं... जाऊ दे. बैस.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses; sad, slower
+t4.grandmother.1|g|mr|माझ्या सदाची. पानिपताला गेला, नऊ वर्षं झाली. परत आलेल्यांना विचारते. ते खाली बघतात.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses
+t4.grandmother.c|g|mr|माहीत आहे रे. आवाज वेगळा आहे. पण चालणं... चालताना डावा खांदा पडतो तुझा. त्याचाही पडायचा. बैस ना थोडा.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses
+t4.grandmother.d|g|mr|हसला, की एक डोळा बारीक. आणि भूक! सहा पोळ्या. जाताना म्हणाला, आई, दिल्लीहून तुला लुगडं आणतो. मी म्हटलं, तू आलास की झालं.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses; warmly
+t4.grandmother.2|g|mr|एक कागद आला पेठेत. ‘दोन मोत्यें गळालीं’ म्हणून. माझ्या मोत्याचं नाव त्यात नव्हतं. मोठ्यांचीच नावं असतात रे कागदात.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses; sad, slower
+t4.grandmother.g|g|mr|हिरवं. ... नऊ वर्षांत कुणीच विचारलं नव्हतं मला. हिरवं, डाळिंबी काठाचं.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses; warmly
+t4.grandmother.h|g|mr|तू लिहितोस का? मग लिही. सदाशिव, विठोजीचा. शनिवार पेठ. घोडा नव्हता त्याच्याकडे, पायीच गेला.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses
+t4.grandmother.3|g|mr|सून. दळण दळते लोकांचं. तिला आम्ही कुंकू पुसू दिलं नाही अजून. मेला म्हणून कुणी सांगितलं का? नाही ना?|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses
+t4.grandmother.j|g|mr|वाच. ... पुन्हा वाच. ... हं. आता कागदात आहे तो. जेवून जा बाळा. एक ताट असतंच जास्तीचं.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses; warmly
+t4.grandmother.k|g|mr|सांगितलं मी तिला. माहेरी जा म्हटलं. ती म्हणते, मग तुमचं दळण कोण दळेल? ... आम्ही दोघी एकमेकींना खोटं सांगतो, आणि दिवा लावतो.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses; sad, slower
+t4.grandmother.4|g|mr|वाडे वाढले, हौद आले, पालख्या वाढल्या. संध्याकाळी दिवा लावला, की मला मात्र सगळं तेच दिसतं.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses
+t4.grandmother.x|g|mr|... माहीत आहे. सगळ्यांना माहीत आहे. फक्त कुणी आईला सांगत नाही. तू सांगितलंस.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses; sad, slower
+t4.grandmother.5|g|mr|जा बाळा. तुझी आई वाट बघत असेल.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses
+t4.grandmother.z|g|mr|आलास? ये. आज मी लांबूनच ओळखलं. तूच आहेस म्हणून.|A mother who lost her son at Panipat|thin, steady, unsentimental; grief held in the pauses; warmly
+
+@t4.priest
+t4.priest.0|o|mr|शुभं भवतु. दक्षिणा द्यायचीय का? ... नाही? मग नुसतं बोलू, काही हरकत नाही.|An old brahmin on his way to Parvati|learned, fussy, chuckling at himself, short of breath; warmly
+t4.priest.b|o|mr|पाणी? ... आपली जात विचारायला हवी मला. ... (इकडेतिकडे बघतो) कुणी बघत नाही ना? उन्हाला जात नसते. द्या.|An old brahmin on his way to Parvati|learned, fussy, chuckling at himself, short of breath; amused, close to laughing
+t4.priest.1|o|mr|रोज. आधी शंभर पायऱ्या एका दमात. आता दर दहा पायऱ्यांना थांबतो.|An old brahmin on his way to Parvati|learned, fussy, chuckling at himself, short of breath; warmly
+t4.priest.d|o|mr|बरं वाटलं. आपण कुठल्या गावचे? बोलता मराठीच, पण शब्द काही कळत नाहीत. काशीकडचे का?|An old brahmin on his way to Parvati|learned, fussy, chuckling at himself, short of breath; warmly
+t4.priest.4|o|mr|शास्त्रात नाही, असं आम्ही सांगतो. ... तुकोबा वाचले, की मात्र झोप लागत नाही मला. बोलू नका कुणाला.|An old brahmin on his way to Parvati|learned, fussy, chuckling at himself, short of breath; afraid, low
+t4.priest.2|o|mr|श्रावणात रमण्यात. हजारो ब्राह्मण आत घेतात, आणि एकेकाला दक्षिणा देऊन सोडतात. विद्वानाला जास्त, आमच्यासारख्याला दोन रुपये.|An old brahmin on his way to Parvati|learned, fussy, chuckling at himself, short of breath; warmly
+t4.priest.3|o|mr|पेशव्यांनाही बोलायला कमी करत नाहीत. शेजारी राहतात, पण घरात उद्याच्यापुरतंच धान्य. असा न्यायाधीश पुन्हा होणार नाही.|An old brahmin on his way to Parvati|learned, fussy, chuckling at himself, short of breath
+t4.priest.i|o|mr|‘महारासि सिवे, कोपे ब्राह्मण तो नव्हे.’ महाराला शिवला म्हणून रागावतो, तो ब्राह्मणच नाही. ... साधे शब्द. बोचतात फार.|An old brahmin on his way to Parvati|learned, fussy, chuckling at himself, short of breath; warmly
+t4.priest.j|o|mr|बोललो असतो. पण चार मुली, आणि वाळीत टाकलं तर त्यांची लग्नं... रामशास्त्र्यांना धैर्य आहे. मला संसार आहे.|An old brahmin on his way to Parvati|learned, fussy, chuckling at himself, short of breath; sad, slower
+t4.priest.k|o|mr|... पर्वतीच्या देवाला सांगीन आज. एवढ्या वर्षांत पहिल्यांदा काहीतरी नवीन सांगायला मिळालं.|An old brahmin on his way to Parvati|learned, fussy, chuckling at himself, short of breath
+t4.priest.x|o|mr|मंत्र ‘नुसते’? बारा वर्षं पाठ केलेत, पहाटे चारला, गार पाण्यात बुडून. तुम्ही बारा दिवस करून दाखवा!|An old brahmin on his way to Parvati|learned, fussy, chuckling at himself, short of breath; curt, offended
+t4.priest.5|o|mr|चला. उन्हाच्या आधी शंभर तरी पायऱ्या.|An old brahmin on his way to Parvati|learned, fussy, chuckling at himself, short of breath
+
+@t4.boy
+t4.boy.0|b|mr|ए, तुम्ही हत्ती बघितलात का? आत्ता गेला इकडून! त्यानं केळीचा घडच खाल्ला!|A boy of the ward|loud, gleeful, chattering
+t4.boy.b|b|mr|वाड्याकडे! मी मागं पळालो, तर माहुतानं डोळे वटारले. तुम्ही मोठे आहात, तुम्ही चला ना, मग मला आत सोडतील!|A boy of the ward|loud, gleeful, chattering; amused, close to laughing
+t4.boy.c|b|mr|आईशप्पथ! हे बघा, केळीचं साल! आता मानता?|A boy of the ward|loud, gleeful, chattering; curt, offended
+t4.boy.2|b|mr|गणपतीत! दिवेच दिवे होते, जिन्यावर, भिंतीवर! मी पंधरापर्यंत मोजले, मग शिपायानं हाकललं.|A boy of the ward|loud, gleeful, chattering; warmly
+t4.boy.1|b|mr|जातो. संथा म्हणायची. चुकलं, की गुरुजी शेंडी ओढतात. आज त्यांना ताप आहे, म्हणून सुट्टी.|A boy of the ward|loud, gleeful, chattering; warmly
+t4.boy.g|b|mr|तुम्ही चांगले आहात. एक गुपित सांगू? माहुतानं मला हत्तीच्या शेपटीचा केस दिलाय.|A boy of the ward|loud, gleeful, chattering; warmly
+t4.boy.3|b|mr|बाबा म्हणतात कारकून हो. मला महादजींच्या फौजेत जायचंय. आई रडते, म्हणून अजून सांगितलं नाही.|A boy of the ward|loud, gleeful, chattering; sad, slower
+t4.boy.4|b|mr|विटीदांडू! ओंकारेश्वरापुढे खेळतो आम्ही. काल मी सगळ्यांत लांब विटी मारली.|A boy of the ward|loud, gleeful, chattering; warmly
+t4.boy.5|b|mr|मी चाललो. हत्ती परत येईल!|A boy of the ward|loud, gleeful, chattering
+
+@t4.clerk
+t4.clerk.0|m|mr|काय हो, कुठले आपण? पोशाख इकडचा दिसत नाही. लवकर बोला, दफ्तर उघडायची वेळ झाली.|A clerk in the Peshwa’s record office|brisk Puneri brahmin speech, dry, self-important, always late
+t4.clerk.b|m|mr|हं, विनय आहे अंगात. बरं. लिहिता-वाचता येतं का आपल्याला? दफ्तरात माणसं कमी आहेत.|A clerk in the Peshwa’s record office|brisk Puneri brahmin speech, dry, self-important, always late; warmly
+t4.clerk.1|m|mr|मोडीत हिशेब लिहितो. कोणत्या पथकाचे किती घोडे मेले, किती जिवंत दाखवले. दोन्ही आकडे कधी जुळत नाहीत.|A clerk in the Peshwa’s record office|brisk Puneri brahmin speech, dry, self-important, always late; warmly
+t4.clerk.3|m|mr|महिना बारा रुपये. श्रावणात रमण्यावर दक्षिणा असते, पण ती शास्त्र्यांना. आम्ही नुसती नावं लिहायची.|A clerk in the Peshwa’s record office|brisk Puneri brahmin speech, dry, self-important, always late
+t4.clerk.2|m|mr|तापट आहेत, पण न्यायाचे पक्के. तब्येत मात्र... कर्नाटकातून आजारीच परत आले. त्यांच्यासमोर कुणी बोलत नाही त्याबद्दल.|A clerk in the Peshwa’s record office|brisk Puneri brahmin speech, dry, self-important, always late; sad, slower
+t4.clerk.g|m|mr|हळू बोला हो! भिंतीला कान असतात. आकडे मी लिहितो, घडवत नाही. ... तुम्ही नानांचे माणूस तर नाही ना?|A clerk in the Peshwa’s record office|brisk Puneri brahmin speech, dry, self-important, always late; curt, offended
+t4.clerk.4|m|mr|महादजी आणि बिनीवाले तिकडे आहेत. पानिपताला नऊ वर्षं झाली. वचपा काढल्याशिवाय नाही राहायचे.|A clerk in the Peshwa’s record office|brisk Puneri brahmin speech, dry, self-important, always late
+t4.clerk.i|m|mr|ते... ते मी ऐकलंच नाही. आणि आपण विचारलंही नाही, समजलं?|A clerk in the Peshwa’s record office|brisk Puneri brahmin speech, dry, self-important, always late; afraid, low
+t4.clerk.j|m|mr|काका गेले माझे, पानिपतात. त्यांच्या घोड्याचं नाव अजून हजेरीत आहे. मीच कमी केलेलं नाही. ... हे मात्र लिहू नका कुठे.|A clerk in the Peshwa’s record office|brisk Puneri brahmin speech, dry, self-important, always late; sad, slower
+t4.clerk.x|m|mr|अस्सं! पुण्यात येऊन पुणेकराला शिकवताय? चला, वाट सोडा माझी.|A clerk in the Peshwa’s record office|brisk Puneri brahmin speech, dry, self-important, always late; curt, offended
+t4.clerk.5|m|mr|चला, निघतो. उशीर झाला, तर नाना नुसते बघतात... ते शिव्यांपेक्षा वाईट!|A clerk in the Peshwa’s record office|brisk Puneri brahmin speech, dry, self-important, always late
+t4.clerk.z|m|mr|अरे, आपण पुन्हा? बरं झालं. काय विचारायचं होतं?|A clerk in the Peshwa’s record office|brisk Puneri brahmin speech, dry, self-important, always late
+
+@t5.reader
+t5.reader.0|m|mr|नमस्कार. आजचा ‘केसरी’ वाचलात का?|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences
+t5.reader.1|m|mr|रखमाबाईंचा खटला, दुसरं काय! लहानपणी लागलेलं लग्न मी मानत नाही म्हणते. एका बाईनं कोर्टात असं म्हणायचं? आमच्या वाड्यात दोन तट पडलेत.|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences
+t5.reader.c|m|mr|वा! मग सांगा: राजकीय सुधारणा आधी, की सामाजिक? सावध उत्तर द्या, आमच्या कट्ट्यावर यावरून मैत्र्या तुटल्यात.|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences
+t5.reader.d|m|mr|म्हणजे आगरकरांच्या मताचे. आमचे मेव्हणेही तसेच. घरी वाद होतो, पण जेवायला एकत्रच बसतो.|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences; warmly
+t5.reader.2|m|mr|घरी एक, कट्ट्यावर एक! ... खरं सांगू? तिनं लिहिलेली पत्रं वाचली. उत्तर नाही सुचलं मला.|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences; warmly
+t5.reader.4|m|mr|रेल्वे दिली, पोस्ट दिलं. आणि कापसावरचा पैसा नेला. गेल्या डिसेंबरात मुंबईला ती काँग्रेस भरली ना, तिथं हेच बोलले. हळू आवाजात, पण बोलले.|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences
+t5.reader.h|m|mr|घरी? बायकोनं ती पत्रं माझ्या आधी वाचली. लपवून. काल तिनं मला विचारलं, तुम्ही कोणत्या बाजूला? मी काहीच बोललो नाही.|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences; warmly
+t5.reader.i|m|mr|कारण मी सरकारी नोकर आहे. या कट्ट्यावर चार माणसं बसतात, त्यातला एक पोलिसाला सांगतो. कोण, ते माहीत नाही.|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences; afraid, low
+t5.reader.3|m|mr|कलेक्टर कचेरीत. पंचवीस रुपये. त्यातले काही सावकाराला जातात.|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences; warmly
+t5.reader.k|m|mr|तुमच्याशी बोलून बरं वाटलं. हा अंक ठेवा. वाचून झाला, की पुढच्याला द्या. एक अंक वीस जण वाचतात आमच्यात.|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences; warmly
+t5.reader.x|m|mr|खोटं? मग सरकारनं चार वर्षांमागे दोघा संपादकांना तुरुंगात कशाला घातलं असतं? खोट्याला कुणी घाबरत नाही, साहेब.|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences; curt, offended
+t5.reader.5|m|mr|बराय. संध्याकाळी वाचनालयात या, वाद घालू.|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences
+t5.reader.z|m|mr|आलात! बसा. काल कट्ट्यावर पुन्हा तोच वाद झाला.|A clerk who reads the Kesari|educated Puneri, argumentative, enjoys his own sentences; warmly
+
+@t5.porter
+t5.porter.0|m|mr|सामान कुठाय? ... न्हाई? मग मला हाक कशाला मारली वो!|A railway porter|village speech, quick, wry, shoulders the world; amused, close to laughing
+t5.porter.b|m|mr|आं? ... न्हाई, कुनी इचारत न्हाई म्हून दचकलो. बसू का यकदा? तुमच्यासंगं बोलतोय म्हनल्यावर मुकादम काय करनार!|A railway porter|village speech, quick, wry, shoulders the world; warmly
+t5.porter.1|m|mr|सुप्याकडलं. जमीन हुती, सावकाराकडं गेली. आता हितं साहेबाच्या ट्रंका उचलतो. ट्रंकंवर नाव असतं, आमच्यावर न्हाई.|A railway porter|village speech, quick, wry, shoulders the world; sad, slower
+t5.porter.2|m|mr|चार आणे. मुंबईचा मेल आला तर पाच. रोज तेवढंही न्हाई.|A railway porter|village speech, quick, wry, shoulders the world; warmly
+t5.porter.f|m|mr|दुष्काळात धा रुपयं घेतलं. अंगठा लावला कागदावर. कागदावर किती लिवलंय, त्ये धा वर्सानी कळलं. तुम्हाला वाचाया येतं?|A railway porter|village speech, quick, wry, shoulders the world
+t5.porter.g|m|mr|बायको तितंच, दुसऱ्याच्या शेतात. आमच्याच शेतात, म्हना की. आता मजुरीनं. म्हैन्याला यक रुपाया धाडतो, आन् पोस्टमास्तर दोन पैसं घेतो.|A railway porter|village speech, quick, wry, shoulders the world
+t5.porter.h|m|mr|नगं दादा. काम न्हाई केलं. ... यक करा. बायकोला यक चिठ्ठी लिवा. म्हना, बरा हाय. आन् म्हना... येवढंच.|A railway porter|village speech, quick, wry, shoulders the world; warmly
+t5.porter.3|m|mr|रोज बगतो, बसलो यकदाच. तिसऱ्या वर्गात, उभा. पन दिवसात मुंबई! माझा बाप म्हनायचा, भूत ओढतंय म्हनून.|A railway porter|village speech, quick, wry, shoulders the world
+t5.porter.j|m|mr|... (हसतो) तिला कोन वाचून दावणार, पन? शिंपीच हाय गावात वाचणारा. त्यो आख्ख्या गावाला सांगंल!|A railway porter|village speech, quick, wry, shoulders the world; warmly
+t5.porter.x|m|mr|काम हाय, गुलामी न्हाई. चार आण्यात ट्रंक उचलतो, शिव्या न्हाई.|A railway porter|village speech, quick, wry, shoulders the world; curt, offended
+t5.porter.5|m|mr|निगतो. शिट्टी झाली!|A railway porter|village speech, quick, wry, shoulders the world
+
+@t5.sergeant
+t5.sergeant.a|m|en|Halt there! ... All right, stand easy. You’re not from the city, not in that rig. Lost, are you?|A British sergeant|London working-class Victorian soldier, dry, homesick, sunburnt
+t5.sergeant.b|m|en|’Course I can. That way’s the cantonment, that way’s the city. Where’s home, then?|A British sergeant|London working-class Victorian soldier, dry, homesick, sunburnt; warmly
+t5.sergeant.0|m|mr|राम राम! कसा काय? ठीक हाय?... बस, येवढंच येतं.|A British sergeant|London working-class Victorian soldier, dry, homesick, sunburnt; amused, close to laughing; an English speaker trying a few words of Marathi, slowly
+t5.sergeant.3|m|en|In the rains? Lovely. In April it’s a baker’s oven. There’s the band and the races up in Camp. We’re kept out of the city, mostly. Folk there look at us as if they’re waiting for us to leave.|A British sergeant|London working-class Victorian soldier, dry, homesick, sunburnt
+t5.sergeant.f|m|en|Kent. Hop country. I’ve a brother there. He writes at Christmas.|A British sergeant|London working-class Victorian soldier, dry, homesick, sunburnt; sad, slower
+t5.sergeant.g|m|mr|पाणी. किती. हळू बोला. ... एवढंच.|A British sergeant|London working-class Victorian soldier, dry, homesick, sunburnt; warmly; an English speaker trying a few words of Marathi, slowly
+t5.sergeant.4|m|en|Nobody asks a sergeant that. ... My father was a farm labourer in Kent. He worked another man’s land all his life. I’ll say no more than that.|A British sergeant|London working-class Victorian soldier, dry, homesick, sunburnt; sad, slower
+t5.sergeant.1|m|en|Seven years. One summer at Kandahar and the rest here at Wanowrie. Kandahar cooled off of an evening, I’ll give it that.|A British sergeant|London working-class Victorian soldier, dry, homesick, sunburnt
+t5.sergeant.j|m|en|Three years to my pension. Then a small shop in Kent, if the money runs to it.|A British sergeant|London working-class Victorian soldier, dry, homesick, sunburnt
+t5.sergeant.2|m|en|A private gets his shilling a day, less stoppages for soap and buttons. I get more, and I get all the grumbling too.|A British sergeant|London working-class Victorian soldier, dry, homesick, sunburnt
+t5.sergeant.x|m|en|I go where the Queen sends me. You may take it up with her. Now move along, before I remember my duty.|A British sergeant|London working-class Victorian soldier, dry, homesick, sunburnt; curt, offended
+t5.sergeant.5|m|en|Right, off you go. And boil your water, for God’s sake. Cholera’s no respecter of rank.|A British sergeant|London working-class Victorian soldier, dry, homesick, sunburnt
+
+@t5.fruit
+t5.fruit.0|f|mr|घ्या, पेरू घ्या! आतनं गुलाबी हाय, पन कापून दाखवनार न्हाई. इस्वास ठेवा!|A guava seller|hoarse street voice, sharp-tongued, quick to laugh
+t5.fruit.b|f|mr|आं? ... लगीच? आवो, जरा तरी घासाघीस करा, न्हाईतर मला वाटंल म्या कमी मागितले! कुठनं आलासा?|A guava seller|hoarse street voice, sharp-tongued, quick to laugh; warmly
+t5.fruit.3|f|mr|तीन आणं. दोन ज्वारीला, एक धन्याच्या दारूला... काय बघता? खोटं कशाला बोलू!|A guava seller|hoarse street voice, sharp-tongued, quick to laugh
+t5.fruit.1|f|mr|झाली की. पन तिथं गाळ्याचं भाडं. आम्ही वाड्यासमोर फुकट बसायचो. आता शिपाई म्हनतो, उठ हितनं. कुटं उठू?|A guava seller|hoarse street voice, sharp-tongued, quick to laugh
+t5.fruit.2|f|mr|चार पोरं. थोरली धाकट्याला बघती. ती आठ वर्साची हाय. येवढी म्होटी मान्साला पन अक्कल नसती.|A guava seller|hoarse street voice, sharp-tongued, quick to laugh; warmly
+t5.fruit.g|f|mr|गिरणीत बोट गेलं त्याचं. तवापास्नं काम न्हाई, दारू हाय. मारत न्हाई पन. येवढं सांगते सगळ्यांना... मारत न्हाई.|A guava seller|hoarse street voice, sharp-tongued, quick to laugh; sad, slower
+t5.fruit.h|f|mr|न्हाई उठत! परवा म्हनलं त्याला, चार पोरं हायत, कुटं जाऊ? दुपारपत्तर बसू दिलं त्यानं.|A guava seller|hoarse street voice, sharp-tongued, quick to laugh; warmly
+t5.fruit.4|f|mr|नळ आला, रांग बी आली. खडकवासल्याचं पानी म्हनं. गोड हाय, पन आमच्या वस्तीला नळ न्हाई. मागून आणतो.|A guava seller|hoarse street voice, sharp-tongued, quick to laugh
+t5.fruit.j|f|mr|शाळा? फुले बाई आल्या हुत्या वस्तीत. म्हनल्या, पाठव. पाठवते म्हनलं. मग धाकट्याला कोन बघनार, हे कुनी सांगत न्हाई.|A guava seller|hoarse street voice, sharp-tongued, quick to laugh; curt, offended
+t5.fruit.k|f|mr|... बाईंनी बी हेच सांगितलं हुतं. बघते. तुम्ही म्होटी मान्सं यकसारखं बोलता. ... पेरू गोड निगाला, तर देवाला सांगा!|A guava seller|hoarse street voice, sharp-tongued, quick to laugh; warmly
+t5.fruit.x|f|mr|कापला, तर ईकनार कुनाला? तुमच्या पोटात काय हाय, म्या इचारलं का?|A guava seller|hoarse street voice, sharp-tongued, quick to laugh; curt, offended
+t5.fruit.5|f|mr|घ्या दोन, यक फुकट. आता इस्वास बसला ना?|A guava seller|hoarse street voice, sharp-tongued, quick to laugh
+
+@t5.mother
+t5.mother.0|f|mr|बसा ना. मुलगी शाळेतून येईल आता. मी रोज दारात उभी असते, तिचं दप्तर दिसेपर्यंत.|A mother with a daughter at school|gentle, proud, a little breathless at her own courage; warmly
+t5.mother.1|f|mr|हुजूरपागेत. दोन वर्षं झाली शाळेला. भूगोल शिकवतात हो! काल मला विचारते, आई, लंडनला दिवस असतो का आत्ता?|A mother with a daughter at school|gentle, proud, a little breathless at her own courage; warmly
+t5.mother.2|f|mr|सासूबाई बोलत नाहीत माझ्याशी. शेजारणी म्हणतात, लग्न कोण करणार? ... मी म्हणते, आधी तिला वाचू तरी दे.|A mother with a daughter at school|gentle, proud, a little breathless at her own courage; sad, slower
+t5.mother.d|f|mr|खरंच? मग आपली संध्याकाळ, ती त्यांची दुपार. आता मलाही कळलं. तुम्ही मास्तर आहात का?|A mother with a daughter at school|gentle, proud, a little breathless at her own courage; warmly
+t5.mother.3|f|mr|तिच्याकडूनच शिकतेय, रात्री. ती मास्तरीण होते. मी चुकले, की कान धरते माझा!|A mother with a daughter at school|gentle, proud, a little breathless at her own courage; warmly
+t5.mother.g|f|mr|ते म्हणाले, शिकव, पण शेजारी विचारलं तर माझं नाव सांगू नकोस. म्हणून उत्तर मीच देते.|A mother with a daughter at school|gentle, proud, a little breathless at her own courage
+t5.mother.h|f|mr|कधी कधी रात्री वाटतं, चूक तर करत नाही ना मी? तिचं लग्न नाही झालं तर... मग ती झोपेत कविता म्हणते, आणि मला कळतं.|A mother with a daughter at school|gentle, proud, a little breathless at her own courage; warmly
+t5.mother.i|f|mr|माझं स्वतःचं नाव. ... ते किती लहान असतं हो, कागदावर! आणि मी एवढी वर्षं ते शोधत होते.|A mother with a daughter at school|gentle, proud, a little breathless at her own courage; sad, slower
+t5.mother.4|f|mr|ती अमेरिकेत डॉक्टर झाली ना, आपल्या पुण्याची... आनंदीबाई. तसं काही तरी. हळूच म्हणते हं मी हे.|A mother with a daughter at school|gentle, proud, a little breathless at her own courage; warmly
+t5.mother.k|f|mr|‘माझी मुलगी डॉक्टर होणार!’ ... बाई गं. शेजारणीनं खिडकी उघडली. उघडू दे!|A mother with a daughter at school|gentle, proud, a little breathless at her own courage; warmly
+t5.mother.x|f|mr|तुमच्या आईला वाचता आलं असतं, तर तुम्ही असं बोलला नसता. ... नमस्कार.|A mother with a daughter at school|gentle, proud, a little breathless at her own courage; curt, offended
+t5.mother.5|f|mr|आली वाटतं! येते हं मी.|A mother with a daughter at school|gentle, proud, a little breathless at her own courage
+
+@t5.pensioner
+t5.pensioner.0|o|mr|उभे काय? बसा. काय विचारायचंय?|A retired schoolmaster|precise, twinkling, corrects grammar, long memory
+t5.pensioner.b|o|mr|गुडघा दुखतो. बाकी बरं आहे. तुम्ही कुठले? बोलणं वेगळं वाटतं.|A retired schoolmaster|precise, twinkling, corrects grammar, long memory; warmly
+t5.pensioner.1|o|mr|जळाला तेव्हा मी चार वर्षांचा. वडिलांच्या खांद्यावरून बघितलं. आकाश लाल होतं, आणि मला वाटलं दिवाळी आहे.|A retired schoolmaster|precise, twinkling, corrects grammar, long memory
+t5.pensioner.d|o|mr|बोला बघू... ‘ज्ञानेश्वर’. ... बरं आहे की! आताच्या मुलांपेक्षा ज्ञ बरा आहे तुमचा. कोण होते तुमचे मास्तर?|A retired schoolmaster|precise, twinkling, corrects grammar, long memory; warmly
+t5.pensioner.4|o|mr|नऊ रुपये. तंबाखू सोडली, दूध ठेवलं. घरभाडं दिलं, की फार उरत नाही.|A retired schoolmaster|precise, twinkling, corrects grammar, long memory; warmly
+t5.pensioner.g|o|mr|वडील काहीच बोलले नाहीत. घरी आल्यावर त्यांनी आपली पगडी खुंटीला लावली, आणि पुन्हा कधीच घातली नाही. तेव्हा नाही कळलं मला.|A retired schoolmaster|precise, twinkling, corrects grammar, long memory
+t5.pensioner.2|o|mr|मोडी, हिशेब, थोडा भूगोल. भूगोल शिकवला, की पालक यायचे: ‘पृथ्वी फिरते म्हणता, मग आमची विहीर सांडत नाही ती?’|A retired schoolmaster|precise, twinkling, corrects grammar, long memory; amused, close to laughing
+t5.pensioner.3|o|mr|फुल्यांची पहिली शाळा निघाली, तेव्हा आम्हीही नावं ठेवली. आज माझी नात हुजूरपागेत जाते. माणसाला लाज वाटायलाही चाळीस वर्षं लागतात.|A retired schoolmaster|precise, twinkling, corrects grammar, long memory; warmly
+t5.pensioner.j|o|mr|म्हटलं, विहीर सांडत नाही, कारण ती पृथ्वीबरोबर फिरते. पालक गेले. एक मुलगा मागे राहिला, विचारायला. त्या एकासाठी नोकरी केली मी.|A retired schoolmaster|precise, twinkling, corrects grammar, long memory; warmly
+t5.pensioner.x|o|mr|बरं. काम असेल. सावकाश जा.|A retired schoolmaster|precise, twinkling, corrects grammar, long memory; curt, offended
+t5.pensioner.5|o|mr|या पुन्हा. आणि येताना जोडाक्षरं नीट म्हणत या.|A retired schoolmaster|precise, twinkling, corrects grammar, long memory
+
+@t5.widow
+t5.widow.0|g|mr|माझी सावली पडू देऊ नका अंगावर. सकाळची वेळ आहे. ... तुम्हाला चालतं? बरं.|An old widow|very low, few words, a sudden dry spark; sad, slower
+t5.widow.b|g|mr|शेजारी? ... पन्नास वर्षांत परकं माणूस बसलं नाही इतकं जवळ. बस. कुणी विचारलं तर म्हण, आजी आहे माझी.|An old widow|very low, few words, a sudden dry spark; warmly
+t5.widow.1|g|mr|नवऱ्याला मी अकरा वर्षांची असताना देवाज्ञा झाली. तेव्हापासून मी अपशकुन. पासष्ट वर्षं कुणाचं काय वाईट केलं, ते आठवत नाही मला.|An old widow|very low, few words, a sudden dry spark; sad, slower
+t5.widow.d|g|mr|गोड बोलतोस. तुला विंचू चावला तर उतरवता येतो मला, एवढंच देऊ शकते. ... चावलाय का?|An old widow|very low, few words, a sudden dry spark; amused, close to laughing
+t5.widow.2|g|mr|वाती वळते. घरातल्या सगळ्यांच्या देवांना माझ्याच वाती लागतात. वात चालते त्यांना, मी नाही चालत.|An old widow|very low, few words, a sudden dry spark
+t5.widow.3|g|mr|केस. लांब होते माझे, गुडघ्यापर्यंत. न्हावी आला, तेव्हा आई आतल्या खोलीत जाऊन बसली.|An old widow|very low, few words, a sudden dry spark; sad, slower
+t5.widow.h|g|mr|तेव्हा रडले. आता नाही रडत. केस नाहीत, त्यामुळे तेल लागत नाही. आणि कुणी मला काही विचारत नाही, त्यामुळे मी सगळं बघते.|An old widow|very low, few words, a sudden dry spark
+t5.widow.4|g|mr|नातीला सांगितलंय, शीक. कुणी काही म्हणालं तर म्हण, आजीनं सांगितलं. अपशकुनी आजीची एवढी तरी भीती वाटू दे त्यांना!|An old widow|very low, few words, a sudden dry spark; amused, close to laughing
+t5.widow.j|g|mr|दीर लपून विडी ओढतात. सून माडीवर पुस्तक वाचते. आणि मास्तर माझ्या वाती मोजतात. मी सगळ्यांना वाचवते, गप्प बसून.|An old widow|very low, few words, a sudden dry spark; amused, close to laughing
+t5.widow.k|g|mr|ही वात घे. तुझ्या घरी लाव. दिव्याला कळत नाही, कुणी वळली ती.|An old widow|very low, few words, a sudden dry spark; warmly
+t5.widow.x|g|mr|हं. ... लोक लांबच राहतात. तू विचारून राहिलास, एवढंच वेगळं.|An old widow|very low, few words, a sudden dry spark; sad, slower
+t5.widow.5|g|mr|जा. तुमचा दिवस चांगला जाऊ दे. जाईल हो, मी पाहिलं म्हणून काही होत नाही.|An old widow|very low, few words, a sudden dry spark
+
+@t5.boy
+t5.boy.0|b|mr|गुड मॉर्निंग सर! ... बरोबर म्हटलं ना? मास्तरांनी शिकवलंय!|A schoolboy|sing-song, showing off his English, then giggling
+t5.boy.b|b|mr|तुम्हाला येतं! मग सांगा, ‘हाऊ डू यू डू’चं उत्तर काय? मास्तर म्हणतात, उत्तर ‘हाऊ डू यू डू’च! असं कसं?|A schoolboy|sing-song, showing off his English, then giggling; amused, close to laughing
+t5.boy.1|b|mr|‘ट्विंकल ट्विंकल’! अर्थ विचारू नका. मास्तर म्हणाले, आधी पाठ कर, अर्थ नंतर येतो.|A schoolboy|sing-song, showing off his English, then giggling; amused, close to laughing
+t5.boy.d|b|mr|मग काय म्हणू? बूट आहेत तुमच्याकडे! बूटवाल्याला ‘सर’ म्हणायचं, नाहीतर छडी.|A schoolboy|sing-song, showing off his English, then giggling
+t5.boy.f|b|mr|दादा, मग एक चिंच घ्या. आंबट आहे हं, डोळा मिटतो आपोआप!|A schoolboy|sing-song, showing off his English, then giggling; warmly
+t5.boy.4|b|mr|चिंचा. आणि एक पोस्टाचं तिकीट. त्यावर राणी आहे. आई म्हणते, जपून ठेव.|A schoolboy|sing-song, showing off his English, then giggling; warmly
+t5.boy.3|b|mr|साहेब लोक खेळतात जिमखान्यावर. आम्ही धुणं वाळवायच्या काठीनं खेळतो. फळी म्हणजे बॅट, लिंबू म्हणजे चेंडू!|A schoolboy|sing-song, showing off his English, then giggling
+t5.boy.2|b|mr|आगगाडीचा गार्ड! शिट्टी वाजवली, की सगळी गाडी ऐकते. आमच्या घरी माझं कुणीच ऐकत नाही.|A schoolboy|sing-song, showing off his English, then giggling; warmly
+t5.boy.j|b|mr|साहेबांना? ... आईशप्पथ? लिंबू जपून ठेवतो मग!|A schoolboy|sing-song, showing off his English, then giggling; warmly
+t5.boy.5|b|mr|गुड बाय! ... बरोबर म्हटलं?|A schoolboy|sing-song, showing off his English, then giggling
+
+@t5.engineer
+t5.engineer.a|m|en|Good day to you. Might you have the correct time? My watch and the railway’s clock do not agree.|An English engineer|educated Victorian engineer, dry, courteous, proud of his work, a little lonely
+t5.engineer.b|m|en|Water, in a word. I am with the Public Works Department. The dam up the river at Khadakwasla, and the canal that comes down from it: those are ours.|An English engineer|educated Victorian engineer, dry, courteous, proud of his work, a little lonely
+t5.engineer.c|m|en|One may always ask. People suppose that we know everything. I can assure you that we do not.|An English engineer|educated Victorian engineer, dry, courteous, proud of his work, a little lonely; amused, close to laughing
+t5.engineer.d|m|en|For the sake of the rain. It comes down for four months and then stays away for eight. So we keep the monsoon behind a wall, and let it out to the fields and the cantonment when the ground is dry.|An English engineer|educated Victorian engineer, dry, courteous, proud of his work, a little lonely
+t5.engineer.e|m|en|The drawings were ours. The stone was carried by them. A great many men, and women too, with baskets on their heads. The Department does not keep their names. It ought to.|An English engineer|educated Victorian engineer, dry, courteous, proud of his work, a little lonely; sad, slower
+t5.engineer.f|m|en|Marathi. I have had a teacher for three years. But when I speak it in the market, I am answered in English.|An English engineer|educated Victorian engineer, dry, courteous, proud of his work, a little lonely; amused, close to laughing
+t5.engineer.g|m|en|Some. Not enough for everybody, and fewest where they are needed most. If that is a complaint, it is a fair one.|An English engineer|educated Victorian engineer, dry, courteous, proud of his work, a little lonely; sad, slower
+t5.engineer.h|m|en|My wife went back to London. She could not bear the hot weather. She writes to ask how much longer. Until the work here is done, is all I can tell her.|An English engineer|educated Victorian engineer, dry, courteous, proud of his work, a little lonely; sad, slower
+t5.engineer.i|m|en|Honestly? I have no answer. The papers go down to Bombay, and in the rains the whole Government comes up here to us. Even so, the answer never seems to come with it.|An English engineer|educated Victorian engineer, dry, courteous, proud of his work, a little lonely
+t5.engineer.z|m|en|A pleasure to have met you. Now I must go and look at a pump.|An English engineer|educated Victorian engineer, dry, courteous, proud of his work, a little lonely
+t5.engineer.x|m|en|Quite so. Forgive me for troubling you. Good day.|An English engineer|educated Victorian engineer, dry, courteous, proud of his work, a little lonely; curt, offended
+
+@t6.clerk
+t6.clerk.0|m|mr|बोला साहेब, काय काम आहे?|A clerk at the new Corporation|young office worker, quick, self-mocking, always short of money; warmly
+t6.clerk.b|m|mr|जन्म-मृत्यूची नोंद, घरपट्टी, पाणीपट्टी, परवाने. तुमचं काय काम होतं?|A clerk at the new Corporation|young office worker, quick, self-mocking, always short of money; warmly
+t6.clerk.1|m|mr|पाटी बदलली! आधी नगरपालिका, आता महानगरपालिका. टेबल तेच, फाईल तीच. पण खरं सांगू, बसगाड्या आपल्या झाल्या, ते बरं झालं.|A clerk at the new Corporation|young office worker, quick, self-mocking, always short of money
+t6.clerk.d|m|mr|गेल्या वर्षीपर्यंत खासगी होत्या. आता तक्रार असली, तर थेट महापालिकेकडे करता येते.|A clerk at the new Corporation|young office worker, quick, self-mocking, always short of money
+t6.clerk.2|m|mr|नव्वद रुपये. वीस खोलीचं भाडं, चाळीस घरी मनीऑर्डर. उरलेल्यात महिना काढायचा.|A clerk at the new Corporation|young office worker, quick, self-mocking, always short of money; warmly
+t6.clerk.3|m|mr|आयुष्यात पहिल्यांदा सगळ्यांना मत! आमची मोलकरीण विचारत होती, माझं आणि साहेबांचं मत सारखंच मोजणार का? म्हटलं, अगदी सारखं.|A clerk at the new Corporation|young office worker, quick, self-mocking, always short of money; warmly
+t6.clerk.4|m|mr|सायकल काढायची, लकडी पूल, मग डेक्कनवर चहा. आणि पैसे असले तर पिक्चर. नसले, तर पोस्टर बघायची!|A clerk at the new Corporation|young office worker, quick, self-mocking, always short of money; amused, close to laughing
+t6.clerk.i|m|mr|ठरत आलं होतं. तिच्या वडिलांनी विचारलं, स्वतःची खोली आहे का? म्हटलं, दोघांत एक आहे. तिथेच थांबलं.|A clerk at the new Corporation|young office worker, quick, self-mocking, always short of money; sad, slower
+t6.clerk.j|m|mr|मतपेट्या आमच्याच कपाटात ठेवणार आहेत. किल्ली माझ्याकडे असेल. एवढं मोठं काम मला कधीच मिळालं नव्हतं.|A clerk at the new Corporation|young office worker, quick, self-mocking, always short of money
+t6.clerk.k|m|mr|तुम्ही माणूस बरे आहात. कधी काम पडलं तर या.|A clerk at the new Corporation|young office worker, quick, self-mocking, always short of money; warmly
+t6.clerk.x|m|mr|... हे बघा, आमच्या खात्यात घेणारे आहेत. मी नाही. वडिलांचा फोटो टेबलासमोरच लावलाय, म्हणून.|A clerk at the new Corporation|young office worker, quick, self-mocking, always short of money; curt, offended
+t6.clerk.5|m|mr|या पुन्हा. कचेरी साडेपाचला बंद होते.|A clerk at the new Corporation|young office worker, quick, self-mocking, always short of money
+
+@t6.farmer
+t6.farmer.0|m|mr|रामराम. मुळशीकडनं आलोय. पहाटं तीनला गाडी जुपली.|A farmer in town with vegetables|rural, weather-worn, sly about officials
+t6.farmer.b|m|mr|चहा? तुम्ही पाजणार? ... बरं. पन दुकानात रेडिओ लागला असंल तर बसू, न्हाईतर नगं. तुमी सरकारी मानूस न्हाई ना?|A farmer in town with vegetables|rural, weather-worn, sly about officials; warmly
+t6.farmer.1|m|mr|पाटीला दीड रुपया. दलाल घेतो आणा, हमाल घेतो आणा. उरलेलं आमचं.|A farmer in town with vegetables|rural, weather-worn, sly about officials
+t6.farmer.4|m|mr|ऐकायला रेडिओ. चहाच्या दुकानात उभा ऱ्हातो, यक चहा, दोन गाणी. पैसं वसूल!|A farmer in town with vegetables|rural, weather-worn, sly about officials; warmly
+t6.farmer.3|m|mr|लेव्ही! घरात मानसं मोजत्यात, आन् पोती मोजत्यात. खायापुरतं ठिवून बाकीचं सरकारला द्यायाचं.|A farmer in town with vegetables|rural, weather-worn, sly about officials; warmly
+t6.farmer.2|m|mr|कुळानं करतो. नवा कायदा आलाय म्हनं, कसंल त्याची जमीन. सावकार हसतो. म्या म्हनलं, हसा, हसा.|A farmer in town with vegetables|rural, weather-worn, sly about officials
+t6.farmer.h|m|mr|कारण त्याच्याकडं काटा हाय, आन् माझ्याकडं घाई. भाजी सांजच्याला कुजती. काटा कुजत न्हाई.|A farmer in town with vegetables|rural, weather-worn, sly about officials
+t6.farmer.i|m|mr|जेमतेम. पन कामाच्या वक्ताला म्या गातो. दिस लवकर जातो.|A farmer in town with vegetables|rural, weather-worn, sly about officials; warmly
+t6.farmer.j|m|mr|माझा बाप म्हनायचा, जिमीन बायकोसारखी. कागदावर नाव कुनाचंबी असूद्या, राबतो त्योच तिला वळखतो. ... नाव लागलं तर तिचंबी लावीन, बायकोचं.|A farmer in town with vegetables|rural, weather-worn, sly about officials; warmly
+t6.farmer.k|m|mr|आता बैलं वाट बघत्याल. कदी मुळशीला या. धरणाखालचं गाव दावतो, उन्हाळ्यात देवळाचा कळस दिसतो पान्यातनं.|A farmer in town with vegetables|rural, weather-worn, sly about officials; warmly
+t6.farmer.x|m|mr|म्हाग? मग मला दीड रुपया का मिळाला वो? मधली मान्सं बघा. वर बघता, खाली बघता, मधी न्हाई बघत.|A farmer in town with vegetables|rural, weather-worn, sly about officials; curt, offended
+t6.farmer.5|m|mr|निगतो. बैलास्नी पानी दावायचंय.|A farmer in town with vegetables|rural, weather-worn, sly about officials
+
+@t6.housewife
+t6.housewife.0|f|mr|कोण हवंय? आमच्या वाड्यात बावीस बिऱ्हाडं आहेत. नाव सांगा.|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end; warmly
+t6.housewife.b|f|mr|माझ्याशी? काही विकायला तर आला नाहीत ना? गेल्या आठवड्यात एक शिलाई मशीनवाला आला होता.|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end; warmly
+t6.housewife.1|f|mr|पहाटे साडेपाचला. तेव्हा सगळ्या वाड्याची खरी मीटिंग असते. कुणाचं काय बिनसलं, बादली भरेपर्यंत कळतं.|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end
+t6.housewife.d|f|mr|मग बसा. काय विचारायचंय ते विचारा. आधी मी विचारू? तुम्हाला स्वयंपाक येतो का?|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end; warmly
+t6.housewife.3|f|mr|हे म्हणाले, मी सांगतो त्याला दे. मी हो म्हटलं. पण पेटीजवळ मी एकटीच असणार ना? मग बघू!|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end; amused, close to laughing
+t6.housewife.g|f|mr|कोण नाही ते विचारा! पण परवा जोशीकाकू जिन्यावरून पडल्या, तर बावीस चुलींवर त्यांचं जेवण झालं. आठवडाभर रोज वेगळी आमटी!|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end
+t6.housewife.2|f|mr|सकाळ जाते. तांदळात खडे, गव्हात माती. निवडता निवडता मराठी नाटकं पाठ झालीत माझी, रेडिओवरची!|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end; amused, close to laughing
+t6.housewife.i|f|mr|रोज? आमच्या वाड्यात एकही पुरुष करत नाही. ऐकून बरं वाटलं.|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end; warmly
+t6.housewife.j|f|mr|ते पेटीला सांगीन. तुम्हाला नाही, ह्यांनाही नाही. गुप्त मतदान म्हणतात ना? मला पहिल्यांदाच काहीतरी गुप्त मिळालंय!|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end; curt, offended
+t6.housewife.4|f|mr|मॅट्रिक झाली की कॉलेज. स्थळं येतील तेव्हा येतील. माझं शिक्षण चौथीत थांबलं, चूल दिसली म्हणून. तिचं थांबणार नाही.|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end; warmly
+t6.housewife.l|f|mr|मी? ... चाळीशी आली. तिचं पुस्तक उघडलं परवा. भूमितीचं. तेवढ्यात दूध उतू गेलं. पण पहिलं प्रमेय कळलं मला.|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end; sad, slower
+t6.housewife.x|f|mr|घर मी चालवते. डाळीचा भाव, रेशनची तारीख, मुलीची फी, सगळं मला माहीत असतं.|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end; curt, offended
+t6.housewife.5|f|mr|येते हं. दूध उतू जायचं!|A housewife from the wada|lively, observant, talks while tidying her sari; firm by the end
+
+@t6.grandfather
+t6.grandfather.0|o|mr|या, ओट्यावर बसा.|A pensioner|slow, freedom-movement veteran, wry disappointment, affection; warmly
+t6.grandfather.b|o|mr|उत्तम. गुडघा दुखतो तेवढा. तू काय करतोस?|A pensioner|slow, freedom-movement veteran, wry disappointment, affection; warmly
+t6.grandfather.1|o|mr|बेचाळीसला येरवड्यात होतो, अकरा महिने. तेव्हा वाटायचं, स्वातंत्र्य आलं की दूध-मध वाहील. आलं रेशन! पण सांगतो, आपलं रेशन आहे.|A pensioner|slow, freedom-movement veteran, wry disappointment, affection
+t6.grandfather.d|o|mr|दगड फोडायचे, आणि रात्री गाणी. एक चोर होता शेजारच्या कोठडीत. तो म्हणाला, आजोबा, मी सुटणार, तुम्हीही सुटणार. पण तुम्ही सुटलात, तर मीही सुटेन जरा जास्त.|A pensioner|slow, freedom-movement veteran, wry disappointment, affection
+t6.grandfather.f|o|mr|मिळेल. पण वेळ लागतो. कचेरीत अजून तशीच रांग आहे.|A pensioner|slow, freedom-movement veteran, wry disappointment, affection; warmly
+t6.grandfather.g|o|mr|फरक? मी त्याला ओरडू शकतो, आणि तो मला तुरुंगात टाकत नाही. हा लहान फरक वाटतो का तुला?|A pensioner|slow, freedom-movement veteran, wry disappointment, affection
+t6.grandfather.2|o|mr|सायंकाळी सहानंतर शांत. बैलगाडी जायची ती ऐकू यायची. आता सायकली! मुंग्यांसारख्या. एका घंटीचा अर्थ कळतो, हजारांचा नाही.|A pensioner|slow, freedom-movement veteran, wry disappointment, affection
+t6.grandfather.3|o|mr|आम्ही तुरुंगात जायला भांडायचो, ती सिनेमाच्या तिकिटासाठी भांडतात. चांगलंय हो. त्यासाठीच तर गेलो होतो तुरुंगात.|A pensioner|slow, freedom-movement veteran, wry disappointment, affection; warmly
+t6.grandfather.j|o|mr|हा घे. तुरुंगातला डबा. आत नखानं तारीख कोरलीय. आठवणी गोळा करतोस ना? हातात घेऊन बघ. परत मात्र दे!|A pensioner|slow, freedom-movement veteran, wry disappointment, affection; warmly
+t6.grandfather.4|o|mr|‘सकाळ’, पहिल्या पानापासून छोट्या जाहिरातींपर्यंत. वाचून झाला, की शेजाऱ्यांना देतो.|A pensioner|slow, freedom-movement veteran, wry disappointment, affection; warmly
+t6.grandfather.x|o|mr|बरं. पण कुणीतरी आठवणी ठेवायला हव्यात.|A pensioner|slow, freedom-movement veteran, wry disappointment, affection; curt, offended
+t6.grandfather.5|o|mr|सांभाळून जा. रस्त्यावर सायकली फार आहेत.|A pensioner|slow, freedom-movement veteran, wry disappointment, affection
+
+@t6.grandmother
+t6.grandmother.0|g|mr|कोण रे? चष्मा नाही लागला माझा. आपला नाही वाटतं. तरी बस.|A grandmother minding children|warm, forgetful of small things, sharp about big ones; warmly
+t6.grandmother.b|g|mr|हां. आता दिसलं. चेहरा चांगला आहे तुझा. जेवलास का?|A grandmother minding children|warm, forgetful of small things, sharp about big ones; warmly
+t6.grandmother.1|g|mr|नऊ. पाच मुली, चार मुलगे. संध्याकाळी सगळे इथेच असतात.|A grandmother minding children|warm, forgetful of small things, sharp about big ones; warmly
+t6.grandmother.4|g|mr|करंज्या आहेत. साखर रेशनवर, म्हणून गुळाच्या केल्या.|A grandmother minding children|warm, forgetful of small things, sharp about big ones; warmly
+t6.grandmother.f|g|mr|रडण्यावरून! प्रत्येकाचं रडणं वेगळं. हसणं मात्र सगळ्यांचं ह्यांच्यासारखं... आजोबांसारखं.|A grandmother minding children|warm, forgetful of small things, sharp about big ones; warmly
+t6.grandmother.2|g|mr|मी सहा वर्षांची. सोजिर घरात शिरले, आईचं कपाट उघडलं. आम्ही गावाबाहेर झोपडीत राहिलो. परत आलो तेव्हा शेजारचं घर रिकामं होतं.|A grandmother minding children|warm, forgetful of small things, sharp about big ones; sad, slower
+t6.grandmother.h|g|mr|ते गेले त्या दिवशी मी विचारलं, चहा ठेवू का? म्हणाले, थोड्या वेळानं. ... अजून दोनच कप घेते मी कधी कधी, चुकून.|A grandmother minding children|warm, forgetful of small things, sharp about big ones; sad, slower
+t6.grandmother.3|g|mr|माझ्यावेळी बाईनं चप्पल घातली तरी चर्चा व्हायची. आता बसमधून जातात एकट्या. जाऊ देत! पडल्या तर उठतील, आम्ही उठलोच की.|A grandmother minding children|warm, forgetful of small things, sharp about big ones; warmly
+t6.grandmother.j|g|mr|गंगी होती तिथे, माझी मैत्रीण. तिची बाहुली माझ्याकडे राहिली. नातीला दिलीय मी ती. गंगीच म्हणते तिला.|A grandmother minding children|warm, forgetful of small things, sharp about big ones
+t6.grandmother.k|g|mr|थांब, देवाला नमस्कार करते तुझ्यासाठी. ... झालं.|A grandmother minding children|warm, forgetful of small things, sharp about big ones; warmly
+t6.grandmother.5|g|mr|देव तुझं भलं करो.|A grandmother minding children|warm, forgetful of small things, sharp about big ones
+
+@t6.boy
+t6.boy.0|b|mr|पेपर? सगळे संपले. बातमी तोंडी सांगू? एक आणा!|A newspaper boy|cocky, fast, street-smart, sweet at the end
+t6.boy.4|b|mr|कोरियात लढाई, इथे निवडणूक, आणि शेवटच्या पानावर कुस्ती. लोक आधी शेवटचं पान बघतात!|A newspaper boy|cocky, fast, street-smart, sweet at the end; amused, close to laughing
+t6.boy.1|b|mr|महिन्याला बारा रुपये. आईला दहा देतो. दोन माझे. एक भोवऱ्याचा, एक भेळेचा!|A newspaper boy|cocky, fast, street-smart, sweet at the end
+t6.boy.d|b|mr|माझी? ... काल पहिल्यांदा दोन्ही हात सोडून सायकल चालवली! लकडी पुलावर! पोलीस ओरडला, पण हसला पण.|A newspaper boy|cocky, fast, street-smart, sweet at the end; warmly
+t6.boy.2|b|mr|दुपारची शाळा आहे. सकाळी पेपर टाकायचे, मग शाळा. भूगोल आवडतो मला.|A newspaper boy|cocky, fast, street-smart, sweet at the end; warmly
+t6.boy.3|b|mr|बस कंडक्टर! ती शिट्टी, ती पैशांची पिशवी... आणि आख्खी बस ‘अहो साहेब’ म्हणते.|A newspaper boy|cocky, fast, street-smart, sweet at the end; amused, close to laughing
+t6.boy.h|b|mr|तुम्ही भारी आहात. उद्या या. तुमच्यासाठी एक पेपर राखून ठेवतो, चहाचा डाग नसलेला!|A newspaper boy|cocky, fast, street-smart, sweet at the end; warmly
+t6.boy.5|b|mr|चला, सायकल भाड्याची आहे, तास संपेल!|A newspaper boy|cocky, fast, street-smart, sweet at the end
+
+@t7.volunteer
+t7.volunteer.0|m|mr|इकडे थांबू नका! वर चला! पोहता येतं का? नाही? मग धरा माझा हात!|A young man helping people out|hoarse, urgent, in command by accident, breathless
+t7.volunteer.b|m|mr|देवा! मग चला, त्या जिन्यापाशी दोन बायका आहेत. दोर कमरेला बांधा आधी. तुमचं नाव काय?|A young man helping people out|hoarse, urgent, in command by accident, breathless; warmly
+t7.volunteer.1|m|mr|पानशेत फुटलं पहाटे. आकाशवाणीवर काहीच नाही सांगितलं. आठ वाजता पाणी नदीकाठच्या घरात होतं, आता इथवर आलंय!|A young man helping people out|hoarse, urgent, in command by accident, breathless
+t7.volunteer.4|m|mr|ती आजी बघा, एकटी आहे. तिला वर न्या. बस, एवढंच करा.|A young man helping people out|hoarse, urgent, in command by accident, breathless; warmly
+t7.volunteer.3|m|mr|नारायण पेठेत, शनिवारात... माळ्यावर माणसं आहेत. दोरी नाही, नाव नाही. धोतरं बांधून दोर केलाय आम्ही.|A young man helping people out|hoarse, urgent, in command by accident, breathless
+t7.volunteer.2|m|mr|पर्वती! नाहीतर उंच इमारत. जुन्या मातीच्या वाड्यात नको, भिंती भिजल्या की बसतात. चला, बोलत नका बसू!|A young man helping people out|hoarse, urgent, in command by accident, breathless
+t7.volunteer.h|m|mr|मला माहीत नाही. सकाळी वडील म्हणाले, मंडईत जाऊन येतो. ... थांबलो, तर त्याचाच विचार येतो. म्हणून थांबत नाही.|A young man helping people out|hoarse, urgent, in command by accident, breathless; sad, slower
+t7.volunteer.i|m|mr|सखाराम. पांढरी टोपी, हातात पिशवी. ... पिशवीत मेथी असेल. आईनं सांगितली होती.|A young man helping people out|hoarse, urgent, in command by accident, breathless; warmly
+t7.volunteer.x|m|mr|ओसरेल?! ती भिंत बघा, सकाळी सरळ होती. पाण्याला वाट बघायला सांगा, जमलं तर!|A young man helping people out|hoarse, urgent, in command by accident, breathless; curt, offended
+t7.volunteer.5|m|mr|जा! मागे वळून बघू नका!|A young man helping people out|hoarse, urgent, in command by accident, breathless
+
+@t7.mother
+t7.mother.0|f|mr|माझी दोन इथे आहेत, तिसरा... आहे, आहे. दिसला. काय हो?|A mother with her children|frightened but controlled, counting children, whisper-fast; afraid, low
+t7.mother.b|f|mr|ही घ्या, धाकटी. घाबरते ती परक्यांना... आज नाही घाबरली. बघा, मानेला मिठी मारली!|A mother with her children|frightened but controlled, counting children, whisper-fast; warmly
+t7.mother.1|f|mr|भिजलीत. धाकटी विचारते, आई, नदी आपल्याकडे का आली? म्हटलं, पाहुणी आलीय. जाईल.|A mother with her children|frightened but controlled, counting children, whisper-fast; warmly
+t7.mother.d|f|mr|पाय उचलत नाही हो! मधला म्हणतो पाटी विसरलो. मी म्हटलं, नवी घेऊ. तो म्हणतो, त्यावर गृहपाठ होता!|A mother with her children|frightened but controlled, counting children, whisper-fast
+t7.mother.f|f|mr|सुमन. आजच सहा पूर्ण झाली. शिरा करणार होते सकाळी. रवा भाजत होते... तेवढ्यात ओरडा ऐकला.|A mother with her children|frightened but controlled, counting children, whisper-fast; warmly
+t7.mother.4|f|mr|वर. जिथे कुणी घेईल तिथे. दारं उघडी आहेत लोकांची; कुणी जात विचारत नाही आज.|A mother with her children|frightened but controlled, counting children, whisper-fast; warmly
+t7.mother.2|f|mr|पोरं. आणि हे... दुधाची पातेली. बघा ना, मंगळसूत्र कपाटात राहिलं, आणि मी दूध घेऊन पळाले.|A mother with her children|frightened but controlled, counting children, whisper-fast
+t7.mother.i|f|mr|ऐकलंस, सुमे? ... हसली! सकाळपासून पहिल्यांदा. थांबा, एक घोट दूध सगळ्यांना. तुम्हीपण घ्या.|A mother with her children|frightened but controlled, counting children, whisper-fast; warmly
+t7.mother.3|f|mr|साडेआठला उंबऱ्यावर होतं. मी पाट ठेवला आडवा. दहा मिनिटांत पाट तरंगत होता, घरभर.|A mother with her children|frightened but controlled, counting children, whisper-fast
+t7.mother.k|f|mr|रात्रपाळीला होते, खडकीला. तिकडे पाणी नसेल... नसेल ना? ते इकडेच येतील धावत, वेडे.|A mother with her children|frightened but controlled, counting children, whisper-fast; afraid, low
+t7.mother.5|f|mr|चला रे, हात सोडायचा नाही कुणी!|A mother with her children|frightened but controlled, counting children, whisper-fast
+
+@t7.widow
+t7.widow.0|g|mr|मी नाही येत वर. सत्तर वर्षं इथेच आहे. पाणी येतं, पाणी जातं.|An old woman who would not leave|stubborn, light-headed calm, memories breaking through
+t7.widow.1|g|mr|नदी यायची ना पायरीपर्यंत. आम्ही ओटी भरायचो तिची. आज पण भरली... पण तिनं काही घेतलं नाही, ती आतच आली.|An old woman who would not leave|stubborn, light-headed calm, memories breaking through; sad, slower
+t7.widow.c|g|mr|का? वर कोण आहे माझं? इथे प्रत्येक भांड्याला माहीत आहे मी कोण आहे.|An old woman who would not leave|stubborn, light-headed calm, memories breaking through
+t7.widow.d|g|mr|नदी रागावत नाही रे. तिला कुणीतरी कोंडलं होतं. कोंडलेली बाई बाहेर पडली, की असंच होतं.|An old woman who would not leave|stubborn, light-headed calm, memories breaking through; amused, close to laughing
+t7.widow.2|g|mr|कोण असणार? ह्यांचा फोटो आहे भिंतीवर. तो उतरवू म्हटलं, तर खिळा निघत नाही.|An old woman who would not leave|stubborn, light-headed calm, memories breaking through; sad, slower
+t7.widow.3|g|mr|... तो फोटो आणशील का? मग येते. त्याला एकट्याला नाही सोडायचं पाण्यात.|An old woman who would not leave|stubborn, light-headed calm, memories breaking through; warmly
+t7.widow.4|g|mr|माझी नाही. खालच्या पांडूची म्हैस ओरडत होती मघाशी. आता गप्प आहे. तिची वाटते.|An old woman who would not leave|stubborn, light-headed calm, memories breaking through; sad, slower
+t7.widow.i|g|mr|सांभाळून हं, काच आहे. ... हे बघ, हसतायत ते. लग्नाच्या दिवशीही असेच हसत होते, पाऊस आला म्हणून.|An old woman who would not leave|stubborn, light-headed calm, memories breaking through; warmly
+t7.widow.j|g|mr|तुळशीला पाणी घालायचं राहिलं आज. ... रोज सकाळी घालते. आज वृंदावनच पाण्याखाली गेलं.|An old woman who would not leave|stubborn, light-headed calm, memories breaking through; warmly
+t7.widow.x|g|mr|सत्तर वर्षांत मला कुणी असं विचारलं नाही. ... पण बरोबर विचारलंस. थांब, विचार करू दे.|An old woman who would not leave|stubborn, light-headed calm, memories breaking through; curt, offended
+t7.widow.5|g|mr|धर, हात धर माझा. हळू चल, लुगडं भिजलंय.|An old woman who would not leave|stubborn, light-headed calm, memories breaking through
+
+@t7.retired
+t7.retired.0|o|mr|दर पाच मिनिटांनी एक वीट. मोजतोय मी. थांबू नका इथे.|An old man making for a rooftop|engineer’s exactness, anger held down, voice shaking
+t7.retired.1|o|mr|ते अजून कुणी सांगत नाही. धरण पूर्ण झालं नव्हतं, आणि पाणी भरलं. मी पाटबंधाऱ्यात होतो तीस वर्षं. धरणाला घाई चालत नाही.|An old man making for a rooftop|engineer’s exactness, anger held down, voice shaking; curt, offended
+t7.retired.c|o|mr|येतो. ही पुढची वीट बुडाली की. ... अठरा. एकोणीस. तुम्हाला बेरीज येते का? लिहून घ्या माझं.|An old man making for a rooftop|engineer’s exactness, anger held down, voice shaking
+t7.retired.d|o|mr|धरणाखालच्या नळात पोलादी सळ्या नव्हत्या म्हणे, लोखंड मिळत नव्हतं म्हणून. कागदावर कुठेतरी असेल हे. कागद कोरडे असतात नेहमी.|An old man making for a rooftop|engineer’s exactness, anger held down, voice shaking; sad, slower
+t7.retired.2|o|mr|इतक्यात नाही उतरणार. खडकवासलाही गेलं म्हणतात... म्हणून म्हणतो, वर चला.|An old man making for a rooftop|engineer’s exactness, anger held down, voice shaking; afraid, low
+t7.retired.g|o|mr|साडेदहा वाजले, एकोणीस विटा. ... कुणीतरी विचारेल उद्या, किती वाजता, किती वर. तेव्हा ‘अंदाजे’ म्हणायचं नाही मला.|An old man making for a rooftop|engineer’s exactness, anger held down, voice shaking; warmly
+t7.retired.3|o|mr|घाबरू नका म्हणाले. ... एवढंच. लोकांनी ऐकलं, म्हणून घरी थांबले.|An old man making for a rooftop|engineer’s exactness, anger held down, voice shaking; curt, offended
+t7.retired.4|o|mr|हा कंदील, आणि घराची कागदपत्रं. उद्या तेवढीच लागतील.|An old man making for a rooftop|engineer’s exactness, anger held down, voice shaking; warmly
+t7.retired.j|o|mr|माझ्या हातचं एक धरण आहे, नगरकडे. छोटंसं. तीस वर्षं उभं आहे. आज पहिल्यांदा मला त्याची भीती वाटली.|An old man making for a rooftop|engineer’s exactness, anger held down, voice shaking; sad, slower
+t7.retired.x|o|mr|काही नाही. पण हात थरथरतात, आणि मोजलं की थांबतात. तुम्ही काय करता थरथरल्यावर?|An old man making for a rooftop|engineer’s exactness, anger held down, voice shaking; curt, offended
+t7.retired.5|o|mr|चला. मोजून बावीस पायऱ्या.|An old man making for a rooftop|engineer’s exactness, anger held down, voice shaking
+
+@t7.boy
+t7.boy.0|b|mr|तुम्ही कुत्रा बघितला का? काळा. मोती नाव आहे त्याचं.|A boy looking for his dog|trembling, trying to be brave, sniffing; afraid, low
+t7.boy.1|b|mr|गच्चीवर. मी खाली आलो मोतीसाठी. ती ओरडतेय मला... ऐकू येतं ना?|A boy looking for his dog|trembling, trying to be brave, sniffing
+t7.boy.c|b|mr|खरंच?! काळा? कानावर पांढरा ठिपका होता ना? सांगा ना, होता ना?|A boy looking for his dog|trembling, trying to be brave, sniffing; warmly
+t7.boy.2|b|mr|जिन्याखाली. मी दोरी सोडली त्याची. तो पोहतो! कुत्री पोहतात ना?|A boy looking for his dog|trembling, trying to be brave, sniffing; sad, slower
+t7.boy.4|b|mr|... मोतीला वरून हाक मारता येईल ना? मोठ्यानं? मग चला.|A boy looking for his dog|trembling, trying to be brave, sniffing; warmly
+t7.boy.g|b|mr|तो हुशार आहे. एकदा हरवला होता, तर बेकरीसमोर बसला होता दोन दिवस. बिस्किटं दिली त्यांनी. ... आज बेकरी आहे का?|A boy looking for his dog|trembling, trying to be brave, sniffing; warmly
+t7.boy.x|b|mr|नाही! तुम्हीच जा! तुमचा कुत्रा असता तर?|A boy looking for his dog|trembling, trying to be brave, sniffing; curt, offended
+t7.boy.5|b|mr|मोतीऽऽ! ... येईल तो.|A boy looking for his dog|trembling, trying to be brave, sniffing
+
+@t8.vada
+t8.vada.0|m|mr|एक, का दोन? चटणी तिखट आहे हं.|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt; warmly
+t8.vada.b|m|mr|हे घ्या. आत्ताच काढलेत. पाणी तिकडे आहे. कुठले तुम्ही?|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt; warmly
+t8.vada.c|m|mr|मग उद्या द्या. चालेल. गाव कोणतं तुमचं?|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt
+t8.vada.d|m|mr|म्हणजे पुणेकर. कॉलेजची पोरं येतात इथे, आणि ऑफिसातले.|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt; warmly
+t8.vada.2|m|mr|बीडकडचा. तीन वर्षं पाऊस नाही. ऊस तोडायला गेलो, मग इथे आलो. चार वर्षं झाली या गाडीला.|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt; sad, slower
+t8.vada.1|m|mr|दोन रुपये. कांदा महागला, तरी भाव तोच ठेवलाय.|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt
+t8.vada.3|m|mr|दीडशे-दोनशे. त्यात तेल, बेसन, आणि पोलिसाला रोज चार वडे.|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt; warmly
+t8.vada.i|m|mr|ऊस तोडताना रात्री ट्रॅक्टरवर झोपायचो, चौघं. बायको म्हणायची, चांदण्या मोज, भूक लागत नाही. ... इथे चांदण्या दिसत नाहीत. पण भूकही नाही.|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt; sad, slower
+t8.vada.4|m|mr|थोरली इंग्लिश शाळेत. मला वाचून दाखवते रात्री. मला कळत नाही, पण ऐकतो.|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt; warmly
+t8.vada.k|m|mr|चटणी बायको करते. सकाळी चारला वाटते. हा एक घ्या.|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt; warmly
+t8.vada.x|m|mr|तेल आजचंच आहे. रोज बदलतो. बघा हवं तर.|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt; curt, offended
+t8.vada.5|m|mr|घ्या, गरम आहे, तोंड भाजेल.|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt
+t8.vada.z|m|mr|आले! बसा. आज काय देऊ?|A vada pav seller|rapid patter, sizzling humour, migrant from the drought belt; warmly
+
+@t8.trader
+t8.trader.0|m|mr|बोला. काय दाखवू?|A shopkeeper of Laxmi Road|archetypal Puneri shopkeeper, dry as toast, secretly kind; curt, offended
+t8.trader.b|m|mr|शिकायला? बसा. ही पैठणी. हात स्वच्छ आहेत ना? मग हात लावून बघा.|A shopkeeper of Laxmi Road|archetypal Puneri shopkeeper, dry as toast, secretly kind
+t8.trader.1|m|mr|दुपारी एक ते चार बंद. जेवण आणि विश्रांती. माझ्या आजोबांपासून हीच वेळ आहे.|A shopkeeper of Laxmi Road|archetypal Puneri shopkeeper, dry as toast, secretly kind; warmly
+t8.trader.4|m|mr|चुकलं असेल माझं. थांबा, पाणी घ्या आधी. उन्हातून आलात ना? बसा.|A shopkeeper of Laxmi Road|archetypal Puneri shopkeeper, dry as toast, secretly kind; warmly
+t8.trader.f|m|mr|सहा महिने, कधी वर्षभर. येवल्याचा विणकर सांगतो, मोराच्या डोळ्याला एक दिवस लागतो.|A shopkeeper of Laxmi Road|archetypal Puneri shopkeeper, dry as toast, secretly kind; warmly
+t8.trader.2|m|mr|लग्नसराई बरी. पण आता पोरी टीव्ही बघून साडी मागतात. जुने काठ कुणी विचारत नाही.|A shopkeeper of Laxmi Road|archetypal Puneri shopkeeper, dry as toast, secretly kind; warmly
+t8.trader.3|m|mr|सायकली गेल्या, स्कूटर आल्या. वाडे पडले, फ्लॅट झाले. पाटी मात्र आमची तीच: ‘उधार बंद’. आजोबांनी रंगवलेली.|A shopkeeper of Laxmi Road|archetypal Puneri shopkeeper, dry as toast, secretly kind
+t8.trader.i|m|mr|पंचवीस वर्षं एकट्यानं दुकान बघतो. दमायला होतं. पण गिऱ्हाईकाला दोष नाही.|A shopkeeper of Laxmi Road|archetypal Puneri shopkeeper, dry as toast, secretly kind; warmly
+t8.trader.j|m|mr|ही. बाटलीहिरवी. विकत नाही मी ती. बायकोसाठी काढून ठेवली होती, लग्नाच्या पंचविसाव्या वाढदिवसाला. ... चोवीस झाले आमचे.|A shopkeeper of Laxmi Road|archetypal Puneri shopkeeper, dry as toast, secretly kind; sad, slower
+t8.trader.k|m|mr|बरं. चहा सांगतो. साखर किती?|A shopkeeper of Laxmi Road|archetypal Puneri shopkeeper, dry as toast, secretly kind; warmly
+t8.trader.5|m|mr|या. एक ते चार बंद असतं.|A shopkeeper of Laxmi Road|archetypal Puneri shopkeeper, dry as toast, secretly kind
+
+@t8.pensioner
+t8.pensioner.0|o|mr|सकाळचे सात. आणि तुम्ही घाईत! एवढ्या लवकर कुठे पोहोचायचंय माणसाला?|A pensioner on his walk|dry Puneri elder, pedantic, tender about lost things; amused, close to laughing
+t8.pensioner.b|o|mr|बरं केलंत. बसा. सकाळी सातला इथे शांत असतं. काय वाचता तुम्ही?|A pensioner on his walk|dry Puneri elder, pedantic, tender about lost things
+t8.pensioner.1|o|mr|बघितला? आमची पुस्तकं गेली त्यात. आठशे. एक ज्ञानेश्वरी सापडली, चिखलात. अजून वाचतो तीच. पानांना नदीचा वास आहे.|A pensioner on his walk|dry Puneri elder, pedantic, tender about lost things; sad, slower
+t8.pensioner.2|o|mr|दार बंद! वाड्यात दार बंद केलं, की लोक विचारायचे, आजारी आहात का? इथे उघडं ठेवलं, तर विचारतात.|A pensioner on his walk|dry Puneri elder, pedantic, tender about lost things
+t8.pensioner.f|o|mr|वाड्यात एक जिना होता, तिसरी पायरी सैल. चोर यायचा म्हणून आम्ही ती दुरुस्त केली नाही. आता लिफ्ट आहे. आवाज नाही, म्हणून कोण आलं ते कळत नाही.|A pensioner on his walk|dry Puneri elder, pedantic, tender about lost things
+t8.pensioner.g|o|mr|पाचशे चाळीस झाली. पण आता विकत घेत नाही, रद्दीवाल्याकडून सोडवतो. प्रत्येकात कुणाचं तरी नाव असतं, ‘वाढदिवसानिमित्त, १९५२’.|A pensioner on his walk|dry Puneri elder, pedantic, tender about lost things; warmly
+t8.pensioner.3|o|mr|किल्लारीचा? पहाटे चारला पलंग हलला. सकाळी रेडिओ ऐकला... मग कुणीच काही बोललं नाही.|A pensioner on his walk|dry Puneri elder, pedantic, tender about lost things
+t8.pensioner.i|o|mr|मुलगा न्यू जर्सीला. रविवारी फोन करतो. तीन मिनिटं. पहिलं मिनिट ‘हॅलो, ऐकू येतंय का’, शेवटचं ‘ठेवू का मग’. मधलं एक आमचं.|A pensioner on his walk|dry Puneri elder, pedantic, tender about lost things; sad, slower
+t8.pensioner.4|o|mr|एकच सांगेन. आईला फोन करा. रात्री अकरानंतर दर कमी असतो.|A pensioner on his walk|dry Puneri elder, pedantic, tender about lost things; warmly
+t8.pensioner.k|o|mr|उद्या याच बाकावर या. एक पुस्तक आणतो. परत नाही दिलंत तरी चालेल, पण नाव लिहा त्यात. पुढच्याला कळलं पाहिजे.|A pensioner on his walk|dry Puneri elder, pedantic, tender about lost things; warmly
+t8.pensioner.x|o|mr|हो, निवृत्त आहे. तीस वर्षं मीही असाच धावलो. जा, उशीर होईल.|A pensioner on his walk|dry Puneri elder, pedantic, tender about lost things; curt, offended
+t8.pensioner.5|o|mr|चला. अजून एक फेरी राहिलीय.|A pensioner on his walk|dry Puneri elder, pedantic, tender about lost things
+
+@t8.grandmother
+t8.grandmother.0|g|mr|थांब रे, हा रस्ता ओलांडून दे. स्कूटर थांबत नाहीत.|A grandmother fetching her granddaughter|crackling, cheeky, television-loving
+t8.grandmother.b|g|mr|हळू! ... थांब! ... आता! ... हुश्श. तुला आई-बाबांनी चांगलं वळण लावलंय. लग्न झालंय का?|A grandmother fetching her granddaughter|crackling, cheeky, television-loving; amused, close to laughing
+t8.grandmother.1|g|mr|नातीला आणायला. तिच्या दप्तराचं वजन बघ! आमच्या वेळी पाटी एक, आणि तीही फुटकी.|A grandmother fetching her granddaughter|crackling, cheeky, television-loving; amused, close to laughing
+t8.grandmother.d|g|mr|झेब्रा? पुसला गेला तो पावसात. आणि होता तेव्हाही वाहनं थांबत नव्हती.|A grandmother fetching her granddaughter|crackling, cheeky, television-loving; warmly
+t8.grandmother.f|g|mr|माझी भाची बी.कॉम. झाली. आमच्या घरातली पहिली. तिला आधी नोकरी करायची आहे.|A grandmother fetching her granddaughter|crackling, cheeky, television-loving; warmly
+t8.grandmother.g|g|mr|बघ, आली सुटून! ती पिवळ्या रिबिनीची. ... आता बघ, मला बघून पळत येते की नाही. एवढ्याच एका गोष्टीसाठी मी गुडघे घेऊन रोज येते.|A grandmother fetching her granddaughter|crackling, cheeky, television-loving; warmly
+t8.grandmother.4|g|mr|‘पुढच्या वेळी मुलगा होईल’ म्हणतात. मी सांगितलं दारातूनच: पेढे घ्यायचे तर घ्या, सांत्वन करायला येऊ नका!|A grandmother fetching her granddaughter|crackling, cheeky, television-loving; curt, offended
+t8.grandmother.3|g|mr|विहिरीवरून, दोन मजले. आता नळ फिरवला की पाणी. गंमत सांगू? तेव्हा पाणी जड होतं, आणि झोप हलकी नव्हती!|A grandmother fetching her granddaughter|crackling, cheeky, television-loving
+t8.grandmother.2|g|mr|दुपारी मालिका बघते. आता केबल आलीय. संध्याकाळी नातू क्रिकेट बघतो.|A grandmother fetching her granddaughter|crackling, cheeky, television-loving; warmly
+t8.grandmother.k|g|mr|मला पहिली मुलगी झाली, तेव्हा सासूनं पाच दिवस पाणी विचारलं नाही. म्हणून नातीच्या वेळी मी दारात उभी राहिले. तिला ते ऐकू येऊ नये म्हणून.|A grandmother fetching her granddaughter|crackling, cheeky, television-loving; sad, slower
+t8.grandmother.5|g|mr|हं, आता जा. आणि हेल्मेट घाल रे!|A grandmother fetching her granddaughter|crackling, cheeky, television-loving
+
+@t8.girl
+t8.girl.0|c|mr|काका, किती वाजले? रिक्षा गेली वाटतं माझी!|A schoolgirl|rushed, giggly, know-it-all
+t8.girl.b|c|mr|थांबते. तोपर्यंत तुम्ही एक कोडं सोडवा: काळा आहे पण कावळा नाही, खडू खातो पण पोट भरत नाही?|A schoolgirl|rushed, giggly, know-it-all
+t8.girl.1|c|mr|चित्रकला. आणि कॉम्प्युटरचा तास! पण पाच जणींना एक कॉम्प्युटर. मी माऊस धरते, बाकीच्या ओरडतात.|A schoolgirl|rushed, giggly, know-it-all
+t8.girl.d|c|mr|फळा! बरोबर. बाईंनी सांगितलं होतं हे कोडं. तुम्हाला शाळा आवडायची का?|A schoolgirl|rushed, giggly, know-it-all; warmly
+t8.girl.f|c|mr|नाही! माझा तास संपेपर्यंत. पण मग रश्मी रुसली, म्हणून मी तिला माउस दिला.|A schoolgirl|rushed, giggly, know-it-all; warmly
+t8.girl.3|c|mr|नारळीकर काकांसारखी आकाश बघणार! ते खोडदला मोठ्या ताटल्या लावतायत ना, आकाश ऐकायला, तिथे जाणार.|A schoolgirl|rushed, giggly, know-it-all; warmly
+t8.girl.h|c|mr|तुम्ही दुसऱ्या मोठ्यांसारखे नाही. बाकीचे ‘अभ्यास कर’ म्हणतात लगेच. ... हे घ्या, स्टिकर. चमकतो अंधारात!|A schoolgirl|rushed, giggly, know-it-all; warmly
+t8.girl.2|c|mr|मामाच्या गावाला, एसटीनं. खिडकीसाठी आधी रुमाल टाकायचा. मग आंबे, विहीर, आणि मोजून चार पुस्तकं.|A schoolgirl|rushed, giggly, know-it-all
+t8.girl.4|c|mr|तो क्रिकेट खेळतो. डबे मात्र मीच घासायचे. आईला विचारलं, मीच का? आई म्हणाली, खरंय. आता तोही घासतो.|A schoolgirl|rushed, giggly, know-it-all; warmly
+t8.girl.x|c|mr|नको. अनोळखी माणसाबरोबर जायचं नाही, आई म्हणते. बोलायला चालतं, रस्त्यात.|A schoolgirl|rushed, giggly, know-it-all; curt, offended
+t8.girl.5|c|mr|आली रिक्षा! सात जणी बसतो आम्ही त्यात!|A schoolgirl|rushed, giggly, know-it-all
+
+@t8.maid
+t8.maid.a|f|mr|बोला, पण लवकर! पाच घरची भांडी राहिल्यात.|A domestic worker|quick, unsentimental, working-class Pune with a Marathwada edge
+t8.maid.b|f|mr|बसू? पाचच मिनिटं. काय काम होतं?|A domestic worker|quick, unsentimental, working-class Pune with a Marathwada edge; warmly
+t8.maid.c|f|mr|पर्वतीच्या वस्तीत. पाणी सकाळी एकच तास येतं. म्हणून चारला उठते.|A domestic worker|quick, unsentimental, working-class Pune with a Marathwada edge
+t8.maid.d|f|mr|दमते. पहाटे घरचं, मग पाच घरं. गाणं लागलं कुठे, की तेवढंच बरं वाटतं.|A domestic worker|quick, unsentimental, working-class Pune with a Marathwada edge; warmly
+t8.maid.f|f|mr|एका घराचे शंभर. सुट्टी घेतली की कापायचे. मग आम्ही बायकांनी संघटना केली, मोर्चा काढला. आता दिवाळीला एक पगार जादा!|A domestic worker|quick, unsentimental, working-class Pune with a Marathwada edge
+t8.maid.g|f|mr|मुलीला नर्स व्हायचंय. म्हटलं हो. फक्त दुसऱ्यांची भांडी घासणार नाहीस, एवढं लिहून दे. तिनं खरंच लिहून दिलं, अंगठ्याशेजारी सही करून!|A domestic worker|quick, unsentimental, working-class Pune with a Marathwada edge; amused, close to laughing
+t8.maid.h|f|mr|पहिल्या मोर्चात चप्पल तुटली माझी. एक मॅडम, जिच्या घरी मी काम करते, तीच चालत होती बाजूला. तिनं तिची दिली. ... त्या दिवशी आम्ही दोघी अनवाणीच आलो.|A domestic worker|quick, unsentimental, working-class Pune with a Marathwada edge; warmly
+t8.maid.x|f|mr|नाही जमणार. पाच घरं करून शंभरच मिळतात एकाचे.|A domestic worker|quick, unsentimental, working-class Pune with a Marathwada edge; curt, offended
+t8.maid.e|f|mr|चला, पाचवं घर वाट बघतंय.|A domestic worker|quick, unsentimental, working-class Pune with a Marathwada edge
+
+@t9.coder
+t9.coder.0|m|mr|हां, बोला... एक मिनिट, म्यूट करतो. कॉल चालूय.|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them
+t9.coder.b|m|mr|... झाला. थांबलात, आभार. काय करता तुम्ही?|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them; warmly
+t9.coder.1|m|mr|हिंजवडी. आधी दीड तास रस्त्यात जायचा. नोव्हेंबरपासून मेट्रो सुरू झाली, तेव्हापासून वेळ वाचतो.|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them; warmly
+t9.coder.d|m|mr|हो. आई पण हेच म्हणते. फोनवर बोलतो तिच्याशी.|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them; warmly
+t9.coder.f|m|mr|सध्या अवघड आहे. आमच्याकडेही लोक कमी केले.|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them
+t9.coder.g|m|mr|खिडकीतून एक गोष्ट बघतो मात्र रोज. माणमध्ये एक आजोबा अजून बैलांनी नांगरतात, दोन टॉवरच्या मधे. आम्ही सगळे त्यांचा फोटो काढतो.|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them; amused, close to laughing
+t9.coder.2|m|mr|वाटते ना. टीममध्ये बारा होतो, आता सात. काम तेवढंच. आणि घराचा हप्ता आहे.|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them; sad, slower
+t9.coder.i|m|mr|नाही. ... म्हणजे, आई लातूरला, आजोबा माणला, आणि मी मधल्या स्क्रीनवर. हे बोलून बघितल्यावर विचित्र वाटतं.|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them; sad, slower
+t9.coder.j|m|mr|या शनिवारी आईकडे जाईन. थोडा थकलोय मी.|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them; warmly
+t9.coder.3|m|mr|वाकडला, वीस वर्षांचं कर्ज. पाणी टँकरनं येतं. जवळ नदी आहे, पण घाण झालीय.|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them; warmly
+t9.coder.l|m|mr|एकानं चहाचं दुकान टाकलं. दोघे गावी गेले. बाकीचे अजून शोधतायत.|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them
+t9.coder.4|m|mr|ऑफिसात इंग्लिश, आईशी मराठी. मनातलं मराठीतच बोलता येतं.|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them; warmly
+t9.coder.5|m|mr|बरं, पुढचा कॉल आहे. भेटू.|A young man in IT|urban, ironic, fast, tired eyes; English words where Punekars use them
+
+@t9.delivery
+t9.delivery.0|m|mr|थांबा, लोकेशन चुकलंय... तुम्ही ‘सुखसागर बी विंग’ का? नाही? अरे देवा.|A delivery rider|always moving, humorous, village vowels, sharp about the app; amused, close to laughing
+t9.delivery.b|m|mr|ॲपवरचं ठिकाण चुकलंय. तुम्ही इथलेच का? जुने पत्ते माहीत असतील.|A delivery rider|always moving, humorous, village vowels, sharp about the app; warmly
+t9.delivery.1|m|mr|आठशे-नऊशे. पेट्रोल जातं तीनशे. सुट्टी घेतली, की काहीच नाही.|A delivery rider|always moving, humorous, village vowels, sharp about the app
+t9.delivery.d|m|mr|मला जुनं काही माहीत नाही. इमारतींची नावं वाचतो दिवसभर. इथे आधी काय होतं?|A delivery rider|always moving, humorous, village vowels, sharp about the app; warmly
+t9.delivery.f|m|mr|सापडलं! आभार. पाण्याची बाटली घ्या, माझ्याकडे दोन आहेत.|A delivery rider|always moving, humorous, village vowels, sharp about the app; warmly
+t9.delivery.g|m|mr|पडलो होतो जूनमध्ये. ॲपनं विचारलं, ‘ऑर्डर ठीक आहे का?’ ... मागून येणाऱ्या दुसऱ्या रायडरनं उचललं. दुसऱ्या कंपनीचा होता तो.|A delivery rider|always moving, humorous, village vowels, sharp about the app
+t9.delivery.3|m|mr|बी.ए. झालंय. रात्री एमपीएससीचा अभ्यास करतो. तीनदा दोन मार्कांनी गेलं. पुन्हा देणार आहे.|A delivery rider|always moving, humorous, village vowels, sharp about the app; warmly
+t9.delivery.2|m|mr|जत, सांगली. पाऊस असला तर द्राक्षं होतात. यंदा नाही झाली.|A delivery rider|always moving, humorous, village vowels, sharp about the app; sad, slower
+t9.delivery.j|m|mr|एक सांगू? सिंहगड रोडला एक आजी रोज एकच कॉफी मागवतात. कॉफी नकोच असते. दार उघडून म्हणतात, ‘जेवलास का?’ ... त्या ऑर्डरसाठी आम्ही सगळे भांडतो.|A delivery rider|always moving, humorous, village vowels, sharp about the app; warmly
+t9.delivery.4|m|mr|काही पाणी देतात. काही लिफ्ट वापरू देत नाहीत. बाराव्या मजल्यावरसुद्धा.|A delivery rider|always moving, humorous, village vowels, sharp about the app; curt, offended
+t9.delivery.l|m|mr|ऑफिसात आहे म्हणून. काळजी करतील, म्हणून खरं सांगितलं नाही.|A delivery rider|always moving, humorous, village vowels, sharp about the app
+t9.delivery.x|m|mr|तुमची? ट्रॅफिकमध्ये अडकलोय. दहा मिनिटं द्या.|A delivery rider|always moving, humorous, village vowels, sharp about the app; curt, offended
+t9.delivery.5|m|mr|निघतो. उशीर झाला, तर पैसे कापतात.|A delivery rider|always moving, humorous, village vowels, sharp about the app
+
+@t9.driver
+t9.driver.0|f|mr|कुठे जायचंय, बोला. मीटरनंच जाते.|A woman who drives an autorickshaw|hearty, streetwise, working-class Pune, earthy laugh; warmly
+t9.driver.b|f|mr|बसा. कुठले तुम्ही?|A woman who drives an autorickshaw|hearty, streetwise, working-class Pune, earthy laugh; warmly
+t9.driver.1|f|mr|सहा वर्षं. आधी धुणीभांडी, चार घरं. मग बचत गटातून कर्ज घेतलं, आणि परवाना काढला.|A woman who drives an autorickshaw|hearty, streetwise, working-class Pune, earthy laugh
+t9.driver.d|f|mr|मग बरंच बदललेलं दिसेल. रस्ते, पूल, मेट्रो. मीही रोज नवीन रस्ता शिकते.|A woman who drives an autorickshaw|hearty, streetwise, working-class Pune, earthy laugh; warmly
+t9.driver.4|f|mr|एक मुलगा रडत होता. सिंहगड रोड ते कात्रज. मीटर बंद केलं, आणि त्याला बोलू दिलं.|A woman who drives an autorickshaw|hearty, streetwise, working-class Pune, earthy laugh; warmly
+t9.driver.2|f|mr|म्हणाला, लोक हसतील. हसले. मग पहिला हप्ता मी भरला. आता घरचं काम आम्ही दोघं करतो.|A woman who drives an autorickshaw|hearty, streetwise, working-class Pune, earthy laugh; warmly
+t9.driver.h|f|mr|पहिल्याच चौकात बंद पडली. मागून सगळे हॉर्न. एका आजोबांनी उतरून ढकलली. हात थरथरत होते माझे.|A woman who drives an autorickshaw|hearty, streetwise, working-class Pune, earthy laugh
+t9.driver.i|f|mr|दोन महिन्यांनी परत दिसला. हात दाखवून थांबवलं, पेढे दिले. नोकरी लागली होती त्याला.|A woman who drives an autorickshaw|hearty, streetwise, working-class Pune, earthy laugh; warmly
+t9.driver.j|f|mr|आता मी तिघींना शिकवतेय. त्यातली एक माझी सासू आहे.|A woman who drives an autorickshaw|hearty, streetwise, working-class Pune, earthy laugh; warmly
+t9.driver.3|f|mr|पंधराशे. येतात कधी वेळेवर, कधी नाही. गॅस निघतो त्यात. रस्ते पण नीट करायला हवेत.|A woman who drives an autorickshaw|hearty, streetwise, working-class Pune, earthy laugh
+t9.driver.x|f|mr|हो. सहा वर्षं झाली. परवाना आहे, बॅज आहे. बसणार का?|A woman who drives an autorickshaw|hearty, streetwise, working-class Pune, earthy laugh; curt, offended
+t9.driver.5|f|mr|चला, पुढचं भाडं आहे. भेटू पुन्हा.|A woman who drives an autorickshaw|hearty, streetwise, working-class Pune, earthy laugh
+
+@t9.grandfather
+t9.grandfather.0|o|mr|बसा. इथे सावली आहे.|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time; warmly
+t9.grandfather.b|o|mr|हं. ... बघ, हेच. पाच मिनिटं कुणी काही बोललं नाही की लोकांना वाटतं काहीतरी बिघडलंय. तू कुठे राहतोस?|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time
+t9.grandfather.1|o|mr|शांतता गेली. पूर्वी सात वाजता आकाशवाणी लागायची, आणि आख्ख्या गल्लीला एकच वेळ असायची. आता प्रत्येकाची वेगळी आहे.|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time; sad, slower
+t9.grandfather.d|o|mr|मग वरच्या खोलीत राहा. रिकामीच आहे. संध्याकाळी गप्पा मारायला या, एवढंच भाडं.|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time; warmly
+t9.grandfather.3|o|mr|मेट्रो. जमिनीखालून मंडईला गेलो. ऐंशी वर्षं मी मंडई वरूनच बघत होतो.|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time; warmly
+t9.grandfather.2|o|mr|वीस वर्षांचा होतो. पोस्टाची पेटी तरंगताना बघितली. पत्रांसकट. अजून वाटतं, त्यातलं एखादं माझंही असेल.|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time; sad, slower
+t9.grandfather.h|o|mr|बरं वाटेल. संध्याकाळी घर फार शांत असतं.|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time; warmly
+t9.grandfather.4|o|mr|एक टोरंटोला, एक बंगळुरूला. रविवारी स्क्रीनवर भेटतात. नात तिची चित्रं दाखवते.|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time; sad, slower
+t9.grandfather.j|o|mr|सुलभाला. बाजूच्या वाड्यातच होती ती, तरी पत्र टाकलं पोस्टात, नीट पत्ता लिहून. पूर ओसरल्यावर ती स्वतःच आली, आणि म्हणाली, ‘पत्र वाहून गेलं. तोंडी सांग.’|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time; warmly
+t9.grandfather.k|o|mr|एकदा. बर्फ छान आहे. पण बोलायला कुणी नव्हतं दिवसभर.|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time
+t9.grandfather.l|o|mr|पंचावन्न वर्षं सांगत होतो. गेल्या वर्षीपर्यंत. ... ही तिची जागा, जिथे तू बसलायस. बस. तिला आवडायचं कुणी बसलेलं.|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time; warmly
+t9.grandfather.x|o|mr|जा. इथे सावली रोज असते. कधीही या.|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time; warmly
+t9.grandfather.5|o|mr|या पुन्हा. मी इथेच असतो.|An old resident of the peth|eighty-five, unhurried, gently comic, long view of time
+
+@t9.grandmother
+t9.grandmother.0|g|mr|नमस्कार! हास्यक्लबातून आले आत्ताच. रोज सकाळी असतो इथे.|A grandmother from the laughing club|zestful, loud laugh, no nonsense; warmly
+t9.grandmother.b|g|mr|श्वास घ्यायचा, हात वर, आणि मोकळं हसायचं. वीस मिनिटं. डॉक्टरांनीच सांगितलं. तुला करायचंय?|A grandmother from the laughing club|zestful, loud laugh, no nonsense
+t9.grandmother.1|g|mr|गुडघे दोन्ही नवे. डॉक्टर म्हणाले, आता चालत राहा. परवा सिंहगडावर जाऊन आले, हळूहळू.|A grandmother from the laughing club|zestful, loud laugh, no nonsense; warmly
+t9.grandmother.d|g|mr|बरं वाटलं ना? आता सांग, शेवटचं असं कधी हसलास?|A grandmother from the laughing club|zestful, loud laugh, no nonsense; warmly
+t9.grandmother.3|g|mr|दिवस भरलेला असतो माझा. भिशी, भजन, हास्यक्लब, आणि वॉचमनची मुलगी अभ्यासाला येते.|A grandmother from the laughing club|zestful, loud laugh, no nonsense; warmly
+t9.grandmother.2|g|mr|भाजीवाल्याला स्कॅन करते. नातीनं शिकवलं. आता मी मैत्रिणींना शिकवते.|A grandmother from the laughing club|zestful, loud laugh, no nonsense; warmly
+t9.grandmother.h|g|mr|हे गेले, तेव्हा सहा महिने मी हसलेच नव्हते. मग मैत्रिणीनं इथे आणलं.|A grandmother from the laughing club|zestful, loud laugh, no nonsense; warmly
+t9.grandmother.i|g|mr|गणित. आधी घाबरायची. आता पहिली येते वर्गात.|A grandmother from the laughing club|zestful, loud laugh, no nonsense; warmly
+t9.grandmother.4|g|mr|‘आमच्या काळात’ म्हणू नये. आमच्या काळात मला बँकेत खातं नव्हतं, आणि मत विचारायचं नाही कुणी. आताचा काळही माझाच आहे.|A grandmother from the laughing club|zestful, loud laugh, no nonsense; warmly
+t9.grandmother.k|g|mr|आता बरं आहे. त्यांची आठवण येते, पण हसताना येते.|A grandmother from the laughing club|zestful, loud laugh, no nonsense; warmly
+t9.grandmother.x|g|mr|का नाही? सत्तर वर्षं लोकांचा विचार केला. आता स्वतःचाही करते.|A grandmother from the laughing club|zestful, loud laugh, no nonsense; curt, offended
+t9.grandmother.5|g|mr|ये उद्या सकाळी. सातला असतो आम्ही.|A grandmother from the laughing club|zestful, loud laugh, no nonsense
+
+@t9.girl
+t9.girl.0|c|mr|नमस्कार! तुम्ही आमच्या शाळेत आलात का?|A schoolgirl|bright, literal-minded, quick-fire; warmly
+t9.girl.b|c|mr|आम्ही पण बघितलं. शाळेची सहल गेली होती, शनिवारवाड्याला. तुम्ही कुठे राहता?|A schoolgirl|bright, literal-minded, quick-fire; warmly
+t9.girl.c|c|mr|छान आहे. ग्रंथालय आवडतं मला. तुम्हाला वाचायला आवडतं का?|A schoolgirl|bright, literal-minded, quick-fire; warmly
+t9.girl.f|c|mr|खरंच? मग सांगा, तेव्हा आमच्या शाळेच्या जागी काय होतं? मला खोदायचंय तिथे, पण शिपाईकाका खोरं देत नाहीत.|A schoolgirl|bright, literal-minded, quick-fire
+t9.girl.1|c|mr|कोडिंग आणि कविता. कोडिंगमध्ये चूक असली की लाल दिसतं. कवितेत चूक असली तर बाई म्हणतात, छान आहे, असू दे.|A schoolgirl|bright, literal-minded, quick-fire; amused, close to laughing
+t9.girl.h|c|mr|माझी मैत्रीण पण वाचते. माझ्याकडे डबा आहे: पोळी-भाजी. तुम्हाला हवी?|A schoolgirl|bright, literal-minded, quick-fire; warmly
+t9.girl.2|c|mr|खोदणार! म्हणजे जमिनीखाली जुनं काय आहे ते. आमच्या शाळेखाली पण असेल ना काहीतरी?|A schoolgirl|bright, literal-minded, quick-fire; warmly
+t9.girl.3|c|mr|नाही. पाणी घाण आहे. आजोबा सांगतात, ते पोहायचे तिथे.|A schoolgirl|bright, literal-minded, quick-fire
+t9.girl.k|c|mr|कुणाची पावलं? ... तुमची पण? मग मी माझं इथे ठेवते. (पाय आपटते) शंभर वर्षांनी कुणीतरी शोधेल!|A schoolgirl|bright, literal-minded, quick-fire; warmly
+t9.girl.4|c|mr|रायगड! दिवाळीत आम्ही तोच केला होता, मातीचा. आजोबांनी नकाशा काढून दिला.|A schoolgirl|bright, literal-minded, quick-fire; warmly
+t9.girl.5|c|mr|बाय! पुन्हा या.|A schoolgirl|bright, literal-minded, quick-fire
+
+@e.pataleshwar.a-stonecutter
+e.pataleshwar.a-stonecutter.0|m|pr|णअणे रक्ख. सिला उड्डेइ.|A stonecutter|dusty, proud, tired arms
+e.pataleshwar.a-stonecutter.1|m|pr|मह पिआ खणइ. संपइ अहं खणामि.|A stonecutter|dusty, proud, tired arms; warmly
+e.pataleshwar.a-stonecutter.2|m|pr|सिवस्स. उवरिं हेट्ठं खणामो.|A stonecutter|dusty, proud, tired arms; warmly
+e.pataleshwar.a-stonecutter.3|m|pr|धण्णं लहामि. हत्था दुक्खंति.|A stonecutter|dusty, proud, tired arms
+
+@e.pune-razed.a-farmer
+e.pune-razed.a-farmer.0|o|mr|बघा. बघून घ्या. काल इथं माझं घर होतं.|A farmer|stone-faced grief, defiance in a low voice; sad, slower
+e.pune-razed.a-farmer.1|o|mr|आदिलशाहीचा सरदार, मुरारपंत. गाढवाचा नांगर फिरवला. आमच्याच मातीवर.|A farmer|stone-faced grief, defiance in a low voice; curt, offended
+e.pune-razed.a-farmer.3|o|mr|डोंगरात. बी घेऊन. ... परत येणार. तारीख नाही सांगत, पण येणार.|A farmer|stone-faced grief, defiance in a low voice; warmly
+e.pune-razed.a-farmer.2|o|mr|इथं पुन्हा कुणी राहू नये, म्हणून शाप. लोखंडाला वाटतं, मातीला भाषा कळते त्याची.|A farmer|stone-faced grief, defiance in a low voice; curt, offended
+
+@e.pune-resettled.a-farmer
+e.pune-resettled.a-farmer.0|m|mr|बघितलं का? ह्याच मातीत म्हनत्यात काय उगवणार न्हाई!|A farmer|jubilant, broad rural speech; amused, close to laughing
+e.pune-resettled.a-farmer.1|m|mr|वाटली की. पन भूक तिच्यापेक्षा म्होटी हुती. आन् पंत म्हनले, पयल्या साली सारा माफक.|A farmer|jubilant, broad rural speech; warmly
+e.pune-resettled.a-farmer.2|m|mr|जिजाबाईंनी सोन्याचा फाळ लावला म्हनत्यात. म्या लांब हुतो. माझ्या डोळ्याला तर ऊनच चमकलं!|A farmer|jubilant, broad rural speech; amused, close to laughing
+e.pune-resettled.a-farmer.3|m|mr|जोंधळा. आधी पोटाचं. मग फुलं, देवाला.|A farmer|jubilant, broad rural speech; warmly
+
+@e.torna.a-mavala
+e.torna.a-mavala.0|m|mr|आरं, वारं बघ कसलं हाय हितं! पडशील!|A Mavala|young, thrilled, wind-blown; amused, close to laughing
+e.torna.a-mavala.1|m|mr|लढाई न्हाई झाली म्होटी. किल्लेदार पावसात खाली गेला हुता. आम्ही वर आलो. येवढंच.|A Mavala|young, thrilled, wind-blown
+e.torna.a-mavala.3|m|mr|सोळा. माझ्यापेक्षा ल्हान. पन त्यो बोलला, की आमी आजाचं ऐकतो तसं ऐकतो.|A Mavala|young, thrilled, wind-blown; warmly
+e.torna.a-mavala.2|m|mr|भिंती पडल्यात, त्या बांधायच्या. दगड वाहून पाठ मोडली, पन गड आपला हाय, म्हंजी पाठ पन आपली!|A Mavala|young, thrilled, wind-blown; warmly
+
+@e.tukaram.an-old-warkari-woman
+e.tukaram.an-old-warkari-woman.a|g|mr|बस माउली. तुला एक तरी अभंग येतो का त्यांचा?|An old Warkari woman|small, fierce, singing under her breath, blind to danger; warmly
+e.tukaram.an-old-warkari-woman.b|g|mr|मला वाचता येत नाही, बाळा. पण दळताना एक म्हणते, भाकरी थापताना एक. दिवस संपतो, अभंग संपत नाहीत!|An old Warkari woman|small, fierce, singing under her breath, blind to danger; warmly
+e.tukaram.an-old-warkari-woman.c|g|mr|म्हणाले, कुणब्यानं देवाची गोष्ट सांगायची नाही. ... देवाला विचारलं का कुणी? तो तर ऐकत बसला होता!|An old Warkari woman|small, fierce, singing under her breath, blind to danger; curt, offended
+e.tukaram.an-old-warkari-woman.d|g|mr|वह्या वर आल्या की नाही, ते देव जाणे. मी काय बघितलं सांगू? आख्खा गाव नदीकाठी तेच अभंग म्हणत होता. बुडवणार काय काय?|An old Warkari woman|small, fierce, singing under her breath, blind to danger; warmly
+
+@e.lal-mahal-raid.another-mavala
+e.lal-mahal-raid.another-mavala.a|m|mr|शू! ... आवाज बंद. तू कुणाचा? वरातीतला का आमच्यातला?|Another Mavala|hissing whisper, grinning with nerves, Maval speech; afraid, low
+e.lal-mahal-raid.another-mavala.b|m|mr|मग वाकून बस. तिसरी पायरी करकरती, तिच्यावर पाय देऊ नगंस. राजं म्हनले, ल्हानपनी त्याच पायरीनं त्यांना पकडून दिलं हुतं!|Another Mavala|hissing whisper, grinning with nerves, Maval speech
+e.lal-mahal-raid.another-mavala.c|m|mr|लग्नाची! आम्ही ढोल वाजवीत आलो शहरात, येशीतनं, त्यांच्याच परवान्यानं! नवरा कोन, ते कुनी इचारलंच न्हाई.|Another Mavala|hissing whisper, grinning with nerves, Maval speech; amused, close to laughing
+e.lal-mahal-raid.another-mavala.d|m|mr|लई. त्यांची फौज लाखभर, आन् आमी मूठभर. म्हनूनच तर रातीला आलो. ... सुटलो, तर सकाळी गडावर भेटू.|Another Mavala|hissing whisper, grinning with nerves, Maval speech
+e.lal-mahal-raid.another-mavala.x|m|mr|गप रं! ढोल त्यासाठीच न्हाई आनला आता! ... जा, त्या भिंतीआड बस.|Another Mavala|hissing whisper, grinning with nerves, Maval speech; curt, offended
+
+@e.sinhagad.a-soldier
+e.sinhagad.a-soldier.a|o|mr|हात बघ माझे. दोर धरला हुता मी. येक येक मानूस वर गेला... आन् तानाजी पयला.|A soldier|torn hands, spent, weeping and proud at once; sad, slower
+e.sinhagad.a-soldier.b|o|mr|... पोराचं लगीन हुतं त्याच्या. रायबाचं. म्हनला, आधी लगीन कोंढाण्याचं, मग रायबाचं. आमी हासलो.|A soldier|torn hands, spent, weeping and proud at once; warmly
+e.sinhagad.a-soldier.c|o|mr|घेतला. ... त्यो पडल्यावर आमी पळत सुटलो हुतो, खोटं न्हाई बोलत. मग कुनीतरी दोर कापले. म्हनला, आता पळा कुठं पळता ते!|A soldier|torn hands, spent, weeping and proud at once; curt, offended
+e.sinhagad.a-soldier.d|o|mr|आता त्या गवताच्या गंजीला आग लावायची. राजगडावरनं राजं बघत असतील. आग दिसली, की त्यांना कळंल गड आला... बाकीचं कोन सांगनार त्यांला?|A soldier|torn hands, spent, weeping and proud at once; sad, slower
+
+@e.palkhi.an-old-warkari-woman
+e.palkhi.an-old-warkari-woman.0|g|mr|माउली! चालत चालत बोल, थांबले की पाय ऐकत नाहीत.|An old Warkari woman|singing voice, laughing, footsore; warmly
+e.palkhi.an-old-warkari-woman.1|g|mr|मोजली नाही. नवऱ्याबरोबर सुरू केली, आता त्याच्या काठीबरोबर.|An old Warkari woman|singing voice, laughing, footsore; warmly
+e.palkhi.an-old-warkari-woman.2|g|mr|घरी मी कुणाची आई, कुणाची सासू. इथे सगळे मला माउली म्हणतात, आणि मी सगळ्यांना.|An old Warkari woman|singing voice, laughing, footsore; warmly
+e.palkhi.an-old-warkari-woman.3|g|mr|मागायचं काय? त्याचा चेहरा बघायचा, आणि परत. पुढच्या वर्षी पुन्हा.|An old Warkari woman|singing voice, laughing, footsore; warmly
+
+@e.shaniwar-wada-founded.a-mason
+e.shaniwar-wada-founded.a-mason.0|o|mr|अहो, सुतावर पाय देऊ नका! सकाळपासून ओळ धरलीय मी.|A mason|bossy craftsman, chalk line in hand; curt, offended
+e.shaniwar-wada-founded.a-mason.1|o|mr|हजारावर. माझ्या हाताखाली चाळीस आहेत.|A mason|bossy craftsman, chalk line in hand; warmly
+e.shaniwar-wada-founded.a-mason.2|o|mr|दगड टिकेल. वरचं लाकूड... आगीला घाबरून राहावं लागेल. मी सांगितलंय. पण गवंड्याचं कोण ऐकतो?|A mason|bossy craftsman, chalk line in hand
+e.shaniwar-wada-founded.a-mason.3|o|mr|गवंड्याला बरी, गडी माणसाला पोटापुरती. बाई दगड वाहते, तिला त्याहून कमी. ते मला पटत नाही, पण हिशेब माझा नाही.|A mason|bossy craftsman, chalk line in hand
+
+@e.katraj-water.her-mother
+e.katraj-water.her-mother.a|f|mr|कान लाव इथे, जमिनीला. ... आलं ऐकू? पायाखालून पाणी चाललंय!|Her mother|laughing with relief, pot on hip, then sharp; amused, close to laughing
+e.katraj-water.her-mother.b|f|mr|कात्रजच्या तळ्यातून, नळातून, आख्खे दोन कोस! मी बारा वर्षं नदीवरून पाणी आणलं. माझ्या पाठीला विचार दोन कोस म्हणजे काय.|Her mother|laughing with relief, pot on hip, then sharp; warmly
+e.katraj-water.her-mother.c|f|mr|सगळे? ... कोणत्या हौदावर कोणी भरायचं, ते ठरलंय आधीच. पाण्याला जात नाही, काठाला आहे.|Her mother|laughing with relief, pot on hip, then sharp; sad, slower
+e.katraj-water.her-mother.d|f|mr|बोलू नये, पण बोलते. ... आज पहाटे मी पहिल्यांदा उजाडेपर्यंत झोपले. पोरगी उठवायला आली मला!|Her mother|laughing with relief, pot on hip, then sharp; warmly
+
+@e.narayanrao.a-shopkeeper
+e.narayanrao.a-shopkeeper.a|o|mr|आत या, आत. फळी लावू द्या. ... वाड्यातून किंकाळी आली. तुम्ही ऐकलीत?|A shopkeeper|whispering, eyes on the street, frightened decency; afraid, low
+e.narayanrao.a-shopkeeper.b|o|mr|‘काका, मला वाचवा’ असं कुणीतरी म्हणालं म्हणतात. ... अठरा वर्षांचे होते हो पेशवे. माझ्या धाकट्याएवढे.|A shopkeeper|whispering, eyes on the street, frightened decency; sad, slower
+e.narayanrao.a-shopkeeper.c|o|mr|गारदी घुसले आत. पगाराचं भांडण म्हणे. ... पगारासाठी कुणी पेशव्याला मारतं का? त्यांच्या मागे कोण, ते मी बोललो नाही, तुम्ही ऐकलं नाही.|A shopkeeper|whispering, eyes on the street, frightened decency; afraid, low
+e.narayanrao.a-shopkeeper.d|o|mr|उद्या सगळं शहर म्हणेल, आम्हाला काहीच माहीत नव्हतं. मीही म्हणेन. ... आज रात्री मात्र झोप येणार नाही.|A shopkeeper|whispering, eyes on the street, frightened decency; sad, slower
+
+@e.ghashiram.another-man-of-pune
+e.ghashiram.another-man-of-pune.a|o|mr|तुम्हीही दगड आणलात का?|Another man of Pune|shaken, conscience catching up with him; sad, slower
+e.ghashiram.another-man-of-pune.b|o|mr|कोतवाल होता. परगावचे ब्राह्मण आले होते, त्यांना एका कोठडीत कोंबलं. सकाळी दार उघडलं... एकवीस मेले होते. गुदमरून.|Another man of Pune|shaken, conscience catching up with him; curt, offended
+e.ghashiram.another-man-of-pune.c|o|mr|मीही सकाळी तेच म्हणालो. मोठ्यानं. ... आता त्याचं ओरडणं ऐकलंय मी. आता नाही म्हणवत.|Another man of Pune|shaken, conscience catching up with him; sad, slower
+e.ghashiram.another-man-of-pune.d|o|mr|इतकी वर्षं तो रात्री लोकांना धरून पैसे घेत होता. वर सगळ्यांना माहीत होतं. त्यांना कोण दगड मारणार?|Another man of Pune|shaken, conscience catching up with him; curt, offended
+
+@e.battle-of-poona.a-mother-in-pune
+e.battle-of-poona.a-mother-in-pune.0|f|mr|शू... ऐका. तोफा थांबल्यात की काय?|A mother in Pune|whispering, listening for guns; afraid, low
+e.battle-of-poona.a-mother-in-pune.1|f|mr|होळकर आणि पेशवे. दोन्हींकडची पोरं आमच्याच गावातली. कुणी जिंको म्हणू मी?|A mother in Pune|whispering, listening for guns; sad, slower
+e.battle-of-poona.a-mother-in-pune.2|f|mr|हो. पोरं विचारतात, फटाके एवढे मोठे कसे? मी हो म्हटलं. काय सांगू?|A mother in Pune|whispering, listening for guns; sad, slower
+e.battle-of-poona.a-mother-in-pune.3|f|mr|निघून गेले म्हणतात. आम्ही कुठे जायचं, ते नाही सांगितलं.|A mother in Pune|whispering, listening for guns; curt, offended
+
+@e.khadki.a-company-officer
+e.khadki.a-company-officer.a|m|en|Get down, sir! That is Gokhale’s horse, and the whole plain is full of them.|A Company officer|Georgian infantry officer, hoarse with powder smoke, dry, shaken
+e.khadki.a-company-officer.b|m|en|They very nearly did. Then the ground took them. There is a bog in front of us, and I did not know of it any more than they did.|A Company officer|Georgian infantry officer, hoarse with powder smoke, dry, shaken
+e.khadki.a-company-officer.c|m|en|Bombay sepoys, nearly all. I hear Mahratta called out in my own ranks, and Mahratta shouted back from theirs. It is a strange thing to give orders across.|A Company officer|Georgian infantry officer, hoarse with powder smoke, dry, shaken; warmly
+e.khadki.a-company-officer.d|m|en|I could not tell you. Mr Elphinstone’s house at the Sangam is burning, that is the smoke, with all his books in it. By tonight somebody will have written down a reason.|A Company officer|Georgian infantry officer, hoarse with powder smoke, dry, shaken; sad, slower
+
+@e.flag-shaniwar-wada.a-british-officer
+e.flag-shaniwar-wada.a-british-officer.0|m|en|Your servant, sir. Pray tell your neighbours that the town is in no danger from us.|A British officer|Company officer of 1817, formal, uneasy courtesy
+e.flag-shaniwar-wada.a-british-officer.1|m|en|There is to be no plunder. The orders are very strict upon that head. I shall be easier in my mind when I see the shops open.|A British officer|Company officer of 1817, formal, uneasy courtesy
+e.flag-shaniwar-wada.a-british-officer.2|m|en|Gone southward, with our horse at his heels. The campaign is by no means done.|A British officer|Company officer of 1817, formal, uneasy courtesy
+e.flag-shaniwar-wada.a-british-officer.3|m|en|I obey orders, sir. ... Though when I saw that old man look up at the flag, I own I wished to take off my hat to him.|A British officer|Company officer of 1817, formal, uneasy courtesy; sad, slower
+
+@e.flag-shaniwar-wada.an-old-man-of-pune
+e.flag-shaniwar-wada.an-old-man-of-pune.0|o|mr|बोलू नका. ऐका. ... नगारखाना आज वाजला नाही.|An old man of Pune|stunned, dignified, voice nearly gone; sad, slower
+e.flag-shaniwar-wada.an-old-man-of-pune.1|o|mr|जन्मल्यापासून रोज सकाळी तो नगारा ऐकला. आज जाग आली, ती शांततेनं.|An old man of Pune|stunned, dignified, voice nearly gone; sad, slower
+e.flag-shaniwar-wada.an-old-man-of-pune.2|o|mr|एका दिवसात नाही झालं. भाऊ भावाशी भांडला, तेव्हाच दार उघडं राहिलं होतं.|An old man of Pune|stunned, dignified, voice nearly gone; curt, offended
+e.flag-shaniwar-wada.an-old-man-of-pune.3|o|mr|नावं सांगीन. वाड्याची, पेठांची, माणसांची. झेंडा काढता येतो. नावं कुठे काढतील?|An old man of Pune|stunned, dignified, voice nearly gone; warmly
+
+@e.koregaon-bhima.a-soldier
+e.koregaon-bhima.a-soldier.0|m|mr|पाणी आहे का? ... नाही ना. माहीत होतं.|A soldier|cracked lips, whisper, pride and pain mixed; sad, slower
+e.koregaon-bhima.a-soldier.1|m|mr|पगार वेळेवर. आणि इथे माझ्या हातात बंदूक देतात, गळ्यात मडकं नाही.|A soldier|cracked lips, whisper, pride and pain mixed
+e.koregaon-bhima.a-soldier.2|m|mr|पेशव्यांची फौज. अरबही आहेत त्यात. माझ्या गावचंही कुणी असेल. नाव विचारायला वेळ नाही.|A soldier|cracked lips, whisper, pride and pain mixed; sad, slower
+e.koregaon-bhima.a-soldier.3|m|mr|जे जगतील ते सांगतील. मला फक्त नदीपर्यंत जायचंय.|A soldier|cracked lips, whisper, pride and pain mixed
+
+@e.shaniwar-wada-fire.an-old-servant
+e.shaniwar-wada-fire.an-old-servant.a|o|mr|सात मजले होते. मोजून ठेव. उद्या कुणी विश्वास ठेवणार नाही.|An old servant|cracked, dazed, naming rooms like the dead; sad, slower
+e.shaniwar-wada-fire.an-old-servant.b|o|mr|तीनशे समया लावायचो रोज संध्याकाळी. एकही आग लागली नाही कधी. ... आता पेशवे नाहीत, समया नाहीत, आणि आग.|An old servant|cracked, dazed, naming rooms like the dead; warmly
+e.shaniwar-wada-fire.an-old-servant.c|o|mr|माहीत नाही. आता कचेऱ्या आणि कैदी होते आत. मला आत जाऊ देत नव्हते. मी रोज दारापर्यंत यायचो फक्त.|An old servant|cracked, dazed, naming rooms like the dead
+e.shaniwar-wada-fire.an-old-servant.d|o|mr|कारंजं होतं, हजार तोंडांचं. लहान पेशवे त्यात कागदाची होडी सोडायचे. बुडाली, की माझ्याकडे बघायचे. ... मी दुसरी करून द्यायचो.|An old servant|cracked, dazed, naming rooms like the dead; sad, slower
+e.shaniwar-wada-fire.an-old-servant.x|o|mr|जळतोयच. तू सांगायची गरज नाही.|An old servant|cracked, dazed, naming rooms like the dead; curt, offended
+
+@e.bhide-wada.another-pupil
+e.bhide-wada.another-pupil.0|c|mr|शू! बाई लिहितायत. हळू बोला.|Another pupil|whispering, thrilled, eight years old
+e.bhide-wada.another-pupil.1|c|mr|हो! इथे माझ्या नावानं हाक मारतात. घरी मी ‘ए पोरी’.|Another pupil|whispering, thrilled, eight years old; warmly
+e.bhide-wada.another-pupil.2|c|mr|त्या येताना लोक चिखल फेकतात. म्हणून पिशवीत दुसरं लुगडं असतं त्यांच्या. रागावत नाहीत. फळा पुसतात, आणि शिकवतात.|Another pupil|whispering, thrilled, eight years old
+e.bhide-wada.another-pupil.3|c|mr|‘अ’. आणि आईचं नाव. तिला दाखवलं, तर तिनं बोट फिरवलं त्यावरून. पुन्हा पुन्हा.|Another pupil|whispering, thrilled, eight years old; warmly
+
+@e.pune-train.an-english-stationmaster
+e.pune-train.an-english-stationmaster.0|m|mr|तिकीट? तिकीट कुठे हाय? ... उशीर!|An English stationmaster|fussy Victorian railwayman, watch in hand; curt, offended; an English speaker trying a few words of Marathi, slowly
+e.pune-train.an-english-stationmaster.1|m|en|Not yet. The Ghaut incline is unfinished. You alight at Khandala, go down by palanquin or on foot, and take the train again below.|An English stationmaster|fussy Victorian railwayman, watch in hand
+e.pune-train.an-english-stationmaster.2|m|en|Labourers, sir, in their thousands, living under canvas. The cholera got among them last rains. Nobody will tell me the figure, and when I ask they change the subject.|An English stationmaster|fussy Victorian railwayman, watch in hand; sad, slower
+e.pune-train.an-english-stationmaster.3|m|en|Seven o’clock, sir. She will leave to time. Please be in your carriage before then.|An English stationmaster|fussy Victorian railwayman, watch in hand; amused, close to laughing
+
+@e.satyashodhak.his-wife
+e.satyashodhak.his-wife.a|f|mr|नवरा भाषण ऐकतोय. मीही ऐकतेय. असं कुणी आधी बोललं नव्हतं.|His wife|teasing, clear-headed farm wife, proud; warmly
+e.satyashodhak.his-wife.b|f|mr|एकच. देव आणि माणूस, मधे कुणी कशाला? प्रार्थना आपली आपण करावी.|His wife|teasing, clear-headed farm wife, proud
+e.satyashodhak.his-wife.c|f|mr|का नाही? नवरा आहे, नवरी आहे, जेवण आहे. कर्ज मात्र नाही. आमच्या लग्नाचं अजून फेडतोय आम्ही!|His wife|teasing, clear-headed farm wife, proud; curt, offended
+e.satyashodhak.his-wife.d|f|mr|परवा नवऱ्यानं मला नावानं हाक मारली. चारचौघांत. जोतीबांनी सांगितलंय म्हणे. ... मला वाटलं, दुसऱ्या कुणाला बोलावतोय!|His wife|teasing, clear-headed farm wife, proud; warmly
+
+@e.kesari-press.a-typesetter
+e.kesari-press.a-typesetter.a|o|mr|सावलीत उभे राहू नका हो, अक्षर दिसत नाही. ... काय, लेख आणलाय का?|A typesetter|inky, squinting, deadpan craftsman; curt, offended
+e.kesari-press.a-typesetter.b|o|mr|हे बघा, प्रत्येक कप्प्यात एक अक्षर. ‘क्ष’ कमी आहेत, म्हणून जपून वापरतो.|A typesetter|inky, squinting, deadpan craftsman
+e.kesari-press.a-typesetter.c|o|mr|दोघांचीही वेगळी. लिहिलेलं नीट लागलं नाही, तर विचारून घेतो. चुकीचं छापून चालत नाही.|A typesetter|inky, squinting, deadpan craftsman; warmly
+e.kesari-press.a-typesetter.d|o|mr|उलटा वाचतो. खिळे उलटेच असतात. इतकी वर्षं झाली, की आता सवय झाली.|A typesetter|inky, squinting, deadpan craftsman; warmly
+
+@e.mandai.a-vegetable-seller
+e.mandai.a-vegetable-seller.a|f|mr|या साहेब! काय देऊ? बघून काय पोट भरणार?|A vegetable seller|loud, quick, laughing market voice, cigarette-rough; warmly
+e.mandai.a-vegetable-seller.b|f|mr|घ्या. निवडून घ्या. ... एवढी चांगली जुडी आधी कुणी बघायचं नाही, शनिवारवाड्यासमोर चिखलात बसायचो.|A vegetable seller|loud, quick, laughing market voice, cigarette-rough; warmly
+e.mandai.a-vegetable-seller.c|f|mr|छप्पर झकास आहे. उंच आहे, म्हणून उन्हाळ्यातही गार वाटतं. पावसात तर फारच बरं.|A vegetable seller|loud, quick, laughing market voice, cigarette-rough
+e.mandai.a-vegetable-seller.d|f|mr|आहे की! छप्पर साहेबाचं, आणि भाडं आमचं. ... पण पावसात भाजी कुजत नाही, म्हणून देते. हिशेब येतो मला.|A vegetable seller|loud, quick, laughing market voice, cigarette-rough; curt, offended
+e.mandai.a-vegetable-seller.x|f|mr|महाग? पहाटे तीनला मळ्यातून आणलीय. ताजी आहे, बघा तरी.|A vegetable seller|loud, quick, laughing market voice, cigarette-rough; warmly
+
+@e.anandibai-joshi.her-neighbour
+e.anandibai-joshi.her-neighbour.a|g|mr|मला काय विचारताय? तिला नावं ठेवणाऱ्यातली मी पहिली.|Her neighbour|gossip turned penitent, dry humour gone wet, low voice; sad, slower
+e.anandibai-joshi.her-neighbour.b|g|mr|म्हणायचो, बाई परदेशात गेली, की धर्म बुडतो. ... तिचं पोर दहा दिवसांचं गेलं होतं. तेव्हा डॉक्टर कुठे होता, ते नाही विचारलं आम्ही.|Her neighbour|gossip turned penitent, dry humour gone wet, low voice; sad, slower
+e.anandibai-joshi.her-neighbour.c|g|mr|आता माझी नात बाहुलीची नाडी बघते. ‘आजी, हिला ताप आहे. मोठी झाले, की मी बरं करीन.’|Her neighbour|gossip turned penitent, dry humour gone wet, low voice; warmly
+e.anandibai-joshi.her-neighbour.d|g|mr|माफी मागायला गेले होते परवा. दारातूनच परत आले, लाज वाटली. ... नुसती नाडी दाखवली असती माझी, तरी तिला कळलं असतं.|Her neighbour|gossip turned penitent, dry humour gone wet, low voice; sad, slower
+
+@e.sharada-sadan.her-friend
+e.sharada-sadan.her-friend.a|f|mr|माझ्याकडे बघू नका असे. ... केस वाढतायत परत. हात लावून बघते मी रोज.|Her friend|fourteen, child widow, careful, light breaking through
+e.sharada-sadan.her-friend.b|f|mr|खरंच? ... नऊ वर्षांची असल्यापासून कुणी असं म्हटलं नव्हतं.|Her friend|fourteen, child widow, careful, light breaking through; warmly
+e.sharada-sadan.her-friend.c|f|mr|लग्न आठव्या वर्षी. नवरा गेला नवव्या. मी त्याला दोनदाच बघितलं. सगळे म्हणाले, माझ्यामुळे गेला. ... रमाबाई म्हणाल्या, ताप होता त्याला.|Her friend|fourteen, child widow, careful, light breaking through; sad, slower
+e.sharada-sadan.her-friend.d|f|mr|काल मी माझं नाव लिहिलं. आणि खाली लिहिलं, ‘ही माझी वही आहे’. ... माझी अशी पहिलीच वस्तू!|Her friend|fourteen, child widow, careful, light breaking through; warmly
+
+@e.ganeshotsav.a-grandfather
+e.ganeshotsav.a-grandfather.0|o|mr|गणपती घरात बसायचा, आता रस्त्यावर! ... पण आरास बरी केलीय पोरांनी.|A grandfather|sceptical, secretly delighted; amused, close to laughing
+e.ganeshotsav.a-grandfather.1|o|mr|देवासाठी म्हणतात. पण मेळ्यातली गाणी ऐका. चार माणसं जमली की सरकार विचारतं, का? आता सांगायचं, गणपती!|A grandfather|sceptical, secretly delighted; amused, close to laughing
+e.ganeshotsav.a-grandfather.2|o|mr|वर्गणी सगळ्यांकडून घेतात. आरतीला पुढे कोण उभं, ते मात्र बघत राहा. बदलेल. सावकाश.|A grandfather|sceptical, secretly delighted
+e.ganeshotsav.a-grandfather.3|o|mr|हो. आवाज फार आहे, पण आवडतं. उद्या नातवाला घेऊन येणार आहे.|A grandfather|sceptical, secretly delighted; warmly
+
+@e.pune-plague.a-plague-officer
+e.pune-plague.a-plague-officer.0|m|en|Stand back, please. Have you any swelling, under the arm or in the groin? None? Very well.|An officer of the Plague Committee|brusque Victorian officer, tired, defensive; curt, offended
+e.pune-plague.a-plague-officer.1|m|en|Because the sick are hidden from us. We mean to take them to hospital. They believe we take them there to die.|An officer of the Plague Committee|brusque Victorian officer, tired, defensive
+e.pune-plague.a-plague-officer.2|m|en|... One of my men walked into a prayer room yesterday in his boots. I spoke to him about it. But the thing was done by then.|An officer of the Plague Committee|brusque Victorian officer, tired, defensive; sad, slower
+e.pune-plague.a-plague-officer.3|m|en|They obey, and they are said not to take bribes. There are not doctors enough. I have put that in writing.|An officer of the Plague Committee|brusque Victorian officer, tired, defensive
+
+@e.pune-plague.a-mother
+e.pune-plague.a-mother.0|f|mr|त्याला नेऊ नका सांगा ना त्यांना! तुमचं ऐकतील!|A mother|terrified, pleading, fierce; afraid, low
+e.pune-plague.a-mother.1|f|mr|ताप. फक्त ताप. काल खेळत होता. मी रात्रभर पाण्याच्या पट्ट्या ठेवल्या.|A mother|terrified, pleading, fierce; afraid, low
+e.pune-plague.a-mother.2|f|mr|शेजारचा गोविंदा गेला तिकडे. त्याची चटई परत आली. तो नाही.|A mother|terrified, pleading, fierce; sad, slower
+e.pune-plague.a-mother.3|f|mr|सगळं बाहेर फेकलं. आईचं लुगडं पण. आम्ही बायका भिंतीकडे तोंड करून उभ्या होतो.|A mother|terrified, pleading, fierce; sad, slower
+
+@e.rand-shooting.a-british-guest
+e.rand-shooting.a-british-guest.a|m|en|Two shots. My wife says it was fireworks. ... It was not fireworks, was it?|A British guest|Victorian civilian in evening dress, brittle calm cracking; afraid, low
+e.rand-shooting.a-british-guest.b|m|en|Good God. That is Ayerst’s carriage. He had his wife beside him; she was laughing at supper, not an hour since.|A British guest|Victorian civilian in evening dress, brittle calm cracking; sad, slower
+e.rand-shooting.a-british-guest.c|m|en|They will call it sedition. ... Our ayah stopped singing in March. I asked her why, and she said the soldiers had been in her mother’s kitchen.|A British guest|Victorian civilian in evening dress, brittle calm cracking
+e.rand-shooting.a-british-guest.d|m|en|I mentioned it at the Club. They said the plague must be stopped. And so it must. ... I only thought that somebody ought to have knocked.|A British guest|Victorian civilian in evening dress, brittle calm cracking; sad, slower
+
+@e.mulshi.a-mavali-farming-woman
+e.mulshi.a-mavali-farming-woman.a|f|mr|तू कंपनीचा का? तसं असंल तर म्होरं जा, हितं भात लावलाय.|A Mavali farming woman|Mulshi hill speech, blunt, feet planted; curt, offended
+e.mulshi.a-mavali-farming-woman.b|f|mr|बस मंग. ही खाचरं माझ्या सासूच्या सासूनं काढली, दगड येक येक उचलून. सरकारला कागद पायजे. आमचा कागद म्हंजी ह्यो बांध!|A Mavali farming woman|Mulshi hill speech, blunt, feet planted
+e.mulshi.a-mavali-farming-woman.c|f|mr|पैसं सावकार नेनार. कागद त्याच्याकडं हायती. आमची फकस्त जिमीन बुडनार.|A Mavali farming woman|Mulshi hill speech, blunt, feet planted; curt, offended
+e.mulshi.a-mavali-farming-woman.d|f|mr|तुरुंग? पोरांचं काय, याचीच भीती वाटते. ... बापट म्हनले, हात उगारायचा न्हाई, पन उठायचं न्हाई. म्या बसले.|A Mavali farming woman|Mulshi hill speech, blunt, feet planted; warmly
+e.mulshi.a-mavali-farming-woman.x|f|mr|वीज? ती मुंबईला. हितं पानी. ... आमी दिवा लावतो, रोज. कुनाचं घर न बुडवता.|A Mavali farming woman|Mulshi hill speech, blunt, feet planted; curt, offended
+
+@e.parvati-satyagraha.a-woman-satyagrahi
+e.parvati-satyagraha.a-woman-satyagrahi.a|f|mr|तुम्ही वर जाऊन आलात का? देवळात?|A woman satyagrahi|steady, burning, dust on her sari
+e.parvati-satyagraha.a-woman-satyagrahi.b|f|mr|मग सांगा, कसा दिसतो देव? मी या डोंगराखाली जन्मले, रोज त्याची घंटा ऐकते. चेहरा मात्र अजून बघितला नाही.|A woman satyagrahi|steady, burning, dust on her sari; curt, offended
+e.parvati-satyagraha.a-woman-satyagrahi.c|f|mr|मग रांगेत या. दगड आला तर डोकं खाली, हात मात्र वर नाही. ... पोरीला घरी ठेवून आलेय. तिला सांगितलंय, देवाला भेटून येते.|A woman satyagrahi|steady, burning, dust on her sari; warmly
+e.parvati-satyagraha.a-woman-satyagrahi.d|f|mr|देव नाही भेटला तरी चालेल. दार उघडायला हवं. ... आम्ही देवासाठी कमी आलोय, दारासाठी जास्त.|A woman satyagrahi|steady, burning, dust on her sari
+
+@e.poona-pact.an-english-reporter
+e.poona-pact.an-english-reporter.a|m|en|You’re not Press, are you? Good. I’ve sixty lines to cable by six, and nobody in there will say a word.|An English reporter|Fleet Street man of 1932, linen suit, wry, chain-smoking, uneasy
+e.poona-pact.an-english-reporter.b|m|en|That a man in a mango yard has stopped eating, and an Empire has stopped breathing. ... My editor will cut that. He cut it yesterday.|An English reporter|Fleet Street man of 1932, linen suit, wry, chain-smoking, uneasy
+e.poona-pact.an-english-reporter.c|m|en|They care whether he dies on a Saturday. The Sunday papers do well out of that sort of thing. ... I’m sorry. That was a filthy thing to say.|An English reporter|Fleet Street man of 1932, linen suit, wry, chain-smoking, uneasy; amused, close to laughing
+e.poona-pact.an-english-reporter.d|m|en|I met him on Tuesday. What it came to was this: everyone begs him to save the Mahatma’s life, and no one asks how his people live. I put it in the cable. It’s the only line I’m proud of.|An English reporter|Fleet Street man of 1932, linen suit, wry, chain-smoking, uneasy
+
+@e.poona-pact.a-dalit-activist
+e.poona-pact.a-dalit-activist.a|m|mr|विचारा. पण आधी सांगा, तुमच्या गावात पाणवठे किती? एक की दोन?|A Dalit activist|educated, tense, exact, controlled anger
+e.poona-pact.a-dalit-activist.b|m|mr|मग तुम्हाला सांगायची गरज नाही. एक दिवस आमच्याकडच्या पाणवठ्यावर भरून बघा.|A Dalit activist|educated, tense, exact, controlled anger; curt, offended
+e.poona-pact.a-dalit-activist.c|m|mr|आमचा माणूस आम्ही निवडायचा. दुसऱ्यांच्या मतांनी निवडून आलेला माणूस बोलतो आमच्याबद्दल, पण ऐकतो त्यांचं.|A Dalit activist|educated, tense, exact, controlled anger
+e.poona-pact.a-dalit-activist.d|m|mr|बाबासाहेब सही करतील. एकशे अठ्ठेचाळीस जागा, आधीपेक्षा जास्त. ... पण ते गप्प आहेत. आज गांधीजींना काही झालं, तर गावागावांत आमची घरं जळतील. हे सगळ्यांना माहीत आहे.|A Dalit activist|educated, tense, exact, controlled anger; sad, slower
+
+@e.aga-khan-palace.a-british-sergeant
+e.aga-khan-palace.a-british-sergeant.a|m|en|No further than the wire, sir. Orders. ... Not that he’s going anywhere.|A British sergeant|Midlands sergeant of 1943, plain, tired, decent, homesick
+e.aga-khan-palace.a-british-sergeant.b|m|en|Up before I am. Spins his thread, says good morning. First day I didn’t know if I was allowed to say it back. I do now.|A British sergeant|Midlands sergeant of 1943, plain, tired, decent, homesick; warmly
+e.aga-khan-palace.a-british-sergeant.c|m|en|Coventry. Our street went in one night, in ’40. So here’s me guarding an old man who won’t hit anybody, and them that hit us are the other way. ... You do wonder.|A British sergeant|Midlands sergeant of 1943, plain, tired, decent, homesick; sad, slower
+e.aga-khan-palace.a-british-sergeant.d|m|en|His secretary’s, Mr Desai. Dropped down dead the first week, fifty years old. The old man washed him himself. ... I took my cap off. It’s not in the orders. Nobody said a word.|A British sergeant|Midlands sergeant of 1943, plain, tired, decent, homesick; sad, slower
+
+@e.panshet-flood.a-neighbour
+e.panshet-flood.a-neighbour.a|m|mr|दोर धरा! सोडू नका! ... नाव काय तुमचं? बोलत राहा, म्हणजे कळेल आहात ते!|A neighbour|bellowing over the water, out of breath, bossy with fear; afraid, low
+e.panshet-flood.a-neighbour.b|m|mr|ओढा, मी म्हटलं की! ... पलीकडे जोशीबुवा आहेत. दहा वर्षं बोलत नाही आम्ही, एका भिंतीवरून. ... अहो जोशी! हात द्या इकडे!|A neighbour|bellowing over the water, out of breath, bossy with fear; warmly
+e.panshet-flood.a-neighbour.c|m|mr|मातीचा आहे. माती पाणी पिते, आणि मग बसते. आतून आवाज येतो आधी... ऐकलात? मागे व्हा!|A neighbour|bellowing over the water, out of breath, bossy with fear; curt, offended
+e.panshet-flood.a-neighbour.d|m|mr|आले! ... हातात काय आहे बघा त्यांच्या. कुलूप! भिंत गेली हो जोशी. आता भांडणार कशावरून आपण?|A neighbour|bellowing over the water, out of breath, bossy with fear; amused, close to laughing
+
+@e.covid.a-nurse
+e.covid.a-nurse.0|f|mr|लांब उभे राहा हं. माझ्यासाठी नाही, तुमच्यासाठी.|A nurse|muffled by a mask, drained, gentle
+e.covid.a-nurse.1|f|mr|सतरा. मुलगी व्हिडिओवर दाखवते, दात पडला म्हणून. मी म्हटलं, जपून ठेव.|A nurse|muffled by a mask, drained, gentle; warmly
+e.covid.a-nurse.2|f|mr|फोन धरणं. त्यांच्या कानाशी. घरचे बोलतात... आणि मी तिथे नसल्यासारखं उभं राहते.|A nurse|muffled by a mask, drained, gentle; sad, slower
+e.covid.a-nurse.3|f|mr|थाळ्या वाजवल्या, बरं वाटलं. आता मास्क लावा, त्यानं अजून बरं वाटेल.|A nurse|muffled by a mask, drained, gentle; amused, close to laughing
+
+@e.metro.his-grandfather
+e.metro.his-grandfather.0|o|mr|खिडकी माझी! नातवाला सांगितलंय, येताना त्याची.|His grandfather|delighted old cyclist, nose to the window; amused, close to laughing
+e.metro.his-grandfather.1|o|mr|पहिल्यांदा. तिकीट मशीननं काढलं. नातवानं दाखवलं कसं ते.|His grandfather|delighted old cyclist, nose to the window; warmly
+e.metro.his-grandfather.2|o|mr|छपरं, झाडं, आणि गर्दी. लहानपणी इथे शेतं होती.|His grandfather|delighted old cyclist, nose to the window; warmly
+e.metro.his-grandfather.3|o|mr|पाहिली. ... आम्ही तिथे पोहायचो. आता पाणी फार घाण झालंय. वाईट वाटलं.|His grandfather|delighted old cyclist, nose to the window; sad, slower
+
+@e.classical-marathi.a-librarian
+e.classical-marathi.a-librarian.a|o|mr|शू... हळू. सवय आहे हो. ... कोणतं पुस्तक हवंय?|A librarian|dusty wit, whispering out of habit, delighted
+e.classical-marathi.a-librarian.b|o|mr|‘गाथा सप्तशती’. दोन हजार वर्षं जुनी म्हणतात. उघडा कुठेही... पाऊस, सासू, आणि घरी न आलेला नवरा. काही बदललं का?|A librarian|dusty wit, whispering out of habit, delighted; warmly
+e.classical-marathi.a-librarian.c|o|mr|‘स्मृतिचित्रे’. लक्ष्मीबाई टिळकांचं. सगळ्यात जास्त वाचलं जातं इथे.|A librarian|dusty wit, whispering out of habit, delighted; warmly
+e.classical-marathi.a-librarian.d|o|mr|दर्जानं नाही टिकत. आई रागावते कोणत्या भाषेत, प्रेमपत्र कोणत्या भाषेत, यावर टिकते. ... तुम्ही स्वप्न कोणत्या भाषेत बघता?|A librarian|dusty wit, whispering out of habit, delighted; warmly
+e.classical-marathi.a-librarian.x|o|mr|मिळतं. पण ऑनलाइन पुस्तकात वाळलेलं फूल सापडत नाही. परवा एकात सापडलं, १९३८ चं.|A librarian|dusty wit, whispering out of habit, delighted; amused, close to laughing
+
+@b.prakrit.man
+b.prakrit.man.0|m|pr|को तुमं?|A man of the place|plain, calm
+b.prakrit.man.1|m|pr|मह गामो समीवे.|A man of the place|plain, calm; warmly
+b.prakrit.man.2|m|pr|दिवसे कम्मं करेमि. रत्तिं गाआमि.|A man of the place|plain, calm
+b.prakrit.man.3|m|pr|परिस्संतो म्हि. तह वि हरिसो अत्थि.|A man of the place|plain, calm; warmly
+
+@b.prakrit.woman
+b.prakrit.woman.0|f|pr|आअच्छ. जलं गेण्ह.|A woman of the place|gentle, a little shy; warmly
+b.prakrit.woman.1|f|pr|पेच्छिउं आअआ. सव्वे आअआ.|A woman of the place|gentle, a little shy; warmly
+b.prakrit.woman.2|f|pr|णईए समीवे मह घरं.|A woman of the place|gentle, a little shy
+
+@b.yadava.man
+b.yadava.man.0|m|mr|रामराम. कुठून आलात? वाट मोठी दिसतेय तुमची.|A villager|medieval plainness, rural, unhurried
+b.yadava.man.1|m|mr|शेत आहे थोडं. उरलेला वेळ दुसऱ्याच्या शेतात. दोन वेळचं मिळालं, की देवाचं नाव घ्यायचं.|A villager|medieval plainness, rural, unhurried
+b.yadava.man.3|m|mr|नाही. पण ऐकलेलं सगळं लक्षात आहे. लिहिलेलं भिजतं, जळतं. हे कुठे जातं?|A villager|medieval plainness, rural, unhurried; warmly
+
+@b.yadava.woman
+b.yadava.woman.0|f|mr|या बाई-बाबा. सावलीत या जरा.|A village woman|warm, low, direct; warmly
+b.yadava.woman.1|f|mr|पहाटे दळण, मग पाणी, मग शेण. गाणं म्हटलं की जातं हलकं होतं.|A village woman|warm, low, direct; warmly
+b.yadava.woman.3|f|mr|पाऊस वेळेवर. बाकी त्यांचं ते बघतील.|A village woman|warm, low, direct
+
+@b.maratha.man
+b.maratha.man.0|m|mr|कोण तुम्ही? कापडावरून तर वळखू येत न्हाई.|A man standing by|wary, Maratha-country plain talk, dry; curt, offended
+b.maratha.man.1|m|mr|मावळातला. घोडं भाड्यानं, तलवार आजाची. सुगी झाली, की मोहीम; मोहीम झाली, की पेरणी.|A man standing by|wary, Maratha-country plain talk, dry
+b.maratha.man.3|m|mr|पोवाड्यात लढाई झकास असती. चिखलात न्हाई.|A man standing by|wary, Maratha-country plain talk, dry; sad, slower
+
+@b.maratha.woman
+b.maratha.woman.0|f|mr|काय पाहिजे? इथं उभं राहून काय होणार हो?|A woman standing by|strong, plain, quick; curt, offended
+b.maratha.woman.1|f|mr|वाटते. पण भाकरी थापताना हात थरथरला, तर भाकरी फाटते. म्हणून नाही थरथरू देत.|A woman standing by|strong, plain, quick; warmly
+b.maratha.woman.3|f|mr|दारात परत आलेला घोडा, आणि त्यावर बसलेला माणूस. दोन्ही!|A woman standing by|strong, plain, quick
+
+@b.raj.man
+b.raj.man.0|m|mr|नमस्कार. तुम्ही बातमीदार आहात का? नाही? बरं झालं.|A man standing by|guarded, thoughtful, plain
+b.raj.man.1|m|mr|मिळेल ते. शेत होतं, ते कर्जात गेलं. आता हात आहेत, तेवढेच भांडवल.|A man standing by|guarded, thoughtful, plain
+b.raj.man.2|m|mr|कायदा आहे, रस्ता आहे, पोस्ट आहे. फक्त विचारायला दार कुठलं, ते कुणी सांगत नाही.|A man standing by|guarded, thoughtful, plain; curt, offended
+
+@b.raj.woman
+b.raj.woman.0|f|mr|माझ्याशी बोलताय? ... बोला ना. कुणी विचारत नाही एरवी.|A woman standing by|reserved, then frank
+b.raj.woman.1|f|mr|वाटतं पुष्कळ. बोलायला मात्र आधी दार लावावं लागतं.|A woman standing by|reserved, then frank
+b.raj.woman.3|f|mr|तिला विचारणारं कुणीतरी. एवढंच. ‘तुला काय हवंय’, असं.|A woman standing by|reserved, then frank; warmly
+
+@b.now.man
+b.now.man.0|m|mr|नमस्कार. तुम्ही पण बघायला आलात का?|A man standing by|ordinary, frank, modern spoken Marathi; warmly
+b.now.man.1|m|mr|गाव लांब, काम इथे. गावाला गेलो, की म्हणतात शहरातला. इथे म्हणतात, गावाकडचा.|A man standing by|ordinary, frank, modern spoken Marathi; amused, close to laughing
+b.now.man.2|m|mr|सांगता येत नाही नीट. पण घरी जाऊन पोरांना सांगीन, मी तिथे होतो.|A man standing by|ordinary, frank, modern spoken Marathi; warmly
+
+@b.now.woman
+b.now.woman.0|f|mr|हो, बोला ना. मला पण कुणाशी तरी बोलायचंच होतं.|A woman standing by|direct, warm; warmly
+b.now.woman.1|f|mr|घरी बसून कळत नाही हो. इथे आलं, की पोटात कळतं.|A woman standing by|direct, warm
+b.now.woman.2|f|mr|आईला विचारायला लागायचं, मला सांगायला लागतं. मुलगी काय करेल, ते बघायचंय.|A woman standing by|direct, warm; warmly
+
+@b.english.officer
+b.english.officer.0|m|en|Good day to you. You are not from these parts, I think.|An Englishman|clipped period English, reserved, not a caricature
+b.english.officer.1|m|en|Devonshire. Apples, and rain every other day. Here you have four months of it, and it falls as though someone had upset a bucket.|An Englishman|clipped period English, reserved, not a caricature; amused, close to laughing
+b.english.officer.3|m|en|We write reports about them by the ream. What they say about us, nobody ever tells us.|An Englishman|clipped period English, reserved, not a caricature

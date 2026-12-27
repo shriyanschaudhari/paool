@@ -1,0 +1,375 @@
+# event id, then turns. A blank line starts a new exchange. voice|speaker mr|speaker en|Marathi|English|Prakrit|spoken language (en: English, mr+en: Marathi with an English accent)
+# voices: m man, f woman, o old man, g old woman, b boy, c girl. Add !happy !sad !anger !fear for feeling.
+@bhaja
+m|एक भिक्खू|A monk|दिवा आण.|Bring a lamp.|दीवं आणेहि।
+@naneghat
+m|एक वाटाड्या|A guide|हाच रस्ता.|This is the road.|एसो मग्गो।
+
+o|एक व्यापारी|A trader|पाणी दे.|Give me water.|जलं देहि।
+@karle
+o|एक दाता|A donor|हे आमचं दगडी घर.|This is our house of stone.|एअं अम्ह सेलघरं।
+@gatha-saptashati
+f|एक स्त्री|A woman|फुलं आण.|Bring flowers.|पुप्फाइं आणेहि।
+
+m|एक गायक|A singer|आम्ही गाथा गातो.|We sing the verse.|अम्हे गाहं गाआमो।
+@ajanta
+m|एक चित्रकार|A painter|दिवा धर.|Hold the lamp.|दीवं धर।
+@elephanta
+o|एक पुजारी|A priest|हा शिव.|This is Shiva.|एसो सिवो।
+@ellora-kailasa
+m|एक पाथरवट|A stonecutter|हळू! हा दगड फोड.|Gently! Split this stone.|सणिअं! एअं सिलं भिंद।
+@punaka-plates
+o|एक शेतकरी|A farmer|हे आमचं गाव.|This is our village.|एसो अम्ह गामो।
+@pataleshwar
+m|एक पाथरवट|A stonecutter|पाणी आण.|Bring water.|जलं आणेहि।
+@devagiri-founded
+m|एक पाहुणा व्यापारी|A visiting trader|अहो, या कड्यावर चढायचं तरी कसं?|Tell me, how does anyone climb that cliff?
+m|एक पहारेकरी|A guard|चढताच येत नाही. म्हणूनच तर इथे राजधानी केली.|No one can. That is why the capital is here.
+
+m|एक पाहुणा व्यापारी|A visiting trader|मग तुम्ही वर कसे जाता?|Then how do you get up?
+m!happy|एक पहारेकरी|A guard|ते मात्र मी सांगणार नाही!|Ah, that I will not tell you!
+@lilacharitra
+f|एक शिष्या|A woman disciple|स्वामींनी आपल्याच बोलीत सांगितलं, म्हणून मला कळलं.|He told it in our own speech, so I understood.
+o|दुसरा शिष्य|Another disciple|मग तेच शब्द लिहून ठेवू. एकही बदलायचा नाही.|Then let us write down those very words. Not one is to be changed.
+@dnyaneshwari
+m|एक कुंभार|A potter|माझ्यासारख्या कुंभाराला गीता कळेल असं वाटलंच नव्हतं.|I never thought a potter like me would understand the Gita.
+f|त्याची बायको|His wife|मलाही कळली. आपल्याच घरातलं बोलणं वाटलं.|I understood it too. It sounded like the talk in our own house.
+
+o|एक श्रोता|A listener|थांबा, थांबा. शाई संपली. एकही ओवी सुटता कामा नये.|Wait, wait. The ink has run out. Not one verse must be missed.
+@dnyaneshwar-samadhi
+g!sad|एक वारकरी स्त्री|A Warkari woman|एवढंसं पोर ते. आणि देवाची गोष्ट आपल्या बोलीत सांगून गेलं.|Just a boy. And he told us of God in our own tongue, and was gone.
+o!sad|एक गावकरी|A villager|रडू नको. आता त्यांचे शब्दच आपल्यासोबत राहतील.|Do not cry. Now it is his words that will stay with us.
+@devagiri-1296
+m!fear|किल्ल्यातला एक सैनिक|A soldier in the fort|अरे, या पोत्यांत धान्य नाही! मीठ आहे!|These sacks hold no grain! It is salt!
+o!fear|दुसरा सैनिक|Another soldier|सगळी पोती फोडून बघ! मग आता खायचं काय?|Open every sack! Then what are we to eat?
+@namdev-janabai
+f|शेजारची बाई|The woman next door|ऐकलंस का? दळता दळता गाणं सुचतं तिला.|Do you hear? Songs come to her while she grinds.
+g|दुसरी शेजारीण|Another neighbour|तिला विचार, देव येतो ना तिच्यासोबत दळायला.|Ask her. She says God comes and grinds beside her.
+@tughlaq-capital
+c!sad|एक लहान मुलगी|A small girl|बाबा, अजून किती दूर आहे?|Baba, how much farther is it?
+m|तिचे वडील|Her father|तो डोंगर दिसतो ना, तिथपर्यंत. चल, मी उचलून घेतो.|You see that hill? Just up to there. Come, I will carry you.
+c|एक लहान मुलगी|A small girl|आपलं घर पण येईल का तिकडे?|Will our house come there too?
+@chokhamela
+m!sad|एक वारकरी|A Warkari|देव आत आहे आणि त्याचा भक्त बाहेर उभा आहे.|God is inside, and his devotee stands outside.
+g|एक वारकरी आजी|An old Warkari woman|दार बंद असलं म्हणून काय झालं? त्याचा आवाज आत जातोच.|What if the door is shut? His voice goes in all the same.
+@bahmani
+m|एक कारकून|A clerk|आता हुकूम दिल्लीहून यायचे नाहीत.|Orders will not come from Delhi any more.
+o|दुसरा कारकून|Another clerk|मग कुठून? इथूनच? बरं झालं, निदान लवकर तरी येतील.|From where, then? From here? Good. At least they will come sooner.
+@durga-devi-famine
+o!sad|एक शेतकरी|A farmer|पेरायला थोडं बी ठेवलं होतं. तेही संपलं.|We had kept a little seed for sowing. That is gone too.
+f!sad|गाव सोडणारी बाई|A woman leaving the village|चला आता. पाऊस आला की परत येऊ.|Come now. When the rain comes, we will come back.
+o!sad|एक शेतकरी|A farmer|घराचं दार लावू का?|Shall I shut the door of the house?
+f!sad|गाव सोडणारी बाई|A woman leaving the village|राहू दे उघडं. न्यायला आहेच काय?|Leave it open. What is there to take?
+@maharashtra-dharma
+o|एक गावकरी|A villager|आपण कोण, हे विसरू नये. म्हणून लिहून ठेवा.|We must not forget who we are. So write it down.
+m|लिहिणारा|The writer|सांगा तुम्ही. मी लिहितो.|You speak. I will write.
+@nizamshahi
+m|एक गवंडी|A mason|नवं शहर उभं राहतंय. म्हणजे काम भरपूर. चल!|A new city is going up. That means plenty of work. Come!
+b|त्याचा मुलगा|His son|दादा, मी पण दगड उचलू का?|Father, can I lift stones too?
+@chand-bibi
+m!anger|एक सैनिक|A soldier|भिंत फुटली! दगड नसेल तर लाकूड आणा! काहीही आणा!|The wall is breached! If there is no stone, bring timber! Bring anything!
+f|एक दासी|A maid|राणीसाहेब स्वतः तिथे उभ्या आहेत. अजून झोपलेल्या नाहीत.|The queen is standing there herself. She has not slept.
+@malik-ambar
+m|एक सरदार|A commander|अंधारात जायचं, आणि उजाडायच्या आत परत यायचं.|Go in the dark, and be back before light.
+m|एक स्वार|A rider|आणि ते मागे लागले तर?|And if they come after us?
+m|एक सरदार|A commander|लागू देत. या डोंगरांत त्यांना वाट सापडायची नाही.|Let them. They will not find the way in these hills.
+@shivaji-birth
+f!happy|एक दासी|A maid|मुलगा झाला! मुलगा झाला! अहो, नगारा वाजवा!|It is a boy! It is a boy! Sound the drum!
+o!happy|एक पहारेकरी|A guard|काय सांगतेस! फार दिवसांनी या गडावर हसू ऐकलं बघ.|You don't say! It is a long time since I heard laughter on this fort.
+@pune-razed
+g!sad|एक आजी|A grandmother|पोरांना उचल. पळ! मागं बघू नगंस.|Pick up the children. Run! Don’t look back.
+f!fear|तिची सून|Her daughter-in-law|आन् तुम्ही? चला की वो!|And you? Come on, please!
+g|एक आजी|A grandmother|मी येते... तू हो म्होरं. हो म्हटलं ना!|I’m coming... You go ahead. Go, I said!
+
+o|एक शेतकरी|A farmer|पहार ठोकली म्हणून माती मरत न्हाई.|You can’t kill soil by driving a bar into it.
+@deccan-famine-1630
+f!sad|एक आई|A mother|एक मूठ... एकच मूठ द्या. मला नको हो, लेकराला.|One handful... just one. Not for me. For the child.
+o!sad|एक म्हातारा|An old man|आमच्याकडं तरी काय हाय, पोरी? पाणी हाय. ते घे.|What have we got ourselves, my girl? There’s water. Take that.
+@pune-resettled
+m!happy|एक शेतकरी|A farmer|निघाली! पहार निघाली! आता हितंच पेरायचं!|It’s out! The bar’s out! Now we sow right here!
+o|एक म्हातारा गावकरी|An old villager|नांगराला सोनं लावलंय म्हनं. खरं का रं?|They say there’s gold on that plough. Is that so?
+m|एक शेतकरी|A farmer|असंल न्हाईतर नसंल. जिमीन तर आपली झाली!|Maybe there is and maybe there isn’t. But the land’s ours!
+
+f!happy|एक गृहिणी|A housewife|आमच्या आळीत आज पहिली चूल पेटली. धूर बघूनच रडू आलं बाई.|The first hearth in our lane was lit today. Just seeing the smoke made me cry.
+@torna
+m!happy|एक मावळा|A Mavala|आरं बघ की! हितनं समदा मावळ दिसतोय!|Look at that! You can see all of Maval from here!
+m|दुसरा मावळा|Another Mavala|आन् समद्या मावळातनं हा गड दिसतोय. ते ध्यानात ठेव.|And all of Maval can see this fort. Keep that in mind.
+@tukaram
+m!sad|एक वारकरी|A Warkari|वह्या बुडवल्या त्यांच्या... आख्ख्या! नदीत!|They’ve sunk his books... every one! In the river!
+g|एक वारकरी आजी|An old Warkari woman|बुडू देत की. मला येतात सगळे. तुला येत नाहीत का?|Let them sink. I know them all by heart. Don’t you?
+@pratapgad
+m!anger|एक मावळा|A Mavala|तोफ वाजली! उठा रं! चला!|There is the gun! Up, all of you! Come on!
+m|एक वाटाड्या|A guide|हळू. रान आपलं हाय, वाटा आपल्याला ठावं हायत.|Easy. The forest is ours, and we know its paths.
+@chakan
+m!fear|किल्ल्यातला एक सैनिक|A soldier in the fort|दारू भिजली रं! एक बंदूक उडंना!|The powder’s soaked! Not one gun will fire!
+o!anger|एक म्हातारा सैनिक|An old soldier|मग तलवारी न्हाईत व्हय? काढा! बुरुज सोडायचा न्हाई!|And have you no swords? Out with them! No one leaves this bastion!
+@pavan-khind
+m!anger|एक मावळा|A Mavala|तोफा वाजंपतुर कुणी मागं सरायचं न्हाई!|No one steps back until the guns sound!
+m|दुसरा मावळा|Another Mavala|राजं पोचलं असतील का रं?|Will the Raja have reached by now?
+m!anger|एक मावळा|A Mavala|पोचतील! तू फकस्त समोर बघ!|He will! You just look ahead!
+
+m!happy|दुसरा मावळा|Another Mavala|ऐका! तोफा वाजल्या! राजं गडावर पोचलं!|Listen! The guns! The Raja has reached the fort!
+@lal-mahal-raid
+m|एक मावळा|A Mavala|दिवा इजव. ... शू! आवाज करू नगंस.|Put out the lamp. ... Shh! Not a sound.
+m|दुसरा मावळा|Another Mavala|वाट ठावं हाय का तुला?|D’you know the way?
+m|एक मावळा|A Mavala|मला न्हाई. राजांला हाय. ह्याच वाड्यात रांगले त्ये!|Not me. The Raja does. He learned to crawl in this house!
+@surat
+m!fear|एक खलाशी|A sailor|जहाजावर चल लवकर! किनाऱ्यावर थांबण्यात अर्थ नाही.|Come aboard, quickly! There is no sense staying on shore.
+f!fear|त्याची बायको|His wife|आणि घरचं सामान?|And our things at home?
+m!anger|एक खलाशी|A sailor|जीव वाचला तर सामान पुन्हा घेऊ!|If we live, we can buy things again!
+@purandar
+m!sad|एक तरुण मावळा|A young Mavala|तेवीस गड? ... तेवीस? येवढं रगत सांडलं, ते कशापायी?|Twenty-three forts? ... Twenty-three? Then what was all that blood for?
+o|एक म्हातारा गडकरी|An old fort keeper|गड परत घेता येत्यात, पोरा. मान्सं न्हाई येत.|Forts can be won back, lad. Men can’t.
+@agra
+m|एक पहारेकरी|A guard|थांबा. पेटारे उघडून बघायचे का?|Wait. Shall we open the baskets?
+o|दुसरा पहारेकरी|Another guard|रोज तेच पेटारे, तीच मिठाई. जाऊ दे त्यांना.|The same baskets every day, the same sweets. Let them go.
+m|एक पहारेकरी|A guard|आज जरा जड वाटले.|They looked a little heavy today.
+@sinhagad
+m!fear|एक मावळा|A Mavala|लई खोल हाय रं. हात सुटला तर?|It’s a long way down. What if I lose my grip?
+m|दुसरा मावळा|Another Mavala|खाली बघू नगंस! म्होरला धोंडा धर. ... हां. चल.|Don’t look down! Catch the next rock. ... That’s it. Come.
+
+o!sad|एक सैनिक|A soldier|गड घेतला रं... पन तानाजी गेला. आपला तानाजी.|We took the fort... But Tanaji’s gone. Our Tanaji.
+@coronation
+m!happy|एक मावळा|A Mavala|आरं, आज आपला राजा सिंहासनावर बसला!|Today our own king sits on a throne!
+o!happy|एक म्हातारा मावळा|An old Mavala|ह्यो दिस बघायला मिळंल, असं वाटलं नव्हतं गड्या.|I never thought I would live to see this day, friend.
+
+f|एक फुलवाली|A flower seller|पाऊस कधीही येईल. तरी कुणी घरी जायला तयार नाही!|It could rain any moment. Yet no one is ready to go home!
+@shivaji-death
+m!sad|एक निरोप्या|A messenger|खाली गावात काय सांगू मी?|What shall I tell them in the village below?
+o!sad|एक म्हातारा पहारेकरी|An old guard|काही सांगू नकोस. दार बंद दिसलं, की त्यांना कळेल.|Say nothing. When they see the gate shut, they will know.
+@palkhi
+c!happy|पुण्यातली एक मुलगी|A girl of Pune|माउली, पाणी घ्या ना!|Mauli, do take some water!
+g!happy|एक वारकरी आजी|An old Warkari woman|दे गं बाई. देव तुझं भलं करो.|Give it here, dear. God bless you.
+c|पुण्यातली एक मुलगी|A girl of Pune|आजी, पाय दुखत नाहीत का?|Grandmother, don't your feet hurt?
+g|एक वारकरी आजी|An old Warkari woman|दुखतात की! पण चालणं थांबत नाही.|Of course they do! But the walking does not stop.
+@sambhaji-1689
+o|वढूचा एक गावकरी|A villager of Vadhu|आवाज करू नगंस. आज रातीला जायचं... नदीवर.|Don’t make a sound. We go tonight... to the river.
+f!fear|त्याची बायको|His wife|पहारा हाय तितं! धरलं तर?|There are guards there! What if they catch you?
+o|वढूचा एक गावकरी|A villager of Vadhu|राजा हाय त्यो आपला. त्याला असा सोडू म्हनतीस?|He’s our king. Would you have me leave him like that?
+@tarabai
+m|एक निरोप्या|A messenger|बाईसाहेबांचा हुकूम आलाय. आज रात्रीच निघायचं.|Orders from the queen. We leave tonight.
+o!happy|एक म्हातारा स्वार|An old rider|बादशहाला वाटलं, आता कुणी उरलं नाही. कळेल त्याला!|The emperor thought no one was left. He will find out!
+@bajirao-peshwa
+m|एक सरदार|A noble|वीस वर्षांचा पोर! याला पेशवा करायचं?|A boy of twenty! Make him Peshwa?
+o|एक म्हातारा सरदार|An old noble|वय कमी आहे, पण नजर फार दूरची आहे त्याची.|He is young, but he looks a very long way ahead.
+@palkhed
+m|एक स्वार|A rider|सामान काय घ्यायचं बरोबर?|What do we take with us?
+m|दुसरा स्वार|Another rider|घोडा आणि भाकरी. बाकी काही नाही.|A horse and a bhakri. Nothing else.
+@shaniwar-wada-founded
+b|कामावरचा एक मुलगा|A boy at the site|काका, शनिवारवाडाच का? सोमवारवाडा का नाही?|Uncle, why Shaniwar Wada? Why not Monday Wada?
+o|एक गवंडी|A mason|कारण पायाभरणी शनिवारी झाली.|Because the foundation was laid on a Saturday.
+
+m|एक सुतार|A carpenter|हात लावून बघा. सागवान आहे. शंभर वर्षं हलायचं नाही!|Put your hand on it. That’s teak. It won’t budge for a hundred years!
+@vasai
+m!anger|एक सैनिक|A soldier|थांबा! सुरुंग पेटला, की मगच पुढे!|Wait! Go only when the mine has fired!
+m!fear|दुसरा सैनिक|Another soldier|वात पेटली! खाली बसा!|The fuse is lit! Get down!
+@katraj-water
+c!happy|एक मुलगी|A girl|आई! आलं, आलं! हौद भरतोय! घागर आण ना लवकर!|Mother! It’s come, it’s come! The tank’s filling! Bring the pot, quick!
+f!happy|तिची आई|Her mother|अगंबाई... खरंच की. नदी आली गं आपल्या दारात!|Well I never... so it has. The river’s come to our door!
+@attock
+m!happy|एक स्वार|A rider|हेच का ते सिंधूचं पाणी?|So this is the water of the Indus?
+o|एक म्हातारा स्वार|An old rider|हेच. घोड्याला पाज. घरी गेल्यावर सांगशील पोरांना.|This is it. Let your horse drink. You can tell your children when you get home.
+@panipat
+m!sad|एक स्वार|A rider|दोन दिवस पोटात काही नाही.|Two days, and nothing in my stomach.
+o|एक म्हातारा सैनिक|An old soldier|कुणाच्याच नाही. तरी उभं राहायचं.|Nor in anyone's. Still, we stand.
+
+m!sad|एक सैनिक|A soldier|आपल्या घरी निरोप कोण देणार?|Who will take word to our homes?
+@narayanrao
+m!fear|वाड्यातला एक सेवक|A palace servant|दार लावा! अरे, दार लावा!|Shut the door! Shut the door, I say!
+
+f!fear|त्याची बायको|His wife|काय झालं हो वाड्यात? लोक पळतायत...|What’s happened at the palace? People are running...
+o|एक दुकानदार|A shopkeeper|काही नाही. फळी लाव. ... काही ऐकलं नाहीस तू. कळलं?|Nothing. Put up the shutter. ... You heard nothing. Understand?
+@ghashiram
+m!anger|एक पुणेकर|A man of Pune|माणसं मेली त्या कोठडीत! गुदमरून! आणि सोडू म्हणता?|People died in that cell! Smothered! And you say let him go?
+o!sad|दुसरा पुणेकर|Another man of Pune|न्याय हवाच. ... पण असा? दगडांनी?|We want justice. ... But like this? With stones?
+@battle-of-poona
+m!sad|एक शिपाई|A soldier|समोर बघा... तो माझ्या मामाचा घोडा आहे.|Look over there... that’s my uncle’s horse.
+o!sad|एक म्हातारा शिपाई|An old soldier|नको बघू. आज समोर कुणी मामा नाही, कुणी भाऊ नाही.|Then don’t look. There are no uncles over there today, and no brothers.
+
+f!fear|पुण्यातली एक आई|A mother in Pune|पणत्या विझव गं. ... असू दे दिवाळी. विझव!|Put out the lamps, girl. ... Never mind Diwali. Put them out!
+@khadki
+m!fear|एक स्वार|A rider|चिखल आहे! थांबा! घोडे रुततायत... मागे फिरा!|It’s a bog! Stop! The horses are going under... turn back!
+m|कंपनीचा एक अधिकारी|A Company officer|स्थिर राहा, सातवी पलटण! ... मी सांगेपर्यंत एकही गोळी नाही!|Steady, the Seventh! ... Steady! Not a shot till I give the word!||en
+o|एक गावकरी|A villager|माझा जोंधळा तुडवला सगळा. ... पेशवे बघतायत म्हणे, पर्वतीवरून.|They’ve trampled all my jowar. ... The Peshwa’s watching, they say. From Parvati.
+@flag-shaniwar-wada
+m|एक इंग्रज अधिकारी|A British officer|दुकानं उघडायला सांगा. कुणाच्या मालाला हात लागणार नाही, माझा शब्द आहे.|Tell them to open their shops. No man’s goods shall be touched. They have my word upon it.||en
+m|एक दुकानदार|A shopkeeper|काय म्हणाला साहेब? उघडू की नको?|What did the sahib say? Do I open or not?
+
+o!sad|एक म्हातारा पुणेकर|An old man of Pune|कालपर्यंत... कालपर्यंत इथे आपलं निशाण होतं.|Until yesterday... until yesterday our own flag flew here.
+b|त्याचा नातू|His grandson|आजोबा, हा कुणाचा झेंडा?|Grandfather, whose flag is this?
+o!sad|एक म्हातारा पुणेकर|An old man of Pune|इंग्रजांचा, बाळा. ... चल घरी.|The English, child. ... Come home.
+@koregaon-bhima
+m!sad|एक शिपाई|A soldier|पाणी... कुणाकडे थोडं पाणी आहे का?|Water... has anyone a little water?
+m!sad|दुसरा शिपाई|Another soldier|नदी समोर दिसतेय, पण तिथे जाता येत नाही.|I can see the river right there, and we cannot reach it.
+@shaniwar-wada-fire
+m!anger|एक पुणेकर|A man of Pune|पाणी! अरे, रांग मोडू नका! पुढे द्या, पुढे!|Water! Hey, don’t break the line! Pass it on, pass it on!
+o!sad|एक जुना सेवक|An old servant|गणेश महाल गेला... आणि आरसे महाल? आरसे महाल दिसतोय का कुणाला?|The Ganesh hall’s gone... and the mirror hall? Can anyone see the mirror hall?
+@bhide-wada
+c|एक विद्यार्थिनी|A pupil|अ... आ... बाई, हे मी? हे माझं नाव?|A... aa... Teacher, is this me? Is this my name?
+f!happy|शिक्षिका|The teacher|हो गं! आता तू लिही. ... घाबरू नकोस, पुसता येतं.|Yes, my dear! Now you write it. ... Don’t be afraid, we can rub it out.
+
+c|दुसरी विद्यार्थिनी|Another pupil|आईनं गुपचूप पाठवलंय मला. घरी नका हं सांगू!|My mother sent me in secret. Don’t tell them at home, will you!
+@first-train
+b!happy|एक मुलगा|A boy|आजी, बैल नाहीत, घोडे नाहीत! मग ओढतंय कोण?|Grandma, there are no bullocks and no horses! Then who is pulling it?
+g|त्याची आजी|His grandmother|वाफ, बाळा. नुसती वाफ.|Steam, child. Only steam.
+b|एक मुलगा|A boy|चहाच्या वाफेसारखी?|Like the steam from a pot?
+g|त्याची आजी|His grandmother|अरे, मला तरी कुठे माहीत! तू हात घट्ट धर.|How would I know! You just hold my hand tight.
+@pune-train
+m|इंग्रज स्टेशनमास्तर|An English stationmaster|मागे व्हा, मागे! गाडी सात वाजता सुटते, तुम्ही बसलेले असा की नसा!|Stand back there, stand back! She leaves at seven sharp, whether you are aboard or no!||en
+
+m!happy|एक दुकानदार|A shopkeeper|मुंबईचं पत्र दोन दिवसांत! धंद्याला फार बरं होईल.|A letter from Bombay in two days! That will be a great help to trade.
+f!sad|एक मजूर स्त्री|A woman labourer|भाऊ घाटात कामाला होता माझा. ... कुणी सांगंल का, कधी येतोय त्यो?|My brother was working on the ghat. ... Will someone tell me when he’s coming?
+@satyashodhak
+m|एक शेतकरी|A farmer|ना भटजी, ना कर्ज. पोरीचं लग्न मी असंच करणार बघ.|No priest, and no debt. That’s how I’ll have our girl married.
+f|त्याची बायको|His wife|लग्न नंतर. आधी शाळा.|The wedding can wait. School first.
+@deccan-riots
+o!anger|एक शेतकरी|A farmer|हा कागद माझ्या आजोबांच्या नावाचा आहे. तीन पिढ्या फेडतोय आम्ही!|This paper is in my grandfather's name. Three generations we have been paying!
+m!sad|दुसरा शेतकरी|Another farmer|कागद जळाला. पण उद्या पेरायला बी कोण देणार?|The paper is burnt. But who will give us seed tomorrow?
+@great-famine
+f!sad|एक मजूर स्त्री|A woman labourer|एवढी खडी फोडली, आणि एवढंच धान्य?|I broke all this stone, and only this much grain?
+m|दुसरा मजूर|Another labourer|कालच्यापेक्षा आज अजून कमी दिलं.|Today they gave even less than yesterday.
+@kesari-press
+b|एक शिकाऊ मुलगा|An apprentice boy|काका, ही अक्षरं उलटी लागलीत सगळी!|Uncle, all these letters have been put in backwards!
+o|एक खिळे जुळवणारा|A typesetter|उलटीच लावायची रे! कागदावर बघ... झाली की नाही सुलटी?|That’s how they go, boy! Look on the paper... now aren’t they the right way round?
+
+m|एक श्रोता|A listener|हळू वाचा हो जरा. आम्ही ऐकणारे आहोत, वाचणारे नाही!|Read slower, will you? We’re listeners here, not readers!
+@stri-purush-tulana
+f!fear|एक शेजारीण|A neighbour|हे छापलं, तर लोक काय म्हणतील?|If this is printed, what will people say?
+f|दुसरी शेजारीण|Another neighbour|म्हणू देत. त्यात एक तरी वाक्य खोटं आहे का?|Let them. Is there one false sentence in it?
+@mandai
+f!happy|एक भाजीवाली|A vegetable seller|ताजी मेथी! आत्ताच आलीय बघा! या ताई, या!|Fresh methi! Only just come in! Come, sister, come!
+f|एक गिऱ्हाईक|A customer|जुडी कितीला?|How much for a bunch?
+f|एक भाजीवाली|A vegetable seller|एक पैसा. ... अहो, जाताय कुठे? कोथिंबीर घाला वर, माझ्याकडून!|One paisa. ... Hey, where are you off to? Have some coriander with it, from me!
+
+m|एक शेतकरी|A farmer|डोक्यावर छप्पर आलं बघा. आता पावसाला म्हनावं, ये!|There’s a roof over us now. Let it rain!
+@anandibai-joshi
+f!sad|एक पुणेकर स्त्री|A woman of Pune|एकवीस वर्षांची होती हो... एवढं शिकून आली, आणि...|She was twenty-one... She learned all that, and came home, and...
+g!sad|तिची शेजारीण|Her neighbour|आम्हीच नावं ठेवली होती तिला. ... आता कुठल्या तोंडानं रडू?|We were the ones who ran her down. ... What right have I to cry now?
+f|एक पुणेकर स्त्री|A woman of Pune|माझी मुलगी काल म्हणाली, आई, मी होऊ का डॉक्टर? मी हो म्हटलं.|Yesterday my girl said, mother, shall I be a doctor? I said yes.
+@sharada-sadan
+f!happy|एक विद्यार्थिनी|A student|बघ ना! हे माझं नाव. मीच लिहिलंय... मी!|Look! That’s my name. I wrote it... me!
+f|तिची मैत्रीण|Her friend|वाकडं आहे थोडं. ... माझंही शिकव ना.|It’s a bit crooked. ... Teach me mine, too.
+@weekly-holiday
+m!happy|एक गिरणी कामगार|A mill worker|उद्या भोंगा नाही! ऐकलंस? उद्या सुट्टी!|No siren tomorrow! Did you hear? A holiday!
+f!happy|त्याची बायको|His wife|मग पोरांना समुद्र दाखवू या.|Then let us show the children the sea.
+@ganeshotsav
+m!happy|सगळे लोक|Everyone|गणपती बाप्पा मोरया!|Ganapati Bappa Morya!
+
+m!happy|एक तरुण|A young man|आजोबा, यंदा आपल्या पेठेचापण गणपती! ठरलं!|Grandfather, our own ward’s having a Ganapati this year! It’s settled!
+o|एक आजोबा|A grandfather|ठरलं? मग वर्गणी नीट लिहून ठेवा. मीही देतो.|Settled? Then keep a proper list of the subscriptions. I’ll give, too.
+@pune-plague
+m|एक गोरा सैनिक|A British soldier|आत कोण आहे? सगळे बाहेर या, लवकर! ... घाबरू नका, मुलाला कुणी मारणार नाही.|Who’s in there? Everybody out, look sharp! ... All right, missus, nobody’s going to hurt the boy.||en
+m|प्लेग कमिटीचा इंग्रज अधिकारी|A plague officer|ताप... आजारी? बाहेर या. बाहेर!|Fever... ill? Come out. Out!||mr+en
+f!fear|एक आई|A mother|ताप आहे हो नुसता! साधा ताप! प्लेग नाही, देवाशपथ!|It’s only a fever! An ordinary fever! It’s not plague, I swear to God!
+
+o!anger|एक आजोबा|A grandfather|थांबा! ... देवघर आहे ते! बूट काढा!|Stop! ... That’s the shrine room! Take off your boots!
+@rand-shooting
+m|वाटेवरचा एक माणूस|A man by the road|दिवा दिसतोय. ... तीच का?|I see a lamp. ... Is that the one?
+m|दुसरा माणूस|Another man|थांब. ... जवळ येऊ दे. ... हो. तीच.|Wait. ... Let it come closer. ... Yes. That’s it.
+
+m|एक इंग्रज पाहुणा|A British guest|किती छान शेकोट्या, राणीसाहेबांसाठी! ... तो आवाज कसला होता?|Capital bonfires, what? All for the Queen. ... I say, what was that noise?||en
+o!fear|एक घोडेवाला|A coachman|काय झालं? गाडी का थांबली पुढची? ... अरे, काय झालं?|What’s happened? Why’s the carriage in front stopped? ... Hey, what’s happened?
+@shahu-reservation
+m|एक शेतकरी|A farmer|म्हणजे माझा मुलगा कारकून होऊ शकतो?|You mean my son could become a clerk?
+o|त्याचा मित्र|His friend|आधी वसतिगृहात घाल त्याला. मग कारकून काय, वकीलसुद्धा होईल!|First put him in the hostel. Then never mind a clerk, he could be a lawyer!
+@tilak-trial
+m!anger|एक विद्यार्थी|A student|फक्त लेख लिहिला म्हणून सहा वर्षं?|Six years, just for writing an article?
+m!anger|एक गिरणी कामगार|A mill worker|उद्या आमची गिरणी बंद. एकही माणूस कामावर जाणार नाही.|Tomorrow our mill stays shut. Not one man will go to work.
+@raja-harishchandra
+c!happy|एक लहान मुलगी|A small girl|आई, चित्र हलतंय! खरंच चालतोय तो!|Mother, the picture is moving! He is really walking!
+f|तिची आई|Her mother|शू! बस खाली, मागच्यांना दिसत नाही.|Shh! Sit down, the people behind cannot see.
+m!happy|मागच्या रांगेतला एक जण|Someone in the back row|पुन्हा दाखवा! पुन्हा एकदा!|Show it again! Once more!
+@sndt
+f|एक विद्यार्थिनी|A student|पाचच जणी आहोत गं आपण. ... वर्ग केवढा मोठा वाटतो!|There are only five of us. ... How big the classroom feels!
+f!happy|दुसरी विद्यार्थिनी|Another student|घाबरू नकोस. एक दिवस बसायला जागा मिळायची नाही, बघ तू!|Don’t be nervous. One day there won’t be a seat left, you’ll see!
+@mulshi
+f!anger|एक मावळी शेतकरीण|A Mavali farming woman|बसले मी हितं! उचला मला आधी, मंग धरण बांधा!|I’m sitting right here! Shift me first, and then build your dam!
+o!anger|एक म्हातारा शेतकरी|An old farmer|पैसं देतो म्हनत्यात. ... आईचं पैसं कोन घेतं रं?|They say they’ll pay. ... Who takes money for his own mother?
+@mahad
+f!sad|एक तरुणी|A young woman|माझ्या आईनं हे पाणी कधी चाखलं नाही.|My mother never tasted this water.
+m|एक सत्याग्रही|A satyagrahi|आज आपण चाखू. पाणी तेच आहे, आणि माणूसही तोच.|Today we will. The water is the same, and so are the people.
+@parvati-satyagraha
+f!anger|एक सत्याग्रही स्त्री|A woman satyagrahi|पायऱ्या बघा, झिजल्यात. कुणाकुणाच्या पायांनी! मग आमच्याच पायांनी काय केलं?|Look how worn these steps are. By everybody’s feet! So what’s wrong with ours?
+m|एक सत्याग्रही|A satyagrahi|हात धर माझा. ... सोडू नकोस.|Hold my hand. ... Don’t let go.
+@kalaram
+m|एक सत्याग्रही|A satyagrahi|आम्ही दार तोडायला आलो नाही. ते उघडावं, म्हणून आलोय.|We have not come to break the door. We came so that it may be opened.
+f|दुसरी सत्याग्रही|Another satyagrahi|उघडेपर्यंत इथेच बसू.|We will sit right here until it is.
+@poona-pact
+m|एक दलित कार्यकर्ता|A Dalit activist|एक माणूस उपाशी, तर देश जागा. ... आमचे कोट्यवधी पिढ्यान्‌पिढ्या उपाशी. तेव्हा कुठे होता देश?|One man goes hungry and the country is wide awake. ... Millions of us have gone hungry for generations. Where was the country then?
+
+m|एक इंग्रज बातमीदार|An English reporter|ठरलं का? अहो, तार सहा वाजता जाते! आत चाललंय तरी काय?|Have they agreed? Look here, my cable goes at six! What on earth is going on in there?||en
+o|एक पहारेकरी|A guard|काय ठाऊक, साहेब. हळू बोलतायत सगळे... म्हणजे मोठंच काहीतरी.|How should I know, sahib? They’re all talking low... so it must be something big.
+@prabhat
+m!anger|एक सहायक|An assistant|शांतता! ... कोण खोकतंय? शांतता! कॅमेरा चालू होतोय!|Silence! ... Who’s coughing? Silence! The camera’s about to roll!
+f|एक नटी|An actress|थांबा हो! पदर बघा माझा, संत बाईचा असा असतो का?|Wait, wait! Look at my sari, is this how a saint’s wife wears it?
+@aga-khan-palace
+m|एक इंग्रज सार्जंट|A British sergeant|पाच वाजले. आता येतील ते, फुलं घेऊन. ... फेटा नीट कर, बाळा.|Five o’clock. He’ll be along with his flowers any minute. ... Straighten that turban, lad.||en
+m|एक पहारेकरी|A guard|रोज जातात ते, त्या समाधीपाशी. एक दिवस चुकला नाही.|He goes every day, to that memorial. He’s not missed one.
+m|दुसरा पहारेकरी|Another guard|बोलतात का काही?|Does he say anything?
+m!sad|एक पहारेकरी|A guard|नाही. फुलं ठेवतात... आणि उभे राहतात. बराच वेळ.|No. He lays the flowers... and he stands there. A good long while.
+@naval-mutiny
+m!anger|एक नौसैनिक|A sailor|जेवणापासून सुरू झालं हे. आता देशाचं झालं!|It began with the food. Now it is about the country!
+m!happy|दुसरा नौसैनिक|Another sailor|किनाऱ्यावर बघ! लोक आपल्यासाठी भाकऱ्या घेऊन आलेत.|Look at the shore! People have brought us food.
+@marathwada-1948
+c|एक मुलगी|A girl|बाबा, आता शाळेत मराठी शिकवतील ना?|Baba, they will teach Marathi in school now, won't they?
+m!happy|तिचे वडील|Her father|हो, बाळा. आता तुझ्या भाषेतच शिकायचं.|Yes, child. Now you will learn in your own language.
+@pmc
+f|एक गृहिणी|A housewife|ते सगळं राहू द्या हो. नळाला पाणी किती वाजता, तेवढं बोला.|Never mind all that. What time does the tap run? Just tell us that.
+o|एक नगरसेवक|A councillor|सकाळी सहाला, ताई. अगदी नक्की!|Six in the morning, madam. Absolutely certain!
+f|एक गृहिणी|A housewife|मागच्या वर्षीही हेच सांगितलं होतं.|That’s what we were told last year, too.
+@pravaranagar
+o!happy|एक शेतकरी|A farmer|ती चिमणी बघितलीस? तिची एक वीट माझी आहे.|See that chimney? One brick of it is mine.
+m|त्याचा मुलगा|His son|एकच वीट? आणि तरी एवढा आनंद?|Just one brick? And so happy about it?
+@flora-fountain
+m!sad|एक गिरणी कामगार|A mill worker|सतरा वर्षांचा होता तो. फक्त सतरा.|He was seventeen. Only seventeen.
+f!anger|एक स्त्री|A woman|मुंबई मागितली, आणि गोळ्या दिल्या.|We asked for Mumbai, and they gave us bullets.
+@dhamma-diksha
+m!happy|एक तरुण|A young man|आजपासून मला कुणी खालचा म्हणणार नाही.|From today no one will call me low.
+g!happy|एक आजी|A grandmother|मी चार दिवस चालत आले. पण आज पाय दुखत नाहीत बघ.|I walked four days to get here. But today my feet do not hurt.
+@maharashtra-day
+m!happy|एक गिरणी कामगार|A mill worker|मुंबईसह महाराष्ट्र झाला! झाला!|Maharashtra, with Mumbai! We have it!
+o!sad|एक शाहीर|A balladeer|जे गेले, त्यांचीही आज आठवण ठेवा.|Remember today those who died, too.
+@panshet-flood
+m!fear|एक शेजारी|A neighbour|वर चला! सामान राहू द्या हो! पोरं... आधी पोरं द्या वर!|Go up! Leave the things! The children... pass up the children first!
+g!sad|एक आजी|A grandmother|वाडा गेला रे... डोळ्यांसमोर. बसला, आणि गेला.|The wada’s gone... right before my eyes. It sank down, and it was gone.
+f|तिची सून|Her daughter-in-law|आपण आहोत ना सगळे? ... आहोत ना? मग झालं.|We’re all here, aren’t we? ... Aren’t we? Then that’s enough.
+@koyna-quake
+m!fear|एक गावकरी|A villager|धरण फुटलं का? अहो, कुणीतरी सांगा!|Has the dam burst? Somebody tell us!
+
+g|पुण्यातली एक आजी|A grandmother in Pune|भांडी आपोआप वाजायला लागली. मला वाटलं मांजर आहे.|The pots began ringing by themselves. I thought it was the cat.
+@drought-1972
+f|एक मजूर स्त्री|A woman labourer|दिवसभर खडी फोडते. पण पोर उपाशी झोपत नाही.|I break stones all day. But my child does not sleep hungry.
+f|दुसरी मजूर|Another labourer|आज सुकडी आली का गं?|Has the ration mix come today?
+@textile-strike
+f!sad|कामगाराची बायको|A worker's wife|पोरांच्या फीचं काय करायचं? शाळेतून पत्र आलंय.|What do we do about the school fees? A letter has come.
+m!anger|एक गिरणी कामगार|A mill worker|आज नाही लढलो, तर कधीच नाही लढणार.|If we do not fight now, we never will.
+f|कामगाराची बायको|A worker's wife|लढा. मी शिवणकाम घेते.|Then fight. I will take in sewing.
+@latur-quake
+m|एक शेजारी|A neighbour|शांत राहा! आवाज येतोय. खाली कुणीतरी आहे!|Be quiet! I hear a sound. Someone is down there!
+f!fear|एक शिक्षिका|A teacher|पाणी आणा. आणि दिवा. लवकर!|Bring water. And a light. Quickly!
+@gmrt
+m|एक तंत्रज्ञ|A technician|इथे मोबाईल बंद ठेवा हं. ही दुर्बीण फार बारीक आवाज ऐकते.|Keep your phone off here, please. This telescope hears very faint sounds.
+c|शाळेची एक मुलगी|A schoolgirl|तिकडून कुणी बोलतंय का, काका?|Is anyone out there talking, uncle?
+m!happy|एक तंत्रज्ञ|A technician|अजून तरी नाही. पण आपण ऐकत राहायचं.|Not so far. But we keep listening.
+@kisan-march
+f|एक मुंबईकर तरुणी|A young woman of Mumbai|काकू, या चपला घ्या. पाय बघा तुमचे!|Aunty, please take these sandals. Look at your feet!
+g!happy|एक शेतकरी आजी|An old farming woman|देवासारखी आलीस गं पोरी.|You came like an angel, my girl.
+
+m|एक शेतकरी|A farmer|उद्या पोरांचा पेपर आहे ना? मग रात्रीच चालू. त्यांना त्रास नको.|The children have an exam tomorrow? Then we will walk tonight. Let us not trouble them.
+@covid
+f|एक परिचारिका|A nurse|आई, बरी आहे मी. खिडकीत ये ना... हात हलव.|Mother, I’m fine. Come to the window... give me a wave.
+g!sad|तिची आई|Her mother|हलवतेय गं. ... जेवलीस का?|I am waving. ... Have you eaten?
+@metro
+b!happy|एक लहान मुलगा|A small boy|आजोबा, आपण सिग्नलच्यापण वर आहोत!|Grandpa, we are even above the traffic lights!
+o!happy|त्याचे आजोबा|His grandfather|याच रस्त्यावर मी सायकल चालवायचो, माहितीये?|I used to cycle on this very road, did you know?
+b|एक लहान मुलगा|A small boy|एवढ्या ट्रॅफिकमध्ये?|In all this traffic?
+o|त्याचे आजोबा|His grandfather|तेव्हा इथे टांगे आणि सायकली असायच्या.|There were tongas and bicycles here in those days.
+@swargate-metro
+f|एक प्रवासी|A passenger|आत्ता आपल्या डोक्यावर मंडई आहे? खरंच?|Mandai’s right over our heads now? Really?
+m|दुसरा प्रवासी|Another passenger|हो! वरती बाजार भरलाय, आणि आपण त्याच्या खाली आहोत.|Yes! The market’s on up there, and we’re underneath it.
+@classical-marathi
+o!happy|एक ग्रंथपाल|A librarian|दर्जा मिळाला, छान झालं. आता वाचणारे मिळाले पाहिजेत!|We’ve got the title, and that’s lovely. Now we need the readers!
+c|एक विद्यार्थिनी|A student|मला ज्ञानेश्वरी हवी आहे. सोप्या अर्थासह.|I’d like the Dnyaneshwari, please. One with an easy explanation.
+@unesco-forts
+f|एक स्वयंसेविका|A volunteer|कचरा खाली घेऊन जायचा हं. किल्ला आपला आहे.|Carry your litter down, please. The fort is ours.
+b|एक मुलगा|A boy|ताई, महाराज इथे उभे राहायचे का?|Sister, did Maharaj stand here?

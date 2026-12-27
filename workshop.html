@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="mr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paool workshop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;background:#0e1a20;color:#f4ead6;font:16px/1.45 Mukta,sans-serif;overflow:hidden}canvas{position:fixed;inset:0;display:block;touch-action:none}
+header{position:fixed;left:20px;top:14px;text-shadow:0 1px 3px #000c,0 0 14px #000a;pointer-events:none}h1{font:400 32px/1.1 "Tiro Devanagari Marathi",serif;margin:0}header{right:20px;padding-bottom:8px}header p{margin:2px 0 0;max-width:46ch}
+footer{position:fixed;inset:auto 12px 12px;display:flex;flex-direction:column;align-items:center;gap:8px}#bar[hidden]{display:none}nav,#bar{display:flex;gap:6px;background:#0e1a20d9;border-radius:12px;padding:6px;max-width:100%;box-sizing:border-box}nav{flex-wrap:wrap;justify-content:center}#bar{width:min(620px,100%);align-items:center;padding:8px 16px}
+button{min-height:44px;padding:0 14px;border:0;border-radius:8px;background:none;color:inherit;font:600 15px Mukta,sans-serif;cursor:pointer}button:hover{background:#ffffff1a}button[aria-pressed=true]{background:#f07a1c;color:#1a0f06}button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:2px}
+input{flex:1;min-width:0;height:44px;accent-color:#f07a1c}#err{position:fixed;inset:auto 12px 150px;background:#6b1f17;padding:10px 14px;border-radius:8px;white-space:pre-wrap;display:none}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script></head>
+<body><header><h1 id="t">पाऊल</h1><p id="s">Loading the workshop…</p></header><footer><div id="bar" hidden><input id="r" type="range" aria-label="Time" step="0.01"></div><nav id="n"></nav></footer><div id="err" role="alert"></div>
+<script>
+// refresh when a file is saved, even if the last save had a mistake in it
+const show=(m)=>{const e=document.getElementById('err');e.style.display='block';e.textContent='Being worked on: '+m};
+addEventListener('error',(e)=>show(e.message));addEventListener('unhandledrejection',(e)=>show(e.reason?.message||e.reason));
+let v0;setInterval(async()=>{try{const v=await(await fetch('/__v')).text();if(v0&&v!==v0)location.reload();v0=v}catch{}},2500);
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { loadGeo, rng } from './src/geo.js';
+import { Kit, M, shared, kitMaterial, actorMaterial, actorDepth, loadSurfaces } from './src/kit.js';
+import { Land, loadIndia, env } from './src/terrain.js';
+import { person, VEHICLES, actorGeometry } from './src/actors.js';
+import * as H from './src/houses.js'; import * as L from './src/landmarks.js';
+import { Sky } from './src/sky.js';
+import { People, dress, thin, personMaterial, personDepth } from './src/figures.js';
+import pack from './packs/pune/pack.js';
+const $=(i)=>document.getElementById(i),R=new THREE.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=.92;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;document.body.prepend(R.domElement);
+const S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(42,1,1,1e7),stage=new THREE.Group();S.add(stage);S.background=new THREE.Color('#a9bcc4');
+const sky=new Sky(S,{shadow:4096});loadSurfaces('assets/tex/',1024).catch((e)=>console.error(e));let lit=0;
+const [geo,india]=await Promise.all([loadGeo(pack,'packs/pune/data/',()=>{}),loadIndia('packs/india/',()=>{})]);const land=new Land(geo,india);S.add(land.group);
+const crowd=await People.load('assets/');const F=india.list,P=(o)=>(k)=>person(k,o);
+const ROWS={
+ people:[['1640','गाव पुन्हा वसतंय','A village settling again',[['man',{lower:'dhoti',upper:'bare',head:'pheta',c3:'#a8402c',face:'m',prop:'stick',c1:'#cfc2a2'}],['woman',{upper:'choli',c2:'#6d2745',prop:'headpot',jewel:1,kumkum:1,clip:'carry'}],['manOld',{upper:'uparna',head:'bald',tilak:1,beads:1,c3:'#c9772e',c1:'#ddd3bb'}],['manBroad',{lower:'trouser',upper:'angarkha',c1:'#cbbd9e',c2:'#ded0b0',head:'turban',c3:'#74291e',face:'mb',prop:'spear'}]],['#2c6b50','#7a3225']],
+ ['1770','पेशवेकाळ','Peshwa Pune',[['man',{lower:'trouser',upper:'angarkha',c1:'#e6dcc5',c2:'#ece2c9',head:'pagdi',c3:'#9c1c26',face:'m',tilak:1,shoe:'#6d2618'}],['womanFull',{upper:'choli',c2:'#8e1f1c',jewel:1,kumkum:1,silk:1}],['manHeavy',{lower:'trouser',upper:'jama',c2:'#e2cd9d',c1:'#e2cd9d',head:'jire',c3:'#b23626',face:'m',beads:1,clip:'talk'}],['manLean',{upper:'bare',head:'pheta',c3:'#cf9222',face:'m',prop:'basket',clip:'carry'}]],['#4c2464','#1b5a45']],
+ ['1886','ब्रिटिश काळ','British Poona',[['man',{lower:'dhoti',upper:'coat',c2:'#26242a',head:'pagdi',c3:'#8e1f1c',face:'mg',prop:'umbrella',shoe:'#1b1310'}],['womanLean',{upper:'blouse',c2:'#2f4569',prop:'basket',kumkum:1,clip:'carry'}],['manBroad',{lower:'trouser',upper:'coat',c1:'#22242a',c2:'#8f1d1d',head:'shako',skin:'#b98768',hair:'#4a321f',belt:1,shoe:'#111',face:'m'}],['manOld',{lower:'dhoti',upper:'shirt',long:1,c2:'#dcd3bc',head:'topi',c3:'#171717',face:'m',prop:'paper',clip:'talk'}]],['#6a1a2c','#28536d']],
+ ['1951','नवी महानगरपालिका','The new Corporation',[['manOld',{lower:'dhoti',upper:'shirt',long:1,c2:'#e9e2d2',head:'gandhi',face:'mg',prop:'bag',sandal:1}],['woman',{lower:'sari',upper:'blouse',c2:'#7b2a49',kumkum:1,clip:'talk'}],['man',{lower:'trouser',upper:'shirt',c1:'#665e4c',c2:'#bcc6c9',head:'hair',face:'m',shoe:'#2b1c12',prop:'paper',clip:'talk'}],['womanOld',{upper:'blouse',c2:'#2a6258',kumkum:1,headcover:1}]],['#a43b26','#385690']],
+ ['2026','आजचं पुणं','Pune today',[['man',{lower:'trouser',upper:'tee',c1:'#243146',c2:'#2b727d',head:'hair',shoe:'#dcdcdc',prop:'phone',clip:'talk'}],['woman',{lower:'salwar',upper:'kameez',c2:'#a92f55',c1:'#d8a22a',head:'plait'}],['manHeavy',{lower:'trouser',upper:'shirt',long:1,c1:'#1f2329',c2:'#d3dbe4',head:'hair',face:'g',shoe:'#1b1310',prop:'bag'}],['girl',{lower:'salwar',upper:'kurta',c2:'#2f6fa8',c1:'#e8e2d4',head:'plait'}]],['#ad3155','#1c7a5f']]],
+ moving:[['गाडी आणि घोडा','','Carts, horses and an elephant',['bullockCart','horseman','elephant','tonga','palanquin'].map((n)=>VEHICLES[n]),['#fff']],['रस्त्यावरची वाहने','','On the road',['bus','cycle','scooter','rickshaw','car50','motorbike','carNow'].map((n)=>(k)=>VEHICLES[n](k,{})),['#fff']],['प्राणी','','Animals',['cowWhite','buffalo','goat','dog'].map((n)=>VEHICLES[n]),['#fff']]],
+ built:[['शनिवारवाडा, १७७०','','Shaniwar Wada in 1770, partly reconstructed',(k)=>L.shaniwarWada(k,1770),250],['शनिवारवाडा, आज','','Shaniwar Wada today',(k)=>L.shaniwarWada(k,2026),230],['पेशवेकालीन वाडा','','A courtyard house',(k)=>H.wada(k,12,11,rng(4),{shop:1,goods:'brass',awning:1}),30],['जुनी घरं','','Village houses',(k)=>{k.at(-9,0,0,.1,()=>H.hut(k,5,5,rng(2),{round:1}));k.at(0,0,0,0,()=>H.hut(k,6,5,rng(3)));k.at(10,0,0,-.1,()=>H.mudHouse(k,8,7,rng(5)))},36],['मंदिर','','A Maratha temple',(k)=>L.temple(k),42],['लाल महाल','','Lal Mahal, detail reconstructed',(k)=>L.lalMahal(k),70],['मंडई, १८८६','','Mandai, the 1886 market',(k)=>L.mandai(k),120],['इमारत','','Flats of the 1990s',(k)=>H.flats(k,13,11,rng(7),{floors:4,dish:1,ac:1,awning:1}),40]]};
+const MODES=[['map','नकाशा','Map'],['land','पुणे भूमी','Pune’s land'],['people','माणसं','People'],['moving','वाहने, प्राणी','Moving'],['built','वास्तू','Buildings']];
+let mode='map',i=0,yaw=.5,pitch=.5,dist=30,goal=30,tgt=new THREE.Vector3(),anim=[],touched=0;
+const saved=(location.hash.slice(1)||'').split('/');if(MODES.some((m)=>m[0]===saved[0])){mode=saved[0];i=+saved[1]||0}
+const [ix,iz]=geo.xz(78.8,21.8);
+function clear(){for(const o of [...stage.children]){stage.remove(o);o.geometry?.dispose()}anim=[]}
+function open(m,k=0){mode=m;i=k;history.replaceState(0,'','#'+m+'/'+k);clear();land.group.visible=m==='map'||m==='land';$('bar').hidden=!(m==='map'||m==='land');
+ for(const b of $('n').children)b.setAttribute('aria-pressed',b.dataset.m===m);
+ if(m==='map'){$('r').min=0;$('r').max=F.length-1;$('r').value=k||10;goal=dist=4.1e6;tgt.set(ix,0,iz);yaw=0;pitch=1.2}
+ else if(m==='land'){$('r').min=0;$('r').max=100;$('r').value=k||100;goal=dist=21e3;tgt.set(0,0,0);yaw=.4;pitch=.75}
+ else{const row=ROWS[m][i%ROWS[m].length];tgt.set(0,m==='built'?row[4]*.09:1,0);yaw=.35;pitch=m==='built'?.3:.12;const g=(()=>{const K=new Kit();K.add('cyl',0,-.27,0,m==='built'?row[4]*.8:15,.5,m==='built'?row[4]*.8:15,'#a08560',M.earth);return K.mesh()})();g.castShadow=false;stage.add(g);
+  if(m==='built'){const K=new Kit();row[3](K);stage.add(K.mesh());goal=dist=row[4]}
+  else{const list=row[3],wide=m==='people'?1.05:4.4,n=list.length;if(m==='people'){list.forEach(([who,o],q)=>{const t0=performance.now(),G=dress(crowd,who,o),M=new THREE.InstancedMesh(G,personMaterial,1),a=new THREE.InstancedBufferAttribute(new Float32Array(4),4);G.setAttribute('aPose',a);M.setMatrixAt(0,new THREE.Matrix4().makeTranslation((q-(n-1)/2)*wide,0,0));M.setColorAt(0,new THREE.Color(row[4][q%2]));M.castShadow=M.receiveShadow=true;M.customDepthMaterial=personDepth;M.frustumCulled=false;stage.add(M);anim.push({a,q,who,clip:o.clip||'walk'});console.log(who,G.index.count/3|0,'triangles',Math.round(performance.now()-t0),'ms')})}else list.forEach((f,q)=>{const G=actorGeometry(f),M=new THREE.InstancedMesh(G,actorMaterial,1),a=new THREE.InstancedBufferAttribute(new Float32Array(4),4);G.setAttribute('aGait',a);M.setMatrixAt(0,new THREE.Matrix4().makeTranslation((q-(n-1)/2)*wide,0,0));M.setColorAt(0,new THREE.Color(row[4][q%row[4].length]));M.castShadow=M.receiveShadow=true;M.customDepthMaterial=actorDepth;M.frustumCulled=false;stage.add(M);anim.push({a,q,ped:m==='people'})});goal=dist=m==='people'?5.4:n*4.2+4}
+ }}
+for(const [m,mr,en] of MODES){const b=document.createElement('button');b.dataset.m=m;b.innerHTML=mr+' · '+en;b.onclick=()=>open(m,mode===m?i+1:0);$('n').append(b)}
+let drag;R.domElement.onpointerdown=(e)=>{drag=[e.clientX,e.clientY];touched=performance.now();R.domElement.setPointerCapture(e.pointerId)};R.domElement.onpointermove=(e)=>{if(!drag)return;yaw-=(e.clientX-drag[0])*.006;pitch=Math.min(1.5,Math.max(.03,pitch+(e.clientY-drag[1])*.005));drag=[e.clientX,e.clientY];touched=performance.now()};R.domElement.onpointerup=()=>drag=null;
+addEventListener('wheel',(e)=>{goal*=Math.exp(e.deltaY*.0012)},{passive:true});
+const size=()=>{R.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()};addEventListener('resize',size);size();open(mode,i);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let last=performance.now(),yr=2026;
+function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;shared.uT.value+=calm?dt*.25:dt;dist+=(goal-dist)*Math.min(1,dt*6);const wide=cam.aspect<1?1/cam.aspect:1,d=dist*wide;
+ if(mode!=='map'&&!calm&&now-touched>4000)yaw+=dt*.12;
+ cam.position.set(tgt.x+Math.sin(yaw)*Math.cos(pitch)*d,tgt.y+Math.sin(pitch)*d,tgt.z+Math.cos(yaw)*Math.cos(pitch)*d);cam.lookAt(tgt);cam.near=d*.02;cam.far=d*4+2e4;cam.updateProjectionMatrix();env.uPx.value=2*Math.tan(cam.fov*Math.PI/360)/innerHeight;env.uHazeD.value=.22/Math.max(d,2e4);
+ sky.set(16.2,.5,0,cam.position,tgt,d);if(!lit){sky.reflect(R);lit=1}
+ if(mode==='map'){const v=+$('r').value,a=Math.floor(v),b=Math.min(F.length-1,a+1),f=F[Math.round(v)];yr=F[a].year+(F[b].year-F[a].year)*(v-a);land.setRealm(a,b,v-a,1);$('t').textContent=f.mr;$('s').textContent=f.en+', '+f.year+(f.year<1200?' CE':'')+'. Solid: held directly. Striped: tribute, garrisons or allied houses. White dashes: Maharashtra today. Borders are approximate.'}
+ else if(mode==='land'){const v=+$('r').value/100;yr=v<.25?150+v/.25*1450:1600+(v-.25)/.75*426;$('t').textContent='पुणे, '+Math.round(yr).toLocaleString('mr-IN',{useGrouping:false});$('s').textContent='Pune in '+Math.round(yr)+'. About '+geo.area(yr).toFixed(1)+' sq km built. '+(yr<1985?'Growth before 1985 is reconstructed.':'Measured from satellites up to 2019.')}
+ else{const row=ROWS[mode][i%ROWS[mode].length];$('t').textContent=(mode==='people'?row[0].replace(/\d/g,(x)=>'०१२३४५६७८९'[x])+' · ':'')+(mode==='people'?row[1]:row[0]);$('s').textContent=(mode==='people'?row[0]+'. ':'')+row[2]+'. Press the same button again for the next one.'}
+ if(land.group.visible)land.update(d,yr);
+ for(const o of anim){const s=shared.uT.value;if(o.who){o.a.setXYZW(crowd.row(o.who,o.clip,s*(o.clip==='talk'?.3:.88)+o.q*.31),0,0,o.q*.37);o.a.needsUpdate=true;continue}o.a.setXYZW(0,o.ped?s*1.1+o.q:s*1.6+o.q,.85,0,o.ped?1:0);o.a.needsUpdate=true}
+ R.render(S,cam);requestAnimationFrame(frame)}
+requestAnimationFrame(frame);window.W={open,R,set:(o)=>{if(o.goal)goal=dist=o.goal;if(o.at)tgt.set(...o.at);if(o.v!=null)$('r').value=o.v;if(o.yaw!=null)yaw=o.yaw;if(o.pitch!=null)pitch=o.pitch;touched=1e15}};
+</script></body></html>

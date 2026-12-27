@@ -1,0 +1,130 @@
+# @age, then exchanges heard and spoken in the street. Written for Paool, not taken from records.
+@village
+m|||कुठे निघालास?|Where are you going?|कत्थ गच्छसि?
+
+f|||नदीचं पाणी गार आहे.|The river water is cool.|णईए जलं सीअलं.
+
+o|||ढग आला.|The rain cloud has come.|मेहो आअओ.
+
+f|||हे आमचं गाव.|This is our village.|अम्हाणं गामो एसो.
+@punaka
+o|||हा पुणक विषय, म्हणजे पुण्याचा प्रदेश.|This is Punaka Vishaya, the district of Pune.|एसो पुणअविसओ.
+
+f|||गावात उत्सव आहे.|There is a festival in the village.|गामे ऊसवो अत्थि.
+
+m|||शेतात धान्य पिकलं.|The grain is ripe in the field.|खेत्ते धण्णं पक्कं.
+@jijabai
+o|||रामराम! कुठनं आलात?|Ram Ram! Where’ve you come from?
+m|||मावळातनं. गाव पुन्यांदा वसतंय म्हनं... खरं हाय का?|From Maval. They say the village is filling again... is it true?
+o|||होय तर! पळालेली मान्सं परत यायला लागली. या, ऱ्हावा!|It is! Folk who ran have started coming back. Come, stay!
+
+f|||काय गं, पाण्याला निघालीस?|Off for water, are you?
+f|||होय. चल की... नदीला गर्दी नसंल आत्ता.|I am. Come along... the river won’t be crowded now.
+
+m|||लाल महालाचं काम झालं म्हनत्यात.|They say the Lal Mahal’s done.
+o|||जिजाबाई रोज येत्यात बघायला. सोता!|Jijabai comes to look. Every day, herself!
+
+o|||ढग भरलेत बघ. बैल जोड लवकर!|Look at those clouds. Yoke the bullocks, quick!
+b|||आबा, मी पन येऊ का शेतात? येऊ का?|Grandfather, can I come to the field too? Can I?
+
+g|||पोरा, उन्हात काय फिरतोस? ये हिकडं, ताक पी.|What are you doing out in the sun, boy? Come here, have some buttermilk.
+@peshwa
+m|||रामराम! एवढ्या सकाळी कुठं?|Ram Ram! Where to, so early?
+o|||पर्वतीला. येताना भाजी घ्यायची आहे.|To Parvati. I’ve vegetables to buy on the way back.
+
+f|||बघितलंस का? हौदाला गर्दी केवढी!|Have you seen? What a crowd at the tank!
+f|||भांडत बसतील दुपारपर्यंत. चल, पुढच्या हौदावर जाऊ.|They’ll be quarrelling till noon. Come on, let’s try the next one.
+
+m!anger|||बाजूला! बाजूला व्हा! स्वारी येतेय... वाट सोडा!|Aside! Stand aside! The procession’s coming... make way!
+
+f|||नवी पैठणी आलीय, ताई. बघून तरी जा!|There’s a new Paithani in, sister. Do at least look!
+f|||दाखवा. किती वारी आहे?|Show me. How many yards is it?
+
+o|||उत्तरेकडून हुंडी आली का?|Has the draft come from the north?
+m|||अजून नाही. उद्या येईल म्हणतात.|Not yet. They say tomorrow.
+
+b|||बाबा, बाबा! हत्ती! केवढा मोठा!|Baba, Baba! An elephant! Look how big!
+m|||मागे हो. जवळ जाऊ नकोस.|Stand back. Don’t go near.
+@poona
+m|||केसरी वाचलात का आजचा?|Have you read today’s Kesari?
+o|||वाचला. अग्रलेख चांगला आहे.|I have. The leading article is good.
+
+m|||ए टांगेवाला! खडकीच्या छावणीपर्यंत किती घेणार?|Hi, tonga! What’ll you take to run me out to Kirkee?||en
+m|||आठ आणे, साहेब.|Eight annas, sahib.
+m|||आठ आणे? सोमवारी चार होते!|Eight annas? It was four on Monday, you rogue!||en
+m|||दाणावैरण महागली, साहेब.|Fodder has gone up, sahib.
+
+f|||मंडईत गेलीस का नव्या? छप्पर बघ, देवळासारखं!|Have you been to the new market? You should see the roof, it’s like a temple!
+f|||गेले होते. भाजीही ताजी मिळाली.|I went. The vegetables were fresh, too.
+
+o|||मुंबईला सकाळी निघायचं, आणि रात्री तिकडे! काय काळ आला!|Leave for Bombay in the morning, and be there by night! What times these are!
+m|||एकदा बसून बघा, काका. तिसऱ्या वर्गाचं तिकीट स्वस्त आहे.|Try it once, uncle. The third-class fare is cheap.
+
+f|||मुलीला शाळेत घातलंय आम्ही... अजून कुणाला सांगितलं नाही.|We’ve put our girl in school... we’ve not told anyone yet.
+g|||घातलंस ना? मग सांगूच नकोस. शिकू दे तिला गुपचूप.|You have? Then don’t tell them. Let her learn in peace.
+
+m|||रविवारी येतोस का? सौभद्र आहे.|Coming on Sunday? They’re doing Saubhadra.
+m|||येतो. तिकिटं आधीच काढायला हवीत.|I will. We ought to get the tickets early.
+@corporation
+m!happy|||आली, आली! बस आली! पळा!|Here it is! The bus! Run!
+f|||गर्दी फार आहे. पुढची पाच मिनिटांत येईल.|It’s very full. The next will be along in five minutes.
+
+m|||एक तास सायकल पाहिजे. किती?|I want a bicycle for an hour. How much?
+o|||दोन आणे. ब्रेक बघून घ्या आधी.|Two annas. Try the brakes first.
+
+o|||दोन अमृततुल्य! एकात साखर कमी.|Two Amruttulyas! Less sugar in one.
+m|||हो, देतो. बसा.|Yes, coming. Sit down.
+
+f|||चल गं लवकर, नाटक लागलं रेडिओवर!|Come quickly, the play’s started on the radio!
+g|||मोठा कर गं. इथे ऐकू येत नाही.|Then turn it up, girl. I can’t hear it from here.
+
+b|||आई, चार आणे दे ना! भोवरा घ्यायचाय. दे ना!|Mother, give me four annas! I want a top. Please!
+f|||कालचा कुठे गेला? बरं, हे घे. जपून ठेव.|Where’s yesterday’s? ... All right, here. Look after it.
+
+o|||पाऊस वेळेवर दिसतोय यंदा.|The rain looks to be on time this year.
+m|||येऊ दे. विहिरीला पाणी हवंय.|Let it come. The wells need it.
+@panshet
+m!fear|||पानशेत फुटलं! वर चला! अहो, वर चला सगळे!|Panshet’s burst! Go up! Go up, all of you!
+
+f!fear|||पोरांना आधी घ्या! मी... मी येते मागून!|Take the children first! I’ll... I’ll follow!
+
+o!fear|||गच्चीवर! गच्चीवर या! पाणी जिन्यात आलंय!|To the terrace! Up to the terrace! It’s on the stairs!
+
+g!fear|||माझी गाय बांधलेली आहे रे! कुणीतरी सोडा तिला!|My cow’s still tied up! Somebody let her loose!
+m|||सोडली, आजी! ती पोहतेय, तुम्ही चला!|I have, grandmother! She’s swimming, now you come!
+@nineties
+m|||रिक्षा! कोथरूड?|Rickshaw! Kothrud?
+o|||नाही. डेक्कनपर्यंत सोडतो.|No. I can take you as far as Deccan.
+
+m!anger|||अहो! स्कूटर कुठे लावताय? दार आहे ते दुकानाचं!|Hey! Where are you parking that? That’s my shop door!
+m|||सॉरी काका. काढतो लगेच.|Sorry, uncle. I’ll move it at once.
+
+f|||एसटीडीला ही गर्दी!|What a queue at the phone booth!
+f|||अकरा वाजले ना. आता दर कमी होतो.|It’s eleven, that’s why. The rate goes down now.
+
+m|||दुकान उघडं आहे का?|Are you open?
+o|||एक वाजलाय. चारला या.|It’s one o’clock. Come at four.
+
+b!happy|||सचिनची सेंचुरी! आई! सेंचुरी झाली!|Sachin’s got his century! Mother! A century!
+f|||झालं? बघू दे मला पण!|Has he? Let me see, too!
+
+f|||तुमची मुलगी संगणक शिकतेय म्हणे?|I hear your daughter’s learning computers?
+o!happy|||शिकते ना! नोकरीही लागली तिला.|She is! She’s found a job as well.
+@today
+m|||मेट्रोनं ये रे. पार्किंग मिळायचं नाही इथे.|Come by metro. You’ll never park here.
+f|||मेट्रोतच आहे. दहा मिनिटांत पोचतो.|I’m on it. I’ll be there in ten minutes.
+
+m|||मिसळ तिखट, की मध्यम?|Misal hot, or medium?
+f!happy|||तिखट! ... आणि ताक तयार ठेवा.|Hot! ... And keep some buttermilk ready.
+
+f|||हिंजवडीहून दीड तास. दीड तास!|An hour and a half from Hinjawadi. An hour and a half!
+m|||आज पाऊस होता. सगळीकडे गाड्या अडकल्यात.|It rained today. There’s traffic stuck everywhere.
+
+o|||सुट्टे नाहीत हो माझ्याकडे.|I’ve got no change.
+m|||स्कॅन करा, काका. इथे कोड आहे.|Scan it, uncle. The code’s here.
+
+g|||काय बघतोस रे दिवसभर त्यात?|What do you look at in there all day?
+b|||आजी, हे बघ! जुनं पुणं. हा आपला वाडा!|Grandma, look! Old Pune. That’s our wada!
+
+f|||रविवारी सिंहगड?|Sinhagad on Sunday?
+m!happy|||येतो. सकाळी सहाला निघू.|I’ll come. Let’s start at six.

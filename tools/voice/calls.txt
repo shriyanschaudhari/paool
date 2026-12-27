@@ -1,0 +1,61 @@
+# single calls: @name of the sound, then takes. Hawkers by age, and crowd chants.
+@sell.jijabai
+f|||भाजी घ्या, भाजी! आत्ताच खुडलीया!|Vegetables! Only just picked!
+o|||मडकी घ्या, मडकी! वाजवून बघा!|Pots! Give them a knock!
+@sell.peshwa
+f|||फुलं घ्या फुलं! झेंडू... शेवंती!|Flowers! Marigold... chrysanthemum!
+m|||गूळ घ्या गूळ! चाखून बघा!|Jaggery! Have a taste!
+f|||वांगी! भेंडी! कोथिंबीर! ताजी ताजी!|Brinjal! Okra! Coriander! Fresh, fresh!
+@sell.poona
+f|||मेथी घ्या, मेथी! पैशाला जुडी!|Methi! A paisa a bunch!
+m|||केसरी! आजचा केसरी!|Kesari! Today’s Kesari!
+o|||कल्हई! भांड्यांना कल्हई!|Tinner! Tin your pots!
+@sell.corporation
+m|||चहा! गरम चहा!|Tea! Hot tea!
+b|||पेपर! आजचा सकाळ!|Paper! Today's Sakal!
+f|||गजरे घ्या गजरे! मोगऱ्याचे गजरे!|Garlands! Jasmine garlands!
+@sell.nineties
+m|||गरम वडापाव! गरम वडापाव!|Hot vada pav! Hot vada pav!
+f|||कांदे, बटाटे, टोमॅटो! ताजे टोमॅटो!|Onions, potatoes, tomatoes! Fresh tomatoes!
+m|||स्वारगेट! स्वारगेट! चला स्वारगेट!|Swargate! Swargate! Come along, Swargate!
+@sell.today
+m|||भेळ! ओली भेळ, सुकी भेळ!|Bhel! Wet bhel, dry bhel!
+f|||गजरे घ्या ताई, गजरे!|Garlands, sister, garlands!
+m|||गरम वडापाव! या, या!|Hot vada pav! Come, come!
+@har
+m!anger|||हर हर महादेव!|Har Har Mahadev!
+o!anger|||हर हर महादेव!|Har Har Mahadev!
+@ganpati
+m!happy|||गणपती बाप्पा मोरया! मंगलमूर्ती मोरया!|Ganapati Bappa Morya! Mangalmurti Morya!
+f!happy|||गणपती बाप्पा मोरया! मंगलमूर्ती मोरया!|Ganapati Bappa Morya! Mangalmurti Morya!
+b!happy|||गणपती बाप्पा मोरया! मंगलमूर्ती मोरया!|Ganapati Bappa Morya! Mangalmurti Morya!
+@mauli
+m!happy|||ज्ञानोबा माउली तुकाराम!|Dnyanoba Mauli Tukaram!
+f!happy|||ज्ञानोबा माउली तुकाराम!|Dnyanoba Mauli Tukaram!
+o!happy|||ज्ञानोबा माउली तुकाराम!|Dnyanoba Mauli Tukaram!
+@samyukta
+m!anger|||मुंबईसह संयुक्त महाराष्ट्र झालाच पाहिजे!|A united Maharashtra, with Mumbai, must come!
+f!anger|||मुंबईसह संयुक्त महाराष्ट्र झालाच पाहिजे!|A united Maharashtra, with Mumbai, must come!
+@jai
+m!happy|||छत्रपती शिवाजी महाराजांचा विजय असो!|Victory to Chhatrapati Shivaji Maharaj!
+f!happy|||छत्रपती शिवाजी महाराजांचा विजय असो!|Victory to Chhatrapati Shivaji Maharaj!
+@jaimh
+m!happy|||महाराष्ट्राचा विजय असो!|Victory to Maharashtra!
+f!happy|||महाराष्ट्राचा विजय असो!|Victory to Maharashtra!
+@rights
+m!anger|||आमचे हक्क मिळालेच पाहिजेत!|We must have our rights!
+f!anger|||आमचे हक्क मिळालेच पाहिजेत!|We must have our rights!
+@help
+m!fear|||इकडे या! इकडे!|Over here! This way!
+f!fear|||अहो, मदत करा! कुणीतरी या!|Help! Somebody come!
+@charge
+m!anger|||चला! पुढे चला!|Come on! Forward!
+m!anger|||थांबू नका! पुढे!|Don't stop! Forward!
+@kids
+c!happy|||अ, आ, इ, ई! उ, ऊ, ए, ऐ!|A, aa, i, ee! U, oo, e, ai!
+c!happy|||एक, दोन, तीन, चार, पाच!|One, two, three, four, five!
+@press
+o|||छापायला घे, उशीर झाला! आजचा अंक निघायलाच हवा.|Start printing, we are late! Today's issue must go out.
+@shoo
+m|||बाजूला व्हा! वाट सोडा!|Move aside! Make way!
+m|||हळू चला! पुढे खड्डा आहे!|Go slow! There is a hole ahead!
