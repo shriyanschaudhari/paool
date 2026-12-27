@@ -2,6 +2,7 @@
 // click a person to meet them; from the air, drag to move, click to go over a spot, double-click to land on it.
 import * as THREE from 'three';
 import { smooth } from './geo.js';
+import { bump } from './space.js';
 const $ = (i) => document.getElementById(i), clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 export const VIEWS = [[0, 'पायी', 'On foot'], [26, 'छतावरून', 'Rooftop'], [260, 'पक्षी-नजर', 'Bird’s-eye'], [2600, 'शहर', 'City'], [26000, 'परिसर', 'District', 1], [420000, 'महाराष्ट्र', 'Maharashtra', 1], [3.4e6, 'उपखंड', 'Subcontinent', 1]];
 
@@ -45,7 +46,7 @@ export function hands(app) {
     const turn = (want, r) => { const e = Math.atan2(Math.sin(want - S.yaw), Math.cos(want - S.yaw)); S.yaw += e * Math.min(1, dt * r); };
     if (S.face) { const { a } = S.face; turn(Math.atan2(-(a.x - S.x), -(a.z - S.z)), S.face.slow ? 1.5 : 4); if ((S.face.t -= dt) < 0) S.face = null; }
     const w = S.walk; if (!w) return null; const x = w.a ? w.a.x : w.x, z = w.a ? w.a.z : w.z, d = Math.hypot(x - S.x, z - S.z); w.T += dt; if (d < w.near) { S.walk = null; w.then?.(); return null; } if (w.T > 3 + (w.L ||= d) * 1.1 || (w.T > 1.4 && Math.hypot(S.vx, S.vz) < .12)) { S.walk = null; if (d < 3) w.then?.(); return null; }
-    let h = Math.atan2(-(x - S.x), -(z - S.z)), best = h; for (const o of [0, .45, -.45, .9, -.9, 1.35, -1.35]) { const q = h + o * (w.side || 1); if (!app.shut(S.x - Math.sin(q) * .9, S.z - Math.cos(q) * .9)) { best = q; if (o) w.side = o > 0 ? w.side || 1 : -(w.side || 1); break; } }
+    let h = Math.atan2(-(x - S.x), -(z - S.z)), best = h; for (const o of [0, .45, -.45, .9, -.9, 1.35, -1.35]) { const q = h + o * (w.side || 1); if (!app.shut(S.x - Math.sin(q) * .9, S.z - Math.cos(q) * .9) && !bump(folk(), S.x, S.z, S.x - Math.sin(q) * .8, S.z - Math.cos(q) * .8, .85, w.a)) { best = q; if (o) w.side = o > 0 ? w.side || 1 : -(w.side || 1); break; } }
     if (Math.abs(Math.atan2(Math.sin(h - S.yaw), Math.cos(h - S.yaw))) > .35 || w.a) turn(h, 1.7); const r = best - S.yaw, sp = Math.min(1, d / 1.2 + .3); return [Math.cos(r) * sp, -Math.sin(r) * sp];
   };
   let tick = 0; const see = () => { document.body.classList.toggle('aloft', S.dist > 5); // what the cursor is over

@@ -45,7 +45,7 @@ export class Talk {
   }
   // once a frame, after the camera has moved
   frame(h) {
-    this.h = h; const now = performance.now(), dt = Math.min(.05, (now - (this.t0 || now)) / 1000), { S, cam } = this.app; this.t0 = now; if (++this.n % 6 === 0) this.pick();
+    this.h = h; const now = performance.now(), dt = Math.min(.05, (now - (this.t0 || now)) / 1000), { S, cam } = this.app; this.t0 = now; if (++this.n % 6 === 0) this.pick(); { const w = this.a || this.wait || null; if (this.app.crowd) this.app.crowd.with = this.app.stage ? null : w; if (this.app.stage?.troupe) this.app.stage.troupe.with = w; }
     if (this.wait) { if (S.walk?.a === this.wait || now - this.waitAt < 120) this.hold(this.wait, dt); else if (!this.a) this.free(); }
     if (this.a) { const a = this.a, d = Math.hypot(a.x - S.x, a.z - S.z); if (S.busy || S.dist > 4 || this.stage !== this.app.stage || !this.folk.includes(a)) this.end('cut'); else if (d > 4.6) this.end('bye'); else { this.hold(a, dt); this.gaze(a, d, dt); } }
     this.back = this.back.filter((b) => { const e = wrap(b.ry - b.a.ry); b.a.ry += e * Math.min(1, dt * 2.2); return Math.abs(e) > .02 && b.a !== this.a; });
