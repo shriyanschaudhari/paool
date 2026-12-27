@@ -23,7 +23,7 @@ import { Litter } from './litter.js';
 import { Day } from './daytime.js';
 import { DIR, pack, ERAS, DRESS, SARI, TRAFFIC } from '../packs/index.js';
 const $ = (i) => document.getElementById(i), level = pickLevel(), q = LEVELS[level], calm = matchMedia('(prefers-reduced-motion:reduce)').matches, dev = location.hostname === 'localhost', nap = () => new Promise((r) => { const c = new MessageChannel(); c.port1.onmessage = r; c.port2.postMessage(0); }); detail.seg = q.seg;
-{ const e = document.createElement('span'); e.textContent = NAME.line.en; $('gLine').append(NAME.line.mr, e); } for (let i = 0; i < 9; i++) { const e = document.createElement('i'); e.style.cssText = `left:${i * 29}px;top:${i % 2 ? 32 : 6}px;transform:rotate(${90 + (i % 2 ? 8 : -8)}deg) scaleX(${i % 2 ? -1 : 1})`; $('prints').append(e); }
+{ const e = document.createElement('span'); e.textContent = NAME.line.en; $('gLine').append(NAME.line.mr, e); } for (let i = 0; i < 9; i++) { const e = document.createElement('i'); e.style.cssText = `left:${i * 29}px;top:${i % 2 ? 32 : 6}px;transform:rotate(${90 + (i % 2 ? 8 : -8)}deg) scaleX(${i % 2 ? 1 : -1})` /* the logo is a right foot: heading right, it belongs below, and its mirror above */; $('prints').append(e); }
 let done = 0; const step = (mr, en) => { [...$('prints').children].forEach((e, i) => e.classList.toggle('on', i <= done)); done++; if (mr) $('gStep').textContent = mr + '. ' + en; };
 const fail = (e) => { console.error(e); $('gate').classList.remove('out'); $('gStep').textContent = 'काहीतरी अडलं. Something stopped it: ' + (e?.message || e); }; addEventListener('unhandledrejection', (e) => fail(e.reason));
 
